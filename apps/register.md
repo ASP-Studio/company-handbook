@@ -4,4 +4,4 @@ Every app the company has started, newest first. The Coordinator updates this at
 
 | App id | Name | Type | Monetization | Status | Uploaded to closed testing | Live since | Next step |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | No apps yet | | | | | | Start the first cycle after Phase 2 |
+| app-001 | (chosen at Gate 1 + 2) | Utility (planned) | (chosen at Gate 1 + 2) | researching | — | — | Market scout researches 3 ideas |
