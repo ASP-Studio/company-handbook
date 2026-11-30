@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | design-gate |
+| Status | designing |
 | Started | 2026-11-30 |
 | Idea | Idea A, Date Calculator: days between dates, add or subtract days, weekdays only; result in several units; shows its working with an include-last-day switch; own weekend days and own days off; copy or share result; banner ads only, no pop-ups; offline, dark mode. Excluded by the Director: deadline helper, home-screen countdowns. |
 | Monetization | Free with banner ads only (Idea A as proposed in the packet) |
@@ -18,11 +18,12 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-11-30 | Design Gate | make 2 more options (d and c) which will be more infographics and less text |
 | 2026-11-30 | Gate 1 + 2 | let's implement the Idea A, but without deadline helper and without  Countdowns on the home screen |
 | 2026-11-30 | Gate 1 + 2 | question: what features or qualities will make our dates calculator more useful,  more appealing,  unique? |
 | 2026-11-30 | Gate 1 + 2 | question: how many date calculator apps are there in the Google play? |
 
 ## Open questions for the Director
 
-- Design Gate sent 2026-11-30: choose option A, B or C, or a mix.
+- Design Gate sent 2026-11-30: choose option A, B or C, or a mix. Director asked for two more options; Coordinator reads "d and c" as new options D and E, keeping A, B and C.
 - Coordinator's reading of the Gate 1 + 2 answer (2026-11-30): approve Idea A with changes; monetization and spend as in the packet for Idea A (banner ads only; tester service about $15–30, paid at Gate 3). The Director may correct this at any time.
