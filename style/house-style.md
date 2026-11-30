@@ -26,3 +26,4 @@ Newest first. What the Director chose, liked or rejected.
 
 | Date | App | Lesson |
 | --- | --- | --- |
+| 2026-11-30 | app-001 | The Director wants **more infographics, less text**: after seeing three text-led options (tabs, scrolling cards, big number), asked for picture-led ones and chose D: a big number, a ring splitting the total, a timeline, and short icon chips instead of sentences. Start future options picture-first. |

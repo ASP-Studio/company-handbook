@@ -110,3 +110,17 @@ Done:
 
 Next stage needs to know:
 - Small polish for whichever is chosen: the settings button looks like a target rather than a gear; in D the start and end markers use the same hollow circle although one is counted and one is not.
+
+## 2026-11-30 — Design Gate decision — Coordinator
+
+Done:
+- Director approved option D. Copied to design/chosen/ with notes.md (build-time polish). House-style lesson added. Status set to paused.
+
+Open problems:
+- Build cannot start: the shared app template (Phase 2) does not exist yet.
+
+Next stage needs to know:
+- Builder: read design/chosen/ (pictures and notes.md) and the Gate 1 + 2 feature list in the earlier handover entry.
+
+Files to read:
+- apps/app-001/design/chosen/, apps/app-001/status.md
