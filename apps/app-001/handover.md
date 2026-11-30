@@ -83,3 +83,30 @@ Done:
 
 Next stage needs to know:
 - Builder: working days expressed in weeks must use 5-day work weeks (or the user's own week length), not 7-day weeks.
+
+## 2026-11-30 — Design options D and E — Designer
+
+Done:
+- Director asked for more infographics and less text. Drew two new options: D (rose; ring splitting 203 days into 143 / 58 / 2, timeline bar with month marks and flagged days off, icon chips) and E (green; month-by-month dot calendar Mar to Sep, stacked bar, bottom mode bar). Files in design/option-d and option-e; previews option-d.png and option-e.png. A, B, C unchanged. Packet updated with five columns.
+- Rendered all pictures with a browser and looked at them; fixed overlaps. Numbers checked against a day-by-day count (203, 58, 2, 143).
+
+Decisions made, and why:
+- Recommend D: most infographic with least reading and still clear at phone size; A stays the safe fallback.
+- Pattern, shape and labels carry meaning, not colour alone (hatch, hollow dot, diamond, On/Off with tick).
+
+Open problems:
+- E dots are small; check legibility on a real phone. Settings screen still not drawn.
+
+Next stage needs to know:
+- After the Director's choice, copy chosen pictures to design/chosen/ and fill "Lessons from Design Gates". Working days in weeks use 5-day work weeks.
+
+Files to read:
+- apps/app-001/gates/design-gate.md, apps/app-001/design/option-d/, option-e/
+
+## 2026-11-30 — Options D and E check — Coordinator
+
+Done:
+- Viewed the rendered D and E pictures; numbers match the example, no clipped text. Packet updated with five options and sent to the Director.
+
+Next stage needs to know:
+- Small polish for whichever is chosen: the settings button looks like a target rather than a gear; in D the start and end markers use the same hollow circle although one is counted and one is not.
