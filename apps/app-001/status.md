@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | researching |
+| Status | gate-1-2 |
 | Started | 2026-11-30 |
 | Idea | [chosen idea, after Gate 1 + 2] |
 | Monetization | [after Gate 1 + 2] |
@@ -21,4 +21,4 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- [none]
+- Gate 1 + 2 sent 2026-11-30: which idea, which monetization, approve the spend.
