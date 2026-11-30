@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-11-30 | Gate 1 + 2 | question: how many date calculator apps are there in the Google play? |
 
 ## Open questions for the Director
 
