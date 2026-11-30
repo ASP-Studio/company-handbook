@@ -54,3 +54,32 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/status.md, apps/app-001/research.md (Idea A only), style/house-style.md
+
+## 2026-11-30 — Design options — Designer
+
+Done:
+- Drew 3 options (A tabs/teal, B one scrolling page/indigo, C big result + mode switch/orange): main screen, key action, store icon each, as SVG in design/option-a, option-b, option-c. Drafted gates/design-gate.md.
+
+Decisions made, and why:
+- Recommend A: most familiar Android pattern, one job per screen, room for the working and the last-day switch.
+- Main screens in light mode, key actions in dark mode, so both themes are shown. Banner ad strip is drawn as an honest grey placeholder at the bottom.
+- Features per handover: no deadline helper, countdowns or age feature in any picture.
+
+Open problems:
+- Pictures are layout sketches; no SVG renderer was available here, so files were checked for valid XML but not viewed. Settings screen is not drawn.
+- Awaiting Director's Design Gate answer; the house-style "Lessons from Design Gates" is still to be filled after it.
+
+Next stage needs to know:
+- After the answer: copy the chosen pictures to design/chosen/ and note requested changes. Shared app template (Phase 2) is still needed before the build.
+
+Files to read:
+- apps/app-001/gates/design-gate.md, apps/app-001/design/
+
+## 2026-11-30 — Design Gate packet check — Coordinator
+
+Done:
+- Rendered and viewed all nine pictures; layout and text fit are fine. Checked the example maths against a calendar: all correct except the working-weeks line, fixed from "20 weeks and 3 working days" to "28 work weeks and 3 days" in all three key actions.
+- Added one-picture previews per option (design/previews/) and linked them in the packet. Packet sent to the Director.
+
+Next stage needs to know:
+- Builder: working days expressed in weeks must use 5-day work weeks (or the user's own week length), not 7-day weeks.
