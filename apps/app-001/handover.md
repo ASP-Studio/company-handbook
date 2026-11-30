@@ -35,3 +35,22 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/gates/gate-1-2.md, apps/app-001/research.md
+
+## 2026-11-30 — Gate 1 + 2 decision — Coordinator
+
+Done:
+- Director answered two questions, then approved Idea A (Date Calculator) with changes. Recorded in status.md and company/decisions.md.
+
+Decisions made, and why:
+- Features IN: one screen for days between / add-subtract / weekdays only, live results; result in several units (days, weeks+days, months+days); shows its working with a clear "count the last day" switch; user-chosen weekend days and user-added days off (no built-in holiday lists); copy/share result as text; one banner ad, no pop-ups; offline, dark mode, large numbers, no sign-up.
+- Features OUT (Director): deadline helper, home-screen countdowns. Also no "age" feature unless the Director asks.
+- Monetization: banner ads only, as in the packet.
+
+Open problems:
+- Shared app template (Phase 2) still needed before the build.
+
+Next stage needs to know:
+- Design must make the 3 modes and the "count the last day" switch obvious; stand-out point vs rivals is a calm, ad-light, clear app.
+
+Files to read:
+- apps/app-001/status.md, apps/app-001/research.md (Idea A only), style/house-style.md

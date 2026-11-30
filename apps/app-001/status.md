@@ -1,11 +1,11 @@
-# app-001 — (name chosen at Gate 1 + 2)
+# app-001 — Date Calculator (working name)
 
 | Field | Value |
 | --- | --- |
-| Status | gate-1-2 |
+| Status | designing |
 | Started | 2026-11-30 |
-| Idea | [chosen idea, after Gate 1 + 2] |
-| Monetization | [after Gate 1 + 2] |
+| Idea | Idea A, Date Calculator: days between dates, add or subtract days, weekdays only; result in several units; shows its working with an include-last-day switch; own weekend days and own days off; copy or share result; banner ads only, no pop-ups; offline, dark mode. Excluded by the Director: deadline helper, home-screen countdowns. |
+| Monetization | Free with banner ads only (Idea A as proposed in the packet) |
 | Design | [chosen option, after the Design Gate] |
 | Uploaded to closed testing | [date — monthly milestone] |
 | Earliest production-access application | [date] |
@@ -18,9 +18,10 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-11-30 | Gate 1 + 2 | let's implement the Idea A, but without deadline helper and without  Countdowns on the home screen |
 | 2026-11-30 | Gate 1 + 2 | question: what features or qualities will make our dates calculator more useful,  more appealing,  unique? |
 | 2026-11-30 | Gate 1 + 2 | question: how many date calculator apps are there in the Google play? |
 
 ## Open questions for the Director
 
-- Gate 1 + 2 sent 2026-11-30: which idea, which monetization, approve the spend.
+- Coordinator's reading of the Gate 1 + 2 answer (2026-11-30): approve Idea A with changes; monetization and spend as in the packet for Idea A (banner ads only; tester service about $15–30, paid at Gate 3). The Director may correct this at any time.

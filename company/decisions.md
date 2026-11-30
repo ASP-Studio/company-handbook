@@ -4,6 +4,7 @@ Newest first. Every Director decision is recorded here with the date and the rea
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-11-30 | app-001 Gate 1 + 2: build **Idea A, Date Calculator**, free with banner ads, without the deadline helper and home-screen countdowns | Director's choice after two questions on competition and features |
 | 2026-11-30 | Added a **Design Gate** between Gate 1 + 2 and the build | A design is cheap to change as a picture and expensive to change once built |
 | 2026-11-30 | Setup plan approved; Phase 0 and Phase 1 started | — |
 | 2026-11-29 | The monthly milestone is the **upload to closed testing** after Gate 3 | Store review and the 14-day test should not create schedule pressure |
