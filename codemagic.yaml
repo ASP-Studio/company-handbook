@@ -32,10 +32,29 @@ definitions:
     - &emulator_run
       name: Run the app on an Android emulator
       script: |
-        emulator -avd emulator -no-window -no-audio -no-boot-anim > /dev/null 2>&1 &
-        adb wait-for-device
-        until [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ]; do sleep 5; done
-        flutter test integration_test -d emulator-5554
+        # Use whichever emulator the build machine has; stop early with a
+        # clear message instead of waiting until the build times out.
+        AVD="$(emulator -list-avds | head -n 1)"
+        if [ -z "$AVD" ]; then
+          echo "No Android emulator is installed on this build machine."; exit 1
+        fi
+        echo "Starting emulator: $AVD"
+        emulator -avd "$AVD" -no-window -no-audio -no-boot-anim -no-snapshot \
+          > emulator.log 2>&1 &
+        booted=""
+        for i in $(seq 1 60); do
+          if [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ]; then
+            booted="yes"; break
+          fi
+          sleep 5
+        done
+        if [ -z "$booted" ]; then
+          echo "The emulator did not start within 5 minutes. Last lines of its log:"
+          tail -n 40 emulator.log; adb devices; exit 1
+        fi
+        DEVICE="$(adb devices | awk 'NR>1 && $2=="device" {print $1; exit}')"
+        echo "Emulator ready: $DEVICE"
+        flutter test integration_test -d "$DEVICE" --timeout 5m
     - &test_build
       name: Test build (test ads, not for Google Play)
       script: flutter build apk --debug
@@ -97,8 +116,8 @@ workflows:
       - *analyze
       - *unit_tests
       - *screenshots
-      - *emulator_run
       - *test_build
+      - *emulator_run
     artifacts: *check_artifacts
 
   # ---------------------------------------------------------------
@@ -116,8 +135,8 @@ workflows:
   #     - *analyze
   #     - *unit_tests
   #     - *screenshots
-  #     - *emulator_run
   #     - *test_build
+  #     - *emulator_run
   #   artifacts: *check_artifacts
   #
   # app-001-release:
