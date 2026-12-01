@@ -4,6 +4,7 @@ Newest first. Every Director decision is recorded here with the date and the rea
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-01 | Phase 2 started ("start phase 2") and completed after the first Codemagic check ("first check passed"). Apps are built with Flutter from `template/`, on Codemagic's free Mac machines | Shared template needed before any build; Codemagic's free minutes cover Mac machines only |
 | 2026-11-30 | app-001 Design Gate: **Option D** (ring and timeline, rose) | Director asked for more pictures and less text; D chosen from five options |
 | 2026-11-30 | app-001 Gate 1 + 2: build **Idea A, Date Calculator**, free with banner ads, without the deadline helper and home-screen countdowns | Director's choice after two questions on competition and features |
 | 2026-11-30 | Added a **Design Gate** between Gate 1 + 2 and the build | A design is cheap to change as a picture and expensive to change once built |

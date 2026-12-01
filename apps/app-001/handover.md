@@ -124,3 +124,14 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/design/chosen/, apps/app-001/status.md
+
+## 2026-12-01 — Phase 2 finished — Coordinator
+
+Done:
+- Shared template ready in `template/`; first Codemagic App check passed (Director). Status set to building.
+
+Next stage needs to know:
+- Builder: copy `template/` to `apps/app-001/app/` (package `com.aspstudio.datecalc`), follow `template/README.md`, set APP_DIR in `codemagic.yaml` to `apps/app-001/app`, set `adFreePurchaseEnabled` to false (ads only). Design: `design/chosen/` incl. notes.md.
+
+Files to read:
+- apps/app-001/status.md, apps/app-001/design/chosen/, template/README.md, the Gate 1 + 2 decision entry above

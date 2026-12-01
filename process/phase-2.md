@@ -43,4 +43,4 @@ See the last section of this file, updated at the end of each Phase 2 step.
 | 2026-12-01 | Plan written; template build started | — |
 | 2026-12-01 | Template built in `template/`, `codemagic.yaml`, privacy policy template | Done by the Builder: 30 tests and analysis pass here; APK/AAB build not yet run (needs Codemagic). See `template/README.md`. |
 | 2026-12-01 | Coordinator review | Re-ran analysis and the 30 tests: all pass. No secrets in any file. Codemagic set to its free Mac machines (free minutes do not cover Linux). Director guide written: `process/guides/phase-2-codemagic.md`. |
-| — | Waiting for the Director | Connect Codemagic and run the first App check, which is the first real Android build. Phase 2 is complete when it passes. |
+| 2026-12-01 | First App check in Codemagic | Director: "first check passed". Codemagic connected; the template builds into a real Android app. **Phase 2 complete.** Signing, AdMob and Play account are set up at stage 8 of the first app. |
