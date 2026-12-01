@@ -4,6 +4,7 @@ Newest first. Every Director decision is recorded here with the date and the rea
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-01 | Director: "Start Phase 2" | Phase 1 finished; the shared template and cloud build line come before the first app cycle |
 | 2026-11-30 | Added a **Design Gate** between Gate 1 + 2 and the build | A design is cheap to change as a picture and expensive to change once built |
 | 2026-11-30 | Setup plan approved; Phase 0 and Phase 1 started | — |
 | 2026-11-29 | The monthly milestone is the **upload to closed testing** after Gate 3 | Store review and the 14-day test should not create schedule pressure |

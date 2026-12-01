@@ -14,9 +14,11 @@ Get the approved build onto Google Play's **closed testing** track, which is the
 
 1. Confirm Gate 3 approval is recorded in `apps/<app-id>/status.md`.
 2. Set the version number and release notes ("First release" for a new app).
-3. Start the Codemagic release build in the way set up in Phase 2.
+3. Fill in the real AdMob ids (see "Before the release build" in `app-template/README.md`), then ask the Director to start the `<app-id>: release` run in Codemagic. It makes the signed app bundle, which the Director uploads in Play Console. The first upload of every app is always by hand in Play Console (a Google rule).
 4. Write a guide for the Director from `templates/director-steps.md` covering, as needed:
    - creating the app in Play Console (first release only)
+   - creating the app and its banner ad unit in AdMob, and the `remove_ads` product in Play Console, if the app uses them
+   - downloading the app bundle from the Codemagic release run and uploading it to the closed testing track
    - pasting the listing, uploading screenshots and the icon
    - filling in the policy forms from `store/play-answers.md`
    - setting up the closed testing track and the testers' email list or group

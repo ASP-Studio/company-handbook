@@ -1,0 +1,138 @@
+# ASP Studio — cloud builds in Codemagic.
+#
+# Every app has two workflows, copied from the "app-template" pair below:
+#   <app-id>-check    tests, emulator run, store screenshots, test build
+#   <app-id>-release  signed app bundle for Google Play (after Gate 3 only)
+#
+# Secrets never appear here. The upload key is stored in Codemagic under
+# Team settings > codemagic.yaml settings > Code signing identities,
+# with the reference name "asp_upload_key".
+#
+# Free plan: 500 build minutes a month. A check run takes roughly
+# 10–15 minutes, a release run roughly 8 minutes.
+
+definitions:
+  environment: &flutter_env
+    flutter: 3.50.1
+    java: 17
+
+  scripts:
+    - &get_packages
+      name: Get packages
+      script: flutter pub get
+    - &analyze
+      name: Check the code for mistakes
+      script: flutter analyze
+    - &unit_tests
+      name: Automated tests
+      script: flutter test
+    - &screenshots
+      name: Store screenshots (light and dark)
+      script: flutter test --tags screenshots --run-skipped --update-goldens
+    - &emulator_run
+      name: Run the app on an Android emulator
+      script: |
+        emulator -avd emulator -no-window -no-audio -no-boot-anim > /dev/null 2>&1 &
+        adb wait-for-device
+        until [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ]; do sleep 5; done
+        flutter test integration_test -d emulator-5554
+    - &test_build
+      name: Test build (test ads, not for Google Play)
+      script: flutter build apk --debug
+    - &release_config_check
+      name: Make sure real ad ids are filled in
+      script: |
+        config="$(tr -d ' \n' < lib/app_config.dart)"
+        if echo "$config" | grep -q "hasAds=true"; then
+          grep -q "^asp.admobAppId=ca-app-pub-" android/gradle.properties \
+            || { echo "Fill in asp.admobAppId in android/gradle.properties"; exit 1; }
+          echo "$config" | grep -q "releaseBannerAdUnitId='ca-app-pub-" \
+            || { echo "Fill in releaseBannerAdUnitId in lib/app_config.dart"; exit 1; }
+        fi
+    - &release_build
+      name: Signed app bundle for Google Play
+      script: flutter build appbundle --release --build-number=$BUILD_NUMBER
+
+  check_artifacts: &check_artifacts
+    - build/app/outputs/flutter-apk/*.apk
+    - test/screenshots/*.png
+
+workflows:
+  # ---------------------------------------------------------------
+  # One-time: makes the company's Google Play upload key.
+  # The Director runs this once, downloads the key file, stores it in
+  # Code signing identities, then deletes this build. See
+  # process/phase-2-setup.md, part 2.
+  make-upload-key:
+    name: "One-time: make upload key"
+    instance_type: mac_mini_m2
+    max_build_duration: 10
+    environment:
+      groups:
+        - upload_key # holds UPLOAD_KEY_PASSWORD (secret)
+    scripts:
+      - name: Make the upload key
+        script: |
+          if [ ${#UPLOAD_KEY_PASSWORD} -lt 8 ]; then
+            echo "The password must be at least 8 characters."; exit 1
+          fi
+          keytool -genkeypair -noprompt \
+            -keystore asp-upload-key.jks -storetype JKS \
+            -alias upload -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass "$UPLOAD_KEY_PASSWORD" -keypass "$UPLOAD_KEY_PASSWORD" \
+            -dname "CN=ASP Studio, O=ASP Studio"
+    artifacts:
+      - asp-upload-key.jks
+
+  # ---------------------------------------------------------------
+  # The shared app template itself. Run after any template change.
+  app-template-check:
+    name: "Template: check"
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    working_directory: app-template
+    environment: *flutter_env
+    scripts:
+      - *get_packages
+      - *analyze
+      - *unit_tests
+      - *screenshots
+      - *emulator_run
+      - *test_build
+    artifacts: *check_artifacts
+
+  # ---------------------------------------------------------------
+  # App workflows. The Builder copies the two blocks below for each new
+  # app, replacing "app-template" with "apps/<app-id>/app" and the names.
+  #
+  # app-001-check:
+  #   name: "app-001: check"
+  #   instance_type: mac_mini_m2
+  #   max_build_duration: 30
+  #   working_directory: apps/app-001/app
+  #   environment: *flutter_env
+  #   scripts:
+  #     - *get_packages
+  #     - *analyze
+  #     - *unit_tests
+  #     - *screenshots
+  #     - *emulator_run
+  #     - *test_build
+  #   artifacts: *check_artifacts
+  #
+  # app-001-release:
+  #   name: "app-001: release"
+  #   instance_type: mac_mini_m2
+  #   max_build_duration: 30
+  #   working_directory: apps/app-001/app
+  #   environment:
+  #     <<: *flutter_env
+  #     android_signing:
+  #       - asp_upload_key
+  #   scripts:
+  #     - *get_packages
+  #     - *unit_tests
+  #     - *release_config_check
+  #     - *release_build
+  #   artifacts:
+  #     - build/app/outputs/bundle/release/*.aab
