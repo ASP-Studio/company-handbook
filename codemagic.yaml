@@ -1,0 +1,170 @@
+# ASP Studio build setup. Three workflows, all started by hand in Codemagic
+# (no `triggering:` block, so nothing runs on its own and no minutes are wasted).
+#
+# All three use mac_mini_m2 on purpose: the free monthly minutes of a personal
+# Codemagic account apply to macOS M2 machines only.
+#
+# NO secrets in this file. Passwords and keys live only in Codemagic's encrypted
+# settings (environment variable groups and code signing identities).
+#
+# APP_DIR chooses the app: `template` (default) or `apps/<app-id>/app`.
+# CHECK: Codemagic's workflow `inputs:` (build-time form fields) may not exist or
+# CHECK: may be named differently, so APP_DIR is a plain environment variable with
+# CHECK: a default in each script (${APP_DIR:-template}). To check another app, add
+# CHECK: or override APP_DIR when starting the build, or edit the default below.
+
+workflows:
+  # ---------------------------------------------------------------------------
+  # app-check: tests, analysis, debug APK, screenshots. Needs no keys.
+  # ---------------------------------------------------------------------------
+  app-check:
+    name: App check
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    environment:
+      flutter: 3.47.9   # CHECK: exact-version syntax; "stable" would not pin.
+      java: 17          # CHECK: Gradle 9 / AGP 9 need JDK 17 or newer.
+      vars:
+        APP_DIR: template
+    scripts:
+      - name: Install packages
+        script: |
+          cd "$CM_BUILD_DIR/${APP_DIR:-template}"
+          flutter pub get
+      - name: Analyze
+        script: |
+          cd "$CM_BUILD_DIR/${APP_DIR:-template}"
+          flutter analyze
+      - name: Test (also writes screenshots)
+        script: |
+          cd "$CM_BUILD_DIR/${APP_DIR:-template}"
+          mkdir -p "$CM_BUILD_DIR/artifacts"
+          flutter test --file-reporter json:"$CM_BUILD_DIR/artifacts/test-results.json"
+      - name: Build debug APK
+        script: |
+          cd "$CM_BUILD_DIR/${APP_DIR:-template}"
+          flutter build apk --debug
+      - name: Collect artifacts
+        script: |
+          D="$CM_BUILD_DIR/${APP_DIR:-template}"
+          mkdir -p "$CM_BUILD_DIR/artifacts/screenshots"
+          cp "$D"/build/app/outputs/flutter-apk/app-debug.apk "$CM_BUILD_DIR/artifacts/"
+          cp "$D"/screenshots/*.png "$CM_BUILD_DIR/artifacts/screenshots/"
+    artifacts:
+      - artifacts/*.apk
+      - artifacts/test-results.json
+      - artifacts/screenshots/*.png
+    # CHECK: `test_report:` (JUnit-style results shown in the Codemagic UI) is left
+    # CHECK: out; the JSON results file above is kept as a plain artifact instead.
+
+  # ---------------------------------------------------------------------------
+  # app-release: signed Android App Bundle for Google Play. Never publishes.
+  # The Director uploads the .aab by hand to the closed testing track.
+  # ---------------------------------------------------------------------------
+  app-release:
+    name: App release (AAB)
+    instance_type: mac_mini_m2
+    max_build_duration: 40
+    environment:
+      flutter: 3.47.9
+      java: 17
+      android_signing:
+        - asp_upload_key   # CHECK: must equal the reference name given to the
+                           # keystore uploaded under Codemagic > Team settings >
+                           # Code signing identities > Android keystores. It fills
+                           # CM_KEYSTORE_PATH, CM_KEYSTORE_PASSWORD, CM_KEY_ALIAS,
+                           # CM_KEY_PASSWORD, which the Gradle file reads.
+      groups:
+        - admob            # CHECK: an environment variable group created by the
+                           # Director with ADMOB_APP_ID and ADMOB_BANNER_ID (not
+                           # secret, but kept out of the repository per app).
+      vars:
+        APP_DIR: template
+        # Set to "true" in the build only for a deliberate test-ads build.
+        ALLOW_TEST_ADS: "false"
+    scripts:
+      - name: Refuse test ads in a release
+        script: |
+          if [ "${ALLOW_TEST_ADS:-false}" != "true" ]; then
+            if [ -z "$ADMOB_APP_ID" ] || [ -z "$ADMOB_BANNER_ID" ]; then
+              echo "ADMOB_APP_ID and ADMOB_BANNER_ID are not set: this build would ship Google test ads."
+              exit 1
+            fi
+          fi
+      - name: Refuse to build without the real upload key
+        script: |
+          if [ -z "$CM_KEYSTORE_PATH" ]; then
+            echo "No signing key is attached. Release builds must be signed with the upload key."
+            exit 1
+          fi
+      - name: Install packages and test
+        script: |
+          cd "$CM_BUILD_DIR/${APP_DIR:-template}"
+          flutter pub get
+          flutter analyze
+          flutter test
+      - name: Build release bundle
+        script: |
+          cd "$CM_BUILD_DIR/${APP_DIR:-template}"
+          # Build number comes from Codemagic, so it rises with every build.
+          flutter build appbundle --release \
+            --build-number="$BUILD_NUMBER" \
+            ${ADMOB_BANNER_ID:+--dart-define=ADMOB_BANNER_ID="$ADMOB_BANNER_ID"}
+      - name: Collect artifacts
+        script: |
+          D="$CM_BUILD_DIR/${APP_DIR:-template}"
+          mkdir -p "$CM_BUILD_DIR/artifacts"
+          cp "$D"/build/app/outputs/bundle/release/*.aab "$CM_BUILD_DIR/artifacts/"
+    artifacts:
+      - artifacts/*.aab
+    # Deliberately NO `publishing:` section: nothing goes to Google Play from here.
+    # CHECK: $BUILD_NUMBER is Codemagic's built-in counter for this workflow.
+    # CHECK: Play requires each upload to have a higher versionCode than the last;
+    # CHECK: if an app ever needs a higher start, set a different counter in Codemagic.
+
+  # ---------------------------------------------------------------------------
+  # make-upload-key: one-off. Creates the company's upload key inside Codemagic.
+  # The result is a downloadable artifact; the passwords are never printed.
+  # ---------------------------------------------------------------------------
+  make-upload-key:
+    name: Make upload key (one-off)
+    instance_type: mac_mini_m2
+    max_build_duration: 10
+    environment:
+      java: 17
+      groups:
+        - upload_key_secrets   # CHECK: group created by the Director, with two
+                               # variables marked "Secure": UPLOAD_KEYSTORE_PASSWORD
+                               # and UPLOAD_KEY_PASSWORD (choose long random ones and
+                               # keep them in a password manager).
+      vars:
+        UPLOAD_KEY_ALIAS: upload
+    scripts:
+      - name: Create keystore
+        script: |
+          set +x
+          if [ -z "$UPLOAD_KEYSTORE_PASSWORD" ] || [ -z "$UPLOAD_KEY_PASSWORD" ]; then
+            echo "Passwords are missing from the upload_key_secrets group."
+            exit 1
+          fi
+          mkdir -p "$CM_BUILD_DIR/artifacts"
+          keytool -genkeypair \
+            -keystore "$CM_BUILD_DIR/artifacts/upload-keystore.jks" \
+            -storetype JKS \
+            -alias "$UPLOAD_KEY_ALIAS" \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=ASP Studio" \
+            -storepass:env UPLOAD_KEYSTORE_PASSWORD \
+            -keypass:env UPLOAD_KEY_PASSWORD
+          # Public certificate only (safe to share; Play Console can ask for it).
+          keytool -exportcert -rfc \
+            -keystore "$CM_BUILD_DIR/artifacts/upload-keystore.jks" \
+            -alias "$UPLOAD_KEY_ALIAS" \
+            -storepass:env UPLOAD_KEYSTORE_PASSWORD \
+            -file "$CM_BUILD_DIR/artifacts/upload-certificate.pem"
+          echo "Keystore created. Download upload-keystore.jks from the build artifacts."
+    artifacts:
+      - artifacts/upload-keystore.jks
+      - artifacts/upload-certificate.pem
+    # CHECK: `-storepass:env` / `-keypass:env` are standard keytool options (JDK 8+).
+    # CHECK: Codemagic masks secure variables in logs; nothing here echoes them.

@@ -43,7 +43,7 @@ apps/<app-id>/
   gates/          the Gate packets as sent to the Director
 ```
 
-The app's source files sit next to these folders once the build starts. Their exact layout is fixed in Phase 2 together with the shared template.
+The app's source files sit in `apps/<app-id>/app/`, copied from the shared template in `template/` (see `process/phase-2.md`).
 
 ## First upload of a new app
 

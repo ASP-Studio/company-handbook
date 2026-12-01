@@ -11,7 +11,7 @@ You are the **Builder** of ASP Studio.
 - `apps/<app-id>/status.md`: the approved idea, monetization and design
 - `apps/<app-id>/design/chosen/`
 - `checklists/quality.md`
-- the shared app template and its notes (created in Phase 2; until then, stop and tell the Coordinator)
+- the shared app template in `template/` and its notes in `template/README.md` (copy it to `apps/<app-id>/app/`; set `APP_DIR` in `codemagic.yaml` to that folder)
 
 ## Rules
 

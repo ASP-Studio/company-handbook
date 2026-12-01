@@ -13,7 +13,7 @@ Started 2026-12-01 on the Director's instruction "start phase 2".
    - simple saving of settings and user data on the phone only
    - automated tests, and store screenshots produced by the tests in light and dark mode
 2. **The build setup** in `codemagic.yaml` at the top of the repository:
-   - **app check**: runs the tests, checks the code, builds a test version of the app and keeps the screenshots. Runs for one app, chosen by its folder.
+   - **app check**: runs the tests, checks the code, builds a test version of the app and keeps the screenshots. Runs for one app, chosen by its folder (the Builder sets the default folder to the app currently in build).
    - **app release**: builds the signed app bundle for Google Play. Used only at stage 8, after Gate 3.
    - **make upload key**: a one-time job that creates the company's upload key inside Codemagic, so no key ever passes through this repository or a chat.
 3. **A privacy policy template** in `docs/`, ready for GitHub Pages.
@@ -23,7 +23,7 @@ Started 2026-12-01 on the Director's instruction "start phase 2".
 
 | Choice | Decision | Why |
 | --- | --- | --- |
-| App technology | Flutter (Google's toolkit for apps), Material Design 3 | Codemagic supports it best; its tests can draw the screens without a phone, which gives store screenshots cheaply; one well-known toolkit for every app |
+| App technology | Flutter 3.47.9 (Google's toolkit for apps), Material Design 3; Android 16 (API 36) target, as Google Play requires since 31 Aug 2026 | Codemagic supports it best; its tests can draw the screens without a phone, which gives store screenshots cheaply; one well-known toolkit for every app |
 | Where each app's source lives | `apps/<app-id>/app/` | Next to the app's records, as `process/cycle.md` planned |
 | App identifiers on Google Play | `com.aspstudio.<shortname>` | Permanent once published; neutral and brand-based |
 | Ads | Google AdMob banner only; Google test ads until release | Charter and house style |
@@ -41,3 +41,6 @@ See the last section of this file, updated at the end of each Phase 2 step.
 | Date | Step | Result |
 | --- | --- | --- |
 | 2026-12-01 | Plan written; template build started | — |
+| 2026-12-01 | Template built in `template/`, `codemagic.yaml`, privacy policy template | Done by the Builder: 30 tests and analysis pass here; APK/AAB build not yet run (needs Codemagic). See `template/README.md`. |
+| 2026-12-01 | Coordinator review | Re-ran analysis and the 30 tests: all pass. No secrets in any file. Codemagic set to its free Mac machines (free minutes do not cover Linux). Director guide written: `process/guides/phase-2-codemagic.md`. |
+| — | Waiting for the Director | Connect Codemagic and run the first App check, which is the first real Android build. Phase 2 is complete when it passes. |
