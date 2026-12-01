@@ -14,7 +14,12 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
+    // ASP Studio: Google's public test ad id everywhere except release builds.
+    val testAdmobAppId = "ca-app-pub-3940256099942544~3347511713"
+    val releaseAdmobAppId = providers.gradleProperty("asp.admobAppId").getOrElse("")
+
     defaultConfig {
+        manifestPlaceholders["admobAppId"] = testAdmobAppId
         // ASP Studio: the app's unique id on Google Play. Set once per app
         // (in android/gradle.properties) and never change it after upload.
         applicationId = providers.gradleProperty("asp.applicationId").get()
@@ -44,17 +49,7 @@ android {
         }
     }
 
-    // ASP Studio: Google's public test ad id everywhere except release builds.
-    val testAdmobAppId = "ca-app-pub-3940256099942544~3347511713"
-    val releaseAdmobAppId = providers.gradleProperty("asp.admobAppId").getOrElse("")
-
     buildTypes {
-        debug {
-            manifestPlaceholders["admobAppId"] = testAdmobAppId
-        }
-        profile {
-            manifestPlaceholders["admobAppId"] = testAdmobAppId
-        }
         release {
             manifestPlaceholders["admobAppId"] =
                 releaseAdmobAppId.ifEmpty { testAdmobAppId }
