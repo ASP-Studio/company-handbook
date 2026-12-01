@@ -41,9 +41,10 @@ apps/<app-id>/
   design/         design options and the chosen one
   store/          listing text, screenshots, policy answers
   gates/          the Gate packets as sent to the Director
+  app/            the app's source, copied from app-template/ at the build stage
 ```
 
-The app's source files sit next to these folders once the build starts. Their exact layout is fixed in Phase 2 together with the shared template.
+The shared template is `app-template/` (see its README). Cloud builds are set up in `codemagic.yaml`, with two workflows per app: `<app-id>-check` and `<app-id>-release`. Privacy policies are published from `docs/privacy/<app-id>.md` on GitHub Pages.
 
 ## First upload of a new app
 

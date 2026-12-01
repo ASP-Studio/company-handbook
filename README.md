@@ -37,6 +37,10 @@ Every answer is written into the app's status file, so a new session always know
 | [checklists/](checklists/) | Quality and Google Play policy checklists |
 | [style/house-style.md](style/house-style.md) | The house design style, built from your Design Gate choices |
 | [apps/register.md](apps/register.md) | Every app and where it stands |
+| [app-template/](app-template/) | The shared app template every app starts from |
+| [codemagic.yaml](codemagic.yaml) | Cloud build and test settings for Codemagic |
+| [docs/](docs/) | The public website with each app's privacy policy |
+| [process/phase-2-setup.md](process/phase-2-setup.md) | Your one-time steps to connect Codemagic and the website |
 | [CLAUDE.md](CLAUDE.md) | The rules every agent session follows |
 
 ## Ground rules, in short

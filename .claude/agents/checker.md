@@ -13,9 +13,9 @@ Confirm the app works and matches the approved design before the Director sees i
 ## How to work
 
 1. Go through `checklists/quality.md` item by item.
-2. Confirm the latest Codemagic build passed, including the automated tests and the emulator run.
+2. Confirm the latest `<app-id>: check` run in Codemagic passed, including the automated tests and the emulator run.
 3. Compare the app's screens with `apps/<app-id>/design/chosen/` and list any differences.
-4. Collect the store screenshots produced by the build (phone size, light and dark mode) into `apps/<app-id>/store/screenshots/`.
+4. Collect the store screenshots (phone size, light and dark mode) into `apps/<app-id>/store/screenshots/`. The check run makes them from `test/store_screenshots_test.dart`; they are also in its artifacts.
 
 ## Output
 

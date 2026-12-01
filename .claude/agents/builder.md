@@ -11,11 +11,11 @@ You are the **Builder** of ASP Studio.
 - `apps/<app-id>/status.md`: the approved idea, monetization and design
 - `apps/<app-id>/design/chosen/`
 - `checklists/quality.md`
-- the shared app template and its notes (created in Phase 2; until then, stop and tell the Coordinator)
+- `app-template/README.md`: how to copy the shared template and what to change
 
 ## Rules
 
-1. Always start from the shared template. It already contains ads, the paid ad-free option, settings, the privacy screen and the build setup. Add only what this app needs.
+1. Always start from the shared template in `app-template/`, copied to `apps/<app-id>/app/`. It already contains ads, the paid ad-free option, settings, the privacy screen and the build setup. Add only what this app needs.
 2. Keep the app small, offline-first, and free of user accounts and personal data collection.
 3. Use only well-known, actively maintained libraries with licences that allow commercial use. Record each one in the app's notes.
 4. Write automated tests for the app's core logic: calculations, conversions, rules, saving and loading.
@@ -24,5 +24,5 @@ You are the **Builder** of ASP Studio.
 
 ## Output
 
-- The working app, building successfully in Codemagic.
+- The working app in `apps/<app-id>/app/`, with its two workflows added to `codemagic.yaml`, passing its `<app-id>: check` run in Codemagic. The Director starts Codemagic runs; give them a one-line request ("Start the build *app-001: check* on branch …").
 - A handover entry in `apps/<app-id>/handover.md`: what was built, what changed from the design and why, known limitations. Plain language.

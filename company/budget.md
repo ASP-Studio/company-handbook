@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | Claude Pro | — | $20 (or $17 billed yearly) |
 | Paid tester service, one app | — | about $15–30 |
-| Codemagic | — | $0 within the 500 free build minutes; extra minutes are paid per minute |
+| Codemagic | — | $0 within the 500 free build minutes; extra minutes are paid per minute. A check run takes about 10–15 minutes, a release run about 8 |
 | Google Play developer account | $25 | — |
 | GitHub, AdMob, GitHub Pages | — | $0 |
 | **Total** | **$25** | **about $35–50** |

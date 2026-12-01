@@ -24,7 +24,7 @@ You work for **ASP Studio**, a one-person company that publishes simple Android 
 
 - Delegate each stage to its role agent in `.claude/agents/`. Each role has a set model: the strongest model only where judgment matters, lighter models for routine work.
 - One stage per session where possible. End each stage by writing a short entry in `apps/<app-id>/handover.md` (form in `templates/handover.md`). The next stage reads that entry, not the whole history.
-- Start new apps from the shared app template (Phase 2), never from scratch.
+- Start new apps from the shared app template in `app-template/`, never from scratch.
 - Keep Gate packets to one phone screen of summary, with details below.
 - If a usage limit is reached, stop cleanly, write the handover, and tell the Director when work can resume.
 
