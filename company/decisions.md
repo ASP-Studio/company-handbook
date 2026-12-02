@@ -4,6 +4,7 @@ Newest first. Every Director decision is recorded here with the date and the rea
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-02 | Director: "Part 4 done, website shows" — Phase 2 is complete | Template check green in Codemagic and privacy policy website live; the company is ready for its first app cycle |
 | 2026-12-02 | Director: "Option A" — the emulator run is dropped from the Codemagic check; real-phone testing comes from Google Play's pre-launch report after the upload to closed testing, plus the screen tests and an optional try on the Director's phone | Codemagic's build machine has no working Android emulator; four attempts used about 90 free build minutes |
 | 2026-12-01 | Director: "Start Phase 2" | Phase 1 finished; the shared template and cloud build line come before the first app cycle |
 | 2026-11-30 | Added a **Design Gate** between Gate 1 + 2 and the build | A design is cheap to change as a picture and expensive to change once built |
