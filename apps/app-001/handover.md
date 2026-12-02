@@ -142,3 +142,14 @@ Next stage needs to know:
 Files to read:
 - apps/app-001/app/lib/wheel/ (core logic), apps/app-001/app/test/, apps/app-001/app/test/screenshots/
 
+
+## 2026-12-02 — Build confirmed — Coordinator
+
+Done:
+- Director ran Codemagic "app-001: check" on branch ccr-a7c5de6c-gyjxed: "green". App id com.aspstudio.fairspin confirmed ("Id ok"). Status set to checking.
+
+Open problems:
+- $25 Play account fee still not recorded as paid.
+
+Next stage needs to know:
+- Checker: the Codemagic check passed, so analysis, tests and a test build are green in the cloud. Ads, purchase and real-phone feel are still unseen (pre-launch report later).

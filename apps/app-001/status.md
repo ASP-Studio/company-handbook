@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | building |
+| Status | checking |
 | Started | 2026-12-02 |
 | Idea | A — Spin wheel decision picker |
 | Monetization | Free with one banner ad, plus a one-time purchase to remove ads (as recommended in the packet) |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-02 | Codemagic "app-001: check" | "green" |
 | 2026-12-02 | Build (app id) | "Id ok" (confirms com.aspstudio.fairspin) |
 | 2026-12-02 | Design Gate | "Approve B" |
 | 2026-12-02 | Gate 1 + 2 (confirmed) | "Keep Fair Spin, continue here" |
