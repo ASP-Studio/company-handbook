@@ -17,10 +17,10 @@ Fair Spin: Wheel Picker
 ## Short description (max 80 characters)
 
 ```
-Spin a wheel to decide. No full-screen ads, dark mode, all wheels free.
+Tap the wheel to decide: fair random picks, saved wheels and dark mode.
 ```
 
-71 characters.
+71 characters. (Changed 2 Dec 2026: Play Console warned the first version used price or promotion words, "free". Ad promises stay in the full description.)
 
 ## Full description (max 4,000 characters)
 
