@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-02 | Codemagic "app-001: release" (second run) | "release build green" |
 | 2026-12-02 | Monetization change (merchant account) | "option B" (ads only; no remove-ads purchase for now) |
 | 2026-12-02 | Gate 3 | "Approve, $2.99, keep Fair Spin: Wheel Picker" |
 | 2026-12-02 | Codemagic "app-001: check" | "green" |
