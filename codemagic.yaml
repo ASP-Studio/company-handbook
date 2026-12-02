@@ -40,22 +40,33 @@ definitions:
           if [ "$(uname -m)" = "arm64" ]; then ABI=arm64-v8a; else ABI=x86_64; fi
           IMAGE="system-images;android-35;google_apis;$ABI"
           echo "No emulator preinstalled; downloading $IMAGE"
-          yes | sdkmanager --install "$IMAGE" > /dev/null
-          echo no | avdmanager create avd -n asp_test -k "$IMAGE" -d pixel_6
+          SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          [ -n "$SDK" ] || SDK="$(dirname "$(dirname "$(command -v emulator)")")"
+          TOOLS="$(ls -d "$SDK"/cmdline-tools/latest/bin "$SDK"/cmdline-tools/*/bin "$SDK"/tools/bin 2>/dev/null | head -n 1)"
+          if [ -z "$TOOLS" ]; then
+            echo "Android SDK tools not found under '$SDK'."; ls "$SDK" "$SDK/cmdline-tools" 2>&1; exit 1
+          fi
+          echo "Using SDK tools in $TOOLS"
+          yes | "$TOOLS/sdkmanager" --install "$IMAGE" > /dev/null \
+            || { echo "Could not download $IMAGE"; exit 1; }
+          echo no | "$TOOLS/avdmanager" create avd -n asp_test -k "$IMAGE" -d pixel_6 \
+            || { echo "Could not create the emulator"; exit 1; }
           AVD=asp_test
         fi
         echo "Starting emulator: $AVD"
         emulator -avd "$AVD" -no-window -no-audio -no-boot-anim -no-snapshot \
           > emulator.log 2>&1 &
+        EMU_PID=$!
         booted=""
         for i in $(seq 1 96); do
           if [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ]; then
             booted="yes"; break
           fi
+          if ! kill -0 $EMU_PID 2>/dev/null; then break; fi # emulator quit
           sleep 5
         done
         if [ -z "$booted" ]; then
-          echo "The emulator did not start within 8 minutes. Last lines of its log:"
+          echo "The emulator did not start. Last lines of its log:"
           tail -n 40 emulator.log; adb devices; exit 1
         fi
         DEVICE="$(adb devices | awk 'NR>1 && $2=="device" {print $1; exit}')"
