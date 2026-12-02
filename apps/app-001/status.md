@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | designing |
+| Status | design-gate |
 | Started | 2026-12-02 |
 | Idea | A — Spin wheel decision picker |
 | Monetization | Free with one banner ad, plus a one-time purchase to remove ads (as recommended in the packet) |

@@ -26,3 +26,4 @@ Newest first. What the Director chose, liked or rejected.
 
 | Date | App | Lesson |
 | --- | --- | --- |
+| 2026-12-02 | app-001 | (Design Gate pending. Starting points used: soft colours only, no gold or casino cues; result shown as a clear card or sheet with next actions; light and dark mode shown side by side; icons with no text, checked at small size.) |

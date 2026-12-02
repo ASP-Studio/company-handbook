@@ -52,3 +52,22 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/research.md (Idea A), apps/app-001/gates/gate-1-2.md
+
+## 2026-12-02 — Design — Designer
+
+Done:
+- Three options drawn (light and dark mode each): A Calm Teal (Spin button), B Warm Coral (tap the wheel), C Quiet Indigo (list plus floating Spin). Each has main screen, spin result and store icon, in `apps/app-001/design/option-a|b|c/` (PNG, plus icon.svg).
+- Design Gate packet drafted: `apps/app-001/gates/design-gate.md`. Recommendation: A.
+- Status set to design-gate; register updated; house style gets a placeholder lesson line until the Director answers.
+
+Decisions made, and why:
+- Soft colours only and no coins or gold, to avoid any gambling look. Single bottom banner as in the template.
+
+Open problems:
+- Director's choice pending. $25 Play account fee status still not recorded; ask at this Gate.
+
+Next stage needs to know:
+- After the answer: copy the chosen pictures to `design/chosen/`, record the answer word for word in status.md and decisions.md, update the house-style lessons line with what the Director liked or rejected, then Builder stage.
+
+Files to read:
+- apps/app-001/gates/design-gate.md
