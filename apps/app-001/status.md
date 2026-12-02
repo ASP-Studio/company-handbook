@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-02 | Build (app id) | "Id ok" (confirms com.aspstudio.fairspin) |
 | 2026-12-02 | Design Gate | "Approve B" |
 | 2026-12-02 | Gate 1 + 2 (confirmed) | "Keep Fair Spin, continue here" |
 | 2026-12-02 | Gate 1 + 2 | "approved idea A" (taken as approving the packet's recommendation for A: free with banner plus one-time remove-ads, and about $15 tester spend) |
