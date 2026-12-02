@@ -1,38 +1,54 @@
 # app-001 — handover log
 
-One short entry per finished stage, newest at the end.
-
-## 2026-12-02 — Start — Coordinator
-
-Done:
-- Created the app folder, status file and register row on the Director's "Start a new app cycle".
-
-Decisions made, and why:
-- No hint from the Director, so the market scout chooses freely within the charter (utilities and niche productivity).
-
-Open problems:
-- none
-
-Next stage needs to know:
-- First app of the company; favour a low-difficulty idea that proves the pipeline.
-
-Files to read:
-- company/charter.md, templates/gate-1-2.md
+One short entry per finished stage, newest last.
 
 ## 2026-12-02 — Idea research — Market scout
 
 Done:
-- Wrote research.md with 3 ideas (A Team Maker, B Paint & Wallpaper Calculator, C Baking Converter) and the Gate 1 + 2 packet in gates/gate-1-2.md.
+- Three ideas researched: A spin wheel picker, B tape fraction calculator, C concrete bag calculator. Gate 1 + 2 packet drafted and sent.
 
 Decisions made, and why:
-- Recommended A, free with banner plus one-time remove-ads: leader has 100K+ installs at about 3.6–3.9 stars, and A is the easiest to build and test.
-- Dropped date calculator, score counter and unit-price calculator (strong leaders, or small demand near finance).
+- Recommend A, free with banner plus one-time remove-ads: largest demand, leaders weakened by aggressive ads and subscriptions.
 
 Open problems:
-- Google Play and AppBrain pages could not be opened from the session; figures are search snapshots. Not recorded whether the $25 Play account fee is paid; the packet asks.
+- Play Store pages were blocked by the session network; figures come from search snapshots (some from 2025). No search-volume data.
 
 Next stage needs to know:
-- Waiting for the Director's Gate 1 + 2 answer; record it word for word in status.md before the designer starts.
+- If A: list for adults and teens (not children), no trademarks ("Wheel of Fortune"), no gambling look or wording.
 
 Files to read:
-- apps/app-001/gates/gate-1-2.md, apps/app-001/research.md (chosen idea only)
+- apps/app-001/research.md, apps/app-001/gates/gate-1-2.md
+
+## 2026-12-02 — Gate 1 + 2 — Coordinator
+
+Done:
+- Director answered "approved idea A". Status set to designing.
+
+Decisions made, and why:
+- Idea A, free with one banner ad plus one-time remove-ads; tester spend about $15.
+
+Open problems:
+- None.
+
+Next stage needs to know:
+- Designer: 2–3 options (main screen, spin action, store icon). Adults and teens, no gambling look (no coins, jackpots, casino styling), no trademarked names. Key selling point: no full-screen ads before spins, saved wheels free.
+
+Files to read:
+- apps/app-001/research.md (Idea A section), apps/app-001/gates/gate-1-2.md
+
+## 2026-12-02 — Records merged — Coordinator
+
+Done:
+- A second session had started app-001 again and drafted a Team Maker packet. Director chose: "Keep Fair Spin, continue here". Team Maker files moved to `apps/idea-bank/`.
+
+Decisions made, and why:
+- Gate 1 + 2 approval for the spin wheel picker stands. The design stage runs in this session only.
+
+Open problems:
+- Whether the $25 Play account fee is already paid is not recorded; ask at the Design Gate.
+
+Next stage needs to know:
+- Same as the Gate 1 + 2 entry above.
+
+Files to read:
+- apps/app-001/research.md (Idea A), apps/app-001/gates/gate-1-2.md

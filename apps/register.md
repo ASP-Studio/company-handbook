@@ -4,4 +4,4 @@ Every app the company has started, newest first. The Coordinator updates this at
 
 | App id | Name | Type | Monetization | Status | Uploaded to closed testing | Live since | Next step |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| app-001 | (after Gate 1 + 2) | Utility (to be chosen) | (Gate 1 + 2) | gate-1-2 | | | Director to answer Gate 1 + 2 (recommended: Team Maker, free with ads plus remove-ads purchase) |
+| app-001 | Spin wheel picker (working name) | Utility: decision picker | Free with banner + one-time remove-ads | designing | — | — | Designer prepares 2–3 design options; then Design Gate |

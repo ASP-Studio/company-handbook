@@ -4,8 +4,9 @@ Newest first. Every Director decision is recorded here with the date and the rea
 
 | Date | Decision | Reason |
 | --- | --- | --- |
-| 2026-12-02 | Director: "Start a new app cycle" — app-001 started | First app cycle after Phase 2 |
-| 2026-12-02 | Director: "Part 4 done, website shows" — Phase 2 is complete | Template check green in Codemagic and privacy policy website live; the company is ready for its first app cycle |
+| 2026-12-02 | Director: "Keep Fair Spin, continue here" — app-001 stays the spin wheel picker approved at Gate 1 + 2; the duplicate Team Maker research from a second session is withdrawn and kept in `apps/idea-bank/` for a later cycle | The Gate 1 + 2 approval stands; Team Maker remains a good candidate for app-002 |
+| 2026-12-02 | Director confirmed: "the privacy-policy website is switched on" (and later "Part 4 done, website shows") — Phase 2 setup complete | GitHub Pages now serves the privacy policies from docs/ |
+| 2026-12-02 | Director: "approved idea A" — app-001 is the spin wheel picker, free with one banner ad plus a one-time remove-ads purchase; tester spend about $15 | Largest proven demand; leading apps lose ratings over aggressive ads and subscriptions |
 | 2026-12-02 | Director: "Option A" — the emulator run is dropped from the Codemagic check; real-phone testing comes from Google Play's pre-launch report after the upload to closed testing, plus the screen tests and an optional try on the Director's phone | Codemagic's build machine has no working Android emulator; four attempts used about 90 free build minutes |
 | 2026-12-01 | Director: "Start Phase 2" | Phase 1 finished; the shared template and cloud build line come before the first app cycle |
 | 2026-11-30 | Added a **Design Gate** between Gate 1 + 2 and the build | A design is cheap to change as a picture and expensive to change once built |
