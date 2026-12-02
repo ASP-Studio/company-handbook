@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | checking |
+| Status | gate-3 |
 | Started | 2026-12-02 |
 | Idea | A — Spin wheel decision picker |
 | Monetization | Free with one banner ad, plus a one-time purchase to remove ads (as recommended in the packet) |
@@ -26,4 +26,5 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- [none] (Play account fee: Director said "25$ was payed", 2026-12-02)
+- Gate 3 (see gates/gate-3.md): contact email, remove-ads price (suggested $2.99), ok on the name and the tester service.
+- Play account fee: paid (Director said "25$ was payed", 2026-12-02)

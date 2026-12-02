@@ -186,3 +186,29 @@ Done:
 
 Next stage needs to know:
 - Store and compliance: listing may promise "no full-screen ads, no ad before a spin, every wheel free, dark mode, wheels saved on the phone". Screenshots in store/screenshots/. App id com.aspstudio.fairspin. Play account fee paid; tester spend about $15–20.
+
+## 2026-12-02 — Store and compliance — Store and compliance
+
+Done:
+- Wrote `store/listing.md` (title "Fair Spin: Wheel Picker", 23 chars; short 71; full about 2,190), `store/play-answers.md` (privacy URL, app access, ads, target audience 13+, advertising ID, Data safety, content rating, other forms, in-app product), `store/production-access-answers.md` (early draft with [FILL] blanks for stage 10).
+- Fixed `docs/privacy/app-001.md`: ad data listed in full (ad ID and device IDs, approximate location, ad interactions, crash and performance data), no full-screen ads, Android backup note, audience wording, purchase note.
+- Made `store/icon-512.png` from the approved icon.svg (design/chosen/store-icon.png is a preview sheet, not uploadable) and `store/feature-graphic-1024x500.png` (new, simple).
+- Drafted `gates/gate-3.md`. Status set to gate-3, register updated.
+
+Decisions made, and why:
+- Keep "Fair Spin: Wheel Picker". Search found no exact match; close names are other developers' "Spin the Wheel - Fair Picker" and "Spin the Wheel: Random Choice". Alternative if wanted: "Fair Spin: Decision Wheel".
+- Audience: 13-15, 16-17, 18+. Category: Tools.
+- Tester service: Testers Community, $15, 15 testers (search on 2 Dec still showed $15; refund wording varies by page). Others in `company/budget.md`.
+
+Open problems:
+- Google's help pages and tester sites could not be opened (network); policy checklist done from knowledge; prices only via search results. Data safety table must be compared with Google's current AdMob disclosure guide when filling the form.
+- Privacy page live address not checked (Director to open it).
+- Director to supply: contact email, remove-ads price (suggest $2.99), approval.
+- `store/privacy-policy.md` not created; the published policy is `docs/privacy/app-001.md` (single source, avoids two copies).
+- Remove-ads product `remove_ads` must be created and Active in Play Console. AdMob ids still empty (stage 8 release).
+
+Next stage needs to know:
+- After approval: Director guide (Play Console forms, create the product, tester order). Release stage needs real AdMob ids and Play upload. Fill production-access answers at stage 10 from real test dates and feedback.
+
+Files to read:
+- apps/app-001/gates/gate-3.md, apps/app-001/store/play-answers.md
