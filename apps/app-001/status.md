@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | gate-3 |
+| Status | releasing (Gate 3 approved; preparing upload to closed testing) |
 | Started | 2026-12-02 |
 | Idea | A — Spin wheel decision picker |
 | Monetization | Free with one banner ad, plus a one-time purchase to remove ads (as recommended in the packet) |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-02 | Gate 3 | "Approve, $2.99, keep Fair Spin: Wheel Picker" |
 | 2026-12-02 | Codemagic "app-001: check" | "green" |
 | 2026-12-02 | Build (app id) | "Id ok" (confirms com.aspstudio.fairspin) |
 | 2026-12-02 | Design Gate | "Approve B" |
@@ -26,5 +27,5 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- Gate 3 (see gates/gate-3.md): contact email, remove-ads price (suggested $2.99), ok on the name and the tester service.
+- Contact email: the Director types it into Play Console (never recorded here).
 - Play account fee: paid (Director said "25$ was payed", 2026-12-02)

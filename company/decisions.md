@@ -4,6 +4,7 @@ Newest first. Every Director decision is recorded here with the date and the rea
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-02 | Director: "Approve, $2.99, keep Fair Spin: Wheel Picker" — Gate 3 approved for app-001; remove-ads costs $2.99 once; tester service Testers Community ($15) as recommended | Listing, policy answers and checks ready |
 | 2026-12-02 | Director: "25$ was payed" — the one-time Google Play developer account fee is already paid | No account fee in any cycle budget from now on |
 | 2026-12-02 | Director: "Id ok" — app-001's permanent Google Play app id is com.aspstudio.fairspin | It can never change after the first upload, so it needed the Director's confirmation |
 | 2026-12-02 | Director: "Approve B" — app-001 uses design option B, Warm Coral | Chosen over the recommended option A; the Director preferred the warmer, more playful look |

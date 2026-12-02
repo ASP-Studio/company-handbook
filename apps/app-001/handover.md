@@ -212,3 +212,20 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/gates/gate-3.md, apps/app-001/store/play-answers.md
+
+## 2026-12-02 — Gate 3 — Coordinator
+
+Done:
+- Director: "Approve, $2.99, keep Fair Spin: Wheel Picker". Status set to releasing.
+
+Decisions made, and why:
+- Name Fair Spin: Wheel Picker; remove_ads at $2.99 one time; testers: Testers Community, $15 (recommended in the packet; Director to read refund terms first).
+
+Open problems:
+- PR #4 must be merged so the privacy page goes live before submission. Real AdMob ids still empty.
+
+Next stage needs to know:
+- Release: prepare the release build and a numbered Director guide (templates/director-steps.md) covering: merge PR #4 and check the privacy page; create the app in Play Console; AdMob account and app/banner ids; store listing from store/listing.md and answers from store/play-answers.md; remove_ads product at $2.99; Codemagic release build; upload to closed testing; order testers.
+
+Files to read:
+- apps/app-001/store/, apps/app-001/gates/gate-3.md, codemagic.yaml, app-template/README.md
