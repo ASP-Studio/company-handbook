@@ -26,4 +26,4 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- Is the $25 Google Play developer account fee already paid? (not recorded)
+- [none] (Play account fee: Director said "25$ was payed", 2026-12-02)
