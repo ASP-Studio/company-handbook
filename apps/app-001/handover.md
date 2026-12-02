@@ -258,3 +258,11 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/release/director-steps.md, apps/app-001/release/release-notes.md, apps/app-001/store/play-answers.md, apps/app-001/store/listing.md
+
+## 2026-12-02 — Release Part 1 — Coordinator
+
+Done:
+- PR #5 merged into main. Director: "privacy page is live" (asp-studio.github.io/company-handbook/privacy/app-001.html).
+
+Next stage needs to know:
+- Waiting for Part 2: the Director pastes the AdMob App ID and banner Ad unit ID; Coordinator fills them into the app, pushes, then the Director runs the release build (Part 7).
