@@ -17,14 +17,14 @@ class AppConfig {
 
   /// Monetization switches, set from the Gate 1 + 2 decision.
   static const hasAds = true;
-  static const hasRemoveAdsPurchase = true;
+  static const hasRemoveAdsPurchase = false; // Director 2026-12-02: ads only for now
 
   /// Google Play product id of the one-time "remove ads" purchase.
   static const removeAdsProductId = 'remove_ads';
 
   /// Real AdMob banner unit id. Used only in release builds.
   /// Leave empty until the Director has created the ad unit in AdMob.
-  static const releaseBannerAdUnitId = '';
+  static const releaseBannerAdUnitId = 'ca-app-pub-4379297573157239/2469185896';
 
   /// Google's public test banner unit id. Used in every non-release build.
   static const testBannerAdUnitId = 'ca-app-pub-3940256099942544/9214589741';

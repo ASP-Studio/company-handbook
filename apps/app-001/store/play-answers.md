@@ -79,7 +79,7 @@ Before submitting, compare this table with Google's current AdMob guide for the 
 | Shares the user's location with other users | No |
 | User-generated content visible to others | No. What people type stays on their phone |
 | Unrestricted web access or links to browse the web | No (the only link is the privacy policy and Google's ad consent form) |
-| Digital purchases | **Yes** (one in-app purchase to remove ads) |
+| Digital purchases | **No** (changed 2026-12-02: the Director chose ads only for now; no purchase in the app) |
 | Ads | The questionnaire does not rate ads. Ads are declared separately above |
 
 Expected result: lowest age group, such as Everyone / PEGI 3 / USK 0 / ESRB Everyone. This is the expected result, not a promise. Whatever the questionnaire returns is what applies.

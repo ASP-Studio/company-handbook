@@ -5,7 +5,7 @@
 | Status | releasing (Gate 3 approved; release guide written; waiting for the privacy page, AdMob ids and the Play upload) |
 | Started | 2026-12-02 |
 | Idea | A — Spin wheel decision picker |
-| Monetization | Free with one banner ad, plus a one-time purchase to remove ads (as recommended in the packet) |
+| Monetization | Free with one banner ad only (remove-ads purchase dropped for now, Director "option B", 2026-12-02) |
 | Design | Option B, Warm Coral (tap the wheel to spin; choices as coloured tags; result slides up from the bottom). Pictures in design/chosen/ |
 | Uploaded to closed testing | [date — monthly milestone] |
 | Earliest production-access application | [date] |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-02 | Monetization change (merchant account) | "option B" (ads only; no remove-ads purchase for now) |
 | 2026-12-02 | Gate 3 | "Approve, $2.99, keep Fair Spin: Wheel Picker" |
 | 2026-12-02 | Codemagic "app-001: check" | "green" |
 | 2026-12-02 | Build (app id) | "Id ok" (confirms com.aspstudio.fairspin) |

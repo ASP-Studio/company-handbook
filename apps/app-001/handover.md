@@ -258,3 +258,32 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/release/director-steps.md, apps/app-001/release/release-notes.md, apps/app-001/store/play-answers.md, apps/app-001/store/listing.md
+
+## 2026-12-02 — Release Part 1 — Coordinator
+
+Done:
+- PR #5 merged into main. Director: "privacy page is live" (asp-studio.github.io/company-handbook/privacy/app-001.html).
+
+Next stage needs to know:
+- Waiting for Part 2: the Director pastes the AdMob App ID and banner Ad unit ID; Coordinator fills them into the app, pushes, then the Director runs the release build (Part 7).
+
+## 2026-12-02 — Release Part 2 — Coordinator
+
+Done:
+- Director created the AdMob app and banner (screenshot). Real ids filled in: app id in android/gradle.properties, banner id in lib/app_config.dart. Release config check passes locally; analysis clean; 51 tests pass.
+
+Next stage needs to know:
+- Codemagic "app-001: release" must run on branch ccr-a7c5de6c-gyjxed (main does not have the ids until the next merge).
+
+## 2026-12-02 — Monetization change — Coordinator
+
+Done:
+- Play Console required a Google Payments merchant account for one-time products. Director chose "option B": ads only for now.
+- App: hasRemoveAdsPurchase switched off (settings show no purchase); privacy screen line made conditional; test added. Analysis clean; tests pass.
+- Listing full description, privacy policy and content-rating answer (digital purchases: No) updated.
+
+Open problems:
+- Director must re-paste the full description and change "Digital purchases" to No in the content rating. Privacy policy change goes live only after the next merge to main.
+
+Next stage needs to know:
+- To bring the purchase back later: merchant account, switch on hasRemoveAdsPurchase, restore listing and privacy text, create remove_ads.

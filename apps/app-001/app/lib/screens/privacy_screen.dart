@@ -21,8 +21,8 @@ class PrivacyScreen extends StatelessWidget {
             '• There are no accounts and no sign-in.\n'
             '• What you enter stays on this phone.\n'
             '• ${AppConfig.hasAds ? 'Ads are provided by Google AdMob, which may '
-                      'use your device\'s advertising ID as described in the full policy.' : 'The app shows no ads.'}\n'
-            '• Purchases are handled by Google Play. We never see your payment details.',
+                      'use your device\'s advertising ID as described in the full policy.' : 'The app shows no ads.'}'
+            '${AppConfig.hasRemoveAdsPurchase ? '\n• Purchases are handled by Google Play. We never see your payment details.' : ''}',
           ),
           const SizedBox(height: 24),
           FilledButton.tonalIcon(
