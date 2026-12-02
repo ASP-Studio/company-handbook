@@ -2,11 +2,11 @@
 
 | Field | Value |
 | --- | --- |
-| Status | design-gate |
+| Status | releasing (Gate 3 approved; release guide written; waiting for the privacy page, AdMob ids and the Play upload) |
 | Started | 2026-12-02 |
 | Idea | A — Spin wheel decision picker |
 | Monetization | Free with one banner ad, plus a one-time purchase to remove ads (as recommended in the packet) |
-| Design | [chosen option, after the Design Gate] |
+| Design | Option B, Warm Coral (tap the wheel to spin; choices as coloured tags; result slides up from the bottom). Pictures in design/chosen/ |
 | Uploaded to closed testing | [date — monthly milestone] |
 | Earliest production-access application | [date] |
 | Live since | [date] |
@@ -18,9 +18,18 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-02 | Gate 3 | "Approve, $2.99, keep Fair Spin: Wheel Picker" |
+| 2026-12-02 | Codemagic "app-001: check" | "green" |
+| 2026-12-02 | Build (app id) | "Id ok" (confirms com.aspstudio.fairspin) |
+| 2026-12-02 | Design Gate | "Approve B" |
 | 2026-12-02 | Gate 1 + 2 (confirmed) | "Keep Fair Spin, continue here" |
 | 2026-12-02 | Gate 1 + 2 | "approved idea A" (taken as approving the packet's recommendation for A: free with banner plus one-time remove-ads, and about $15 tester spend) |
 
 ## Open questions for the Director
 
-- Is the $25 Google Play developer account fee already paid? (not recorded)
+- Privacy page: PR #4 was already merged on 2 Dec and holds only the research and design. The privacy page and the rest of app-001 are on the branch ccr-a7c5de6c-gyjxed, not on main. A new pull request to main is needed; the Coordinator opens it (Release did not open one).
+- AdMob ids: app id and banner ad unit id, from the Director's AdMob account (Part 2 of the guide). Not yet in the app.
+- Remove-ads product price: $2.99 (decided at Gate 3), to be entered in Play Console.
+- Tester service: Testers Community, $15 for 15 testers. Director reads the refund terms before paying.
+- Contact email: the Director types it into Play Console (never recorded here).
+- Play account fee: paid (Director said "25$ was payed", 2026-12-02)

@@ -26,4 +26,4 @@ Newest first. What the Director chose, liked or rejected.
 
 | Date | App | Lesson |
 | --- | --- | --- |
-| 2026-12-02 | app-001 | (Design Gate pending. Starting points used: soft colours only, no gold or casino cues; result shown as a clear card or sheet with next actions; light and dark mode shown side by side; icons with no text, checked at small size.) |
+| 2026-12-02 | app-001 | Director chose B (Warm Coral, playful, tap-the-wheel) over the recommended calm option A: a warm, friendly look is welcome. Kept from all options: soft colours, no gold or casino cues, result as a sheet with next actions, text-free icons. |

@@ -71,3 +71,190 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/gates/design-gate.md
+
+## 2026-12-02 — Design Gate — Coordinator
+
+Done:
+- Director answered "Approve B". Option B pictures copied to design/chosen/. House style lesson recorded.
+
+Decisions made, and why:
+- Option B, Warm Coral, as drawn (no mix). Director chose it over the recommended A.
+
+Open problems:
+- First-time users may not see that the wheel is the button: keep the "Tap the wheel to spin" line and make the centre "TAP" obvious; consider a gentle hint on first launch.
+- Whether the $25 Play account fee is paid is still not recorded.
+
+Next stage needs to know:
+- Builder: build from app-template/ using design/chosen/ and the Idea A notes in research.md. One bottom banner only, no ad before a spin, no full-screen ads, wheels saved on the phone, dark mode, one-time remove-ads purchase.
+
+Files to read:
+- apps/app-001/design/chosen/, apps/app-001/research.md (Idea A), app-template/README.md
+
+## 2026-12-02 — Build — Builder
+
+Done:
+- App built in `apps/app-001/app/` from the shared template, design B (Warm Coral). Working name in the app: "Fair Spin" (store title "Fair Spin: Wheel Picker" is for the listing stage).
+- What it does: tap the wheel (centre "TAP") to spin, with the line "Tap the wheel to spin" always shown; the wheel turns about 4 seconds and stops on a random choice; the result slides up from the bottom with "Spin again" and "Remove it"; choices are coloured tags with "+ Add" (tap a tag to rename or remove it; "+ Add" stays open so several can be typed in a row); "My wheels" (list icon) holds several wheels (create, open, rename, delete; the last one cannot be deleted); all saved on the phone only; light and dark mode (follows the phone, or set in Settings); settings, privacy screen and remove-ads purchase come from the template. First start has one starter wheel, "Lunch ideas" (six food choices, as in the design).
+- Ads: one small banner at the very bottom of the main screen only, none on the first launch, no full-screen ads, nothing before a spin (template behaviour, untouched). The result sheet sits above the banner, as drawn.
+- First-launch hint: the TAP button pulses a few times until the first spin has happened (answers the open problem from the Design Gate).
+- Fairness: the winner is drawn first, evenly, with the phone's secure random generator, and the wheel is then turned to stop inside that slice (never on a slice edge), so what is announced is always the slice under the pointer.
+- Privacy policy written: `docs/privacy/app-001.md` (published address set in the app: .../privacy/app-001.html on GitHub Pages).
+- Codemagic: workflows `app-001: check` and `app-001: release` added to `codemagic.yaml`.
+- App icon: drawn from the approved `icon.svg` (all five launcher sizes).
+- Libraries: no new ones. Same six as the template (material_ui, google_mobile_ads, in_app_purchase, shared_preferences, package_info_plus, url_launcher), all from Google or the Flutter team, all commercial-use licences (BSD-3-Clause or Apache-2.0).
+
+Tested (in this cloud session, Flutter 3.50.1, the version pinned in codemagic.yaml):
+- Code check: no issues.
+- Automated tests: 51 passed, 0 failed. They include: every wheel size from 2 to 24 choices wins evenly (60,000 spins each, every choice within 6 standard deviations of its fair share) and the same with the real secure generator; the slice under the pointer is always the announced winner in every layout; the wheel stops well inside the slice; save and reopen keeps wheels, choices and the open wheel; deleted wheels stay deleted; damaged saved data falls back safely; screen tests open every screen (main, result sheet, add/edit choices, My wheels with create/switch/rename/delete, settings, privacy) and the largest-font small-phone run.
+- Store screenshots: made locally and looked at (light and dark; main, result, My wheels) in `apps/app-001/app/test/screenshots/`. They match design B closely.
+
+Not run:
+- The Android test build (`flutter build apk`) and the real-phone behaviour: no Android toolkit in this container. Codemagic's `app-001: check` will run it. Ads, the purchase and the animation feel have therefore not been seen on a phone; Google Play's pre-launch report covers that later.
+
+Changes from the design, and why:
+- Buttons and backgrounds use the exact coral and cream colours from the pictures (Material's generated colours were browner). Dark mode uses the picture's orange.
+- Tapping a tag opens a small edit box (rename or remove) instead of a delete cross, to keep tags clean as drawn. Not in the pictures: "My wheels" screen, edit box, empty-wheel look (grey wheel with "Add choices below").
+- The back arrow is hidden on the main screen so the result sheet does not add one.
+- Wheel text turns to stay upright on the left half; names longer than the slice are shortened with "...".
+
+Decisions made, and why:
+- Google Play app id chosen: `com.aspstudio.fairspin`. It can never change after the first upload, so the Coordinator should confirm it with the Director before the release stage.
+- Limits: 24 choices per wheel, 24 letters per choice, 30 letters per wheel name, no duplicate choices (any letter case), at least 2 choices to spin. Keeps the wheel readable and the results unambiguous.
+- Result sheet uses a bottom sheet that lives above the banner (not a pop-up over it), so the banner stays visible and untouched.
+
+Known limitations:
+- Equal chance for every choice only; no weights or "spin more than once" mode.
+- No sound, no vibration.
+- The slice text gets small with many choices (24 is the practical limit).
+- The result sheet covers the lower part of the tags while it is open; swipe it down or tap the wheel to continue.
+- The Remove ads entry shows "not available" in screenshots because Google Play is not reachable in tests (template behaviour).
+
+Open problems:
+- Director step: start the Codemagic build "app-001: check" on branch ccr-a7c5de6c-gyjxed (needs the Android build to pass).
+- Real ad ids (`asp.admobAppId`, `releaseBannerAdUnitId`) are still empty on purpose; the release workflow refuses to build until they are filled (stage 8).
+- Whether the $25 Play account fee is paid is still not recorded.
+- Android is the only target; the `material_ui` package from the template was used as is.
+
+Next stage needs to know:
+- Checker: run the quality checklist. Look at the tap-target sizes, the first-launch pulse, and a long choice name on the wheel in the screenshots. Check that "Spin again" and "Remove it" are the only two actions in the sheet.
+- Store and compliance: target age adults and teens (not a children's app); avoid gambling words (no "jackpot", "prize", "bet", "lucky"); no trademarked names in the title; privacy policy is at `docs/privacy/app-001.md`; the listing must state the real differences (no ads before a spin, no full-screen ads, wheels saved free, dark mode, pay once to remove the banner).
+
+Files to read:
+- apps/app-001/app/lib/wheel/ (core logic), apps/app-001/app/test/, apps/app-001/app/test/screenshots/
+
+
+## 2026-12-02 — Build confirmed — Coordinator
+
+Done:
+- Director ran Codemagic "app-001: check" on branch ccr-a7c5de6c-gyjxed: "green". App id com.aspstudio.fairspin confirmed ("Id ok"). Status set to checking.
+
+Open problems:
+- $25 Play account fee still not recorded as paid.
+
+Next stage needs to know:
+- Checker: the Codemagic check passed, so analysis, tests and a test build are green in the cloud. Ads, purchase and real-phone feel are still unseen (pre-launch report later).
+
+## 2026-12-02 — Check — Checker
+
+Done:
+- Checked the build against the quality checklist, the approved design (Option B), the charter rules and the privacy policy. Full results in `apps/app-001/store/check-results.md`.
+- Re-ran here (Flutter 3.50.1, found at `/tmp/claude-0/fl/flutter`, not on the PATH): analysis clean; 51 automated and screen tests passed; store screenshots regenerated and identical to the committed ones.
+- Store screenshots (light and dark, phone size) saved in `apps/app-001/store/screenshots/`.
+- No app code changed. Status not changed. Nothing committed.
+
+Decisions made, and why:
+- No serious problem found, so not sent back to the Builder yet. Two small items are listed for the Builder (A and B below) and one rule needs confirming (C).
+
+Open problems:
+- A. Black outline around "New wheel" on My wheels (light and dark). Visible in store picture 3. Not keyboard focus; the source was not found. Replacing the floating button with a plain full-width button at the bottom removes it in the test. Changes the look, so Coordinator to decide. Picture 3 should be re-made after the fix.
+- B. Pasta slice and tag text contrast: 3.18:1 (light) and 3.85:1 (dark) against 4.5:1 for small text. Minor; Builder to adjust in `lib/wheel/palette.dart`.
+- C. "No ad before a spin": the banner shows on the main screen from the second launch, before the first spin, as in the approved picture. Read as "no full-screen or interrupting ad before a spin" it passes. Coordinator to confirm the wording with the Director before the listing text.
+- Not checkable here: ads on a real phone, the Play purchase and ad-free survival, the pre-launch report (after upload), the live privacy page address (this session could not reach it), landscape.
+- The $25 Play account fee is still not recorded as paid.
+
+Next stage needs to know:
+- Coordinator: read `store/check-results.md`. Decide A (Builder fix or accept), send B to the Builder, confirm C with the Director, then assemble the Gate 3 packet. Pass to Gate 3 only after the Coordinator is satisfied with A and B.
+- Store and compliance (later): listing must state the real differences: one small banner on the main screen only (it can show before the first spin, as in the approved picture), no full-screen ads, wheels saved free, dark mode, pay once to remove the banner. Check the privacy page address from a browser.
+
+Files to read:
+- apps/app-001/store/check-results.md, apps/app-001/store/screenshots/
+
+## 2026-12-02 — Check follow-up — Coordinator
+
+Done:
+- Fixed checker items A (test-picture shadow outline) and B (Pasta contrast). Settled C: bottom banner on the main screen meets "no ad before a spin". Screenshots re-made; 51 tests pass.
+
+Next stage needs to know:
+- Store and compliance: listing may promise "no full-screen ads, no ad before a spin, every wheel free, dark mode, wheels saved on the phone". Screenshots in store/screenshots/. App id com.aspstudio.fairspin. Play account fee paid; tester spend about $15–20.
+
+## 2026-12-02 — Store and compliance — Store and compliance
+
+Done:
+- Wrote `store/listing.md` (title "Fair Spin: Wheel Picker", 23 chars; short 71; full about 2,190), `store/play-answers.md` (privacy URL, app access, ads, target audience 13+, advertising ID, Data safety, content rating, other forms, in-app product), `store/production-access-answers.md` (early draft with [FILL] blanks for stage 10).
+- Fixed `docs/privacy/app-001.md`: ad data listed in full (ad ID and device IDs, approximate location, ad interactions, crash and performance data), no full-screen ads, Android backup note, audience wording, purchase note.
+- Made `store/icon-512.png` from the approved icon.svg (design/chosen/store-icon.png is a preview sheet, not uploadable) and `store/feature-graphic-1024x500.png` (new, simple).
+- Drafted `gates/gate-3.md`. Status set to gate-3, register updated.
+
+Decisions made, and why:
+- Keep "Fair Spin: Wheel Picker". Search found no exact match; close names are other developers' "Spin the Wheel - Fair Picker" and "Spin the Wheel: Random Choice". Alternative if wanted: "Fair Spin: Decision Wheel".
+- Audience: 13-15, 16-17, 18+. Category: Tools.
+- Tester service: Testers Community, $15, 15 testers (search on 2 Dec still showed $15; refund wording varies by page). Others in `company/budget.md`.
+
+Open problems:
+- Google's help pages and tester sites could not be opened (network); policy checklist done from knowledge; prices only via search results. Data safety table must be compared with Google's current AdMob disclosure guide when filling the form.
+- Privacy page live address not checked (Director to open it).
+- Director to supply: contact email, remove-ads price (suggest $2.99), approval.
+- `store/privacy-policy.md` not created; the published policy is `docs/privacy/app-001.md` (single source, avoids two copies).
+- Remove-ads product `remove_ads` must be created and Active in Play Console. AdMob ids still empty (stage 8 release).
+
+Next stage needs to know:
+- After approval: Director guide (Play Console forms, create the product, tester order). Release stage needs real AdMob ids and Play upload. Fill production-access answers at stage 10 from real test dates and feedback.
+
+Files to read:
+- apps/app-001/gates/gate-3.md, apps/app-001/store/play-answers.md
+
+## 2026-12-02 — Gate 3 — Coordinator
+
+Done:
+- Director: "Approve, $2.99, keep Fair Spin: Wheel Picker". Status set to releasing.
+
+Decisions made, and why:
+- Name Fair Spin: Wheel Picker; remove_ads at $2.99 one time; testers: Testers Community, $15 (recommended in the packet; Director to read refund terms first).
+
+Open problems:
+- PR #4 must be merged so the privacy page goes live before submission. Real AdMob ids still empty.
+
+Next stage needs to know:
+- Release: prepare the release build and a numbered Director guide (templates/director-steps.md) covering: merge PR #4 and check the privacy page; create the app in Play Console; AdMob account and app/banner ids; store listing from store/listing.md and answers from store/play-answers.md; remove_ads product at $2.99; Codemagic release build; upload to closed testing; order testers.
+
+Files to read:
+- apps/app-001/store/, apps/app-001/gates/gate-3.md, codemagic.yaml, app-template/README.md
+
+## 2026-12-02 — Release preparation — Release
+
+Done:
+- Wrote the Director's guide in 11 parts: `apps/app-001/release/director-steps.md` (merge privacy pull request, AdMob app and banner, Play app, store listing, policy forms, remove_ads product, Codemagic release build, closed testing upload, testers list, tester service order, pre-launch screenshot).
+- Wrote `apps/app-001/release/release-notes.md`: version 1.0.0, release notes "First release".
+- No repository code changed. AdMob ids are still empty in `lib/app_config.dart` and `android/gradle.properties`, as intended. Nothing committed or pushed.
+- Status and register updated.
+
+Decisions made, and why:
+- The guide uses the AdMob app as "not listed on a store" at first, because the Play app does not exist yet; link later if AdMob asks.
+- Remove-ads product step is placed before the upload, with a note that Play may need an uploaded build first, and a fallback to return after Part 8.
+
+Open problems:
+- The privacy page is not live. PR #4 (merged 2 Dec) only held the research and design. Branch ccr-a7c5de6c-gyjxed has 30 commits that are not on main, including `docs/privacy/app-001.md`. A new pull request from this branch to main is needed before Part 1 of the guide can be done. Not opened here.
+- The GitHub Pages address was not checked (the proxy refuses the Pages API), so it is unknown whether the page is served from the path used.
+- AdMob ids: needed from the Director (Part 2). After they arrive, the Coordinator must put them in the two files and push the branch before the Codemagic release run, because Codemagic builds from the branch.
+- Release build check: `release_config_check` will refuse to build until the ids are in. This is expected.
+- Play requirements not confirmed (could not open Google's help pages): payments profile before creating the in-app product, and whether the product needs an uploaded build first. The guide covers both as possible blockers.
+- Testers Community refund wording: the Director reads it before paying (Part 10).
+- Play data safety table: the Director compares it with Google's AdMob disclosure guide before submitting (Part 5).
+
+Next stage needs to know:
+- Coordinator: open the pull request from ccr-a7c5de6c-gyjxed to main (privacy page), send its link to the Director, and tell the Director which part is next.
+- Coordinator: when the Director sends the two AdMob ids, fill `asp.admobAppId` in `android/gradle.properties` and `releaseBannerAdUnitId` in `lib/app_config.dart`, commit, and push the branch. Then ask the Director to run "app-001: release" on that branch.
+- Release (later): after the upload, ask for the pre-launch report screenshot about a day later (Part 11), then record the closed testing date in status.md and calculate the production date (14 days with at least 12 testers opted in).
+
+Files to read:
+- apps/app-001/release/director-steps.md, apps/app-001/release/release-notes.md, apps/app-001/store/play-answers.md, apps/app-001/store/listing.md

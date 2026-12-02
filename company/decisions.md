@@ -4,6 +4,10 @@ Newest first. Every Director decision is recorded here with the date and the rea
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-02 | Director: "Approve, $2.99, keep Fair Spin: Wheel Picker" — Gate 3 approved for app-001; remove-ads costs $2.99 once; tester service Testers Community ($15) as recommended | Listing, policy answers and checks ready |
+| 2026-12-02 | Director: "25$ was payed" — the one-time Google Play developer account fee is already paid | No account fee in any cycle budget from now on |
+| 2026-12-02 | Director: "Id ok" — app-001's permanent Google Play app id is com.aspstudio.fairspin | It can never change after the first upload, so it needed the Director's confirmation |
+| 2026-12-02 | Director: "Approve B" — app-001 uses design option B, Warm Coral | Chosen over the recommended option A; the Director preferred the warmer, more playful look |
 | 2026-12-02 | Director: "Keep Fair Spin, continue here" — app-001 stays the spin wheel picker approved at Gate 1 + 2; the duplicate Team Maker research from a second session is withdrawn and kept in `apps/idea-bank/` for a later cycle | The Gate 1 + 2 approval stands; Team Maker remains a good candidate for app-002 |
 | 2026-12-02 | Director confirmed: "the privacy-policy website is switched on" (and later "Part 4 done, website shows") — Phase 2 setup complete | GitHub Pages now serves the privacy policies from docs/ |
 | 2026-12-02 | Director: "approved idea A" — app-001 is the spin wheel picker, free with one banner ad plus a one-time remove-ads purchase; tester spend about $15 | Largest proven demand; leading apps lose ratings over aggressive ads and subscriptions |
