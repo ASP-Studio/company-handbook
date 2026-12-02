@@ -4,4 +4,4 @@ Every app the company has started, newest first. The Coordinator updates this at
 
 | App id | Name | Type | Monetization | Status | Uploaded to closed testing | Live since | Next step |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | No apps yet | | | | | | Phase 2 complete (2 Dec 2026): template check green, privacy policy website live. Waiting for the Director's "Start a new app cycle" |
+| app-001 | (after Gate 1 + 2) | Utility (to be chosen) | (Gate 1 + 2) | researching | | | Market scout researching ideas, then Gate 1 + 2 |
