@@ -153,3 +153,36 @@ Open problems:
 
 Next stage needs to know:
 - Checker: the Codemagic check passed, so analysis, tests and a test build are green in the cloud. Ads, purchase and real-phone feel are still unseen (pre-launch report later).
+
+## 2026-12-02 — Check — Checker
+
+Done:
+- Checked the build against the quality checklist, the approved design (Option B), the charter rules and the privacy policy. Full results in `apps/app-001/store/check-results.md`.
+- Re-ran here (Flutter 3.50.1, found at `/tmp/claude-0/fl/flutter`, not on the PATH): analysis clean; 51 automated and screen tests passed; store screenshots regenerated and identical to the committed ones.
+- Store screenshots (light and dark, phone size) saved in `apps/app-001/store/screenshots/`.
+- No app code changed. Status not changed. Nothing committed.
+
+Decisions made, and why:
+- No serious problem found, so not sent back to the Builder yet. Two small items are listed for the Builder (A and B below) and one rule needs confirming (C).
+
+Open problems:
+- A. Black outline around "New wheel" on My wheels (light and dark). Visible in store picture 3. Not keyboard focus; the source was not found. Replacing the floating button with a plain full-width button at the bottom removes it in the test. Changes the look, so Coordinator to decide. Picture 3 should be re-made after the fix.
+- B. Pasta slice and tag text contrast: 3.18:1 (light) and 3.85:1 (dark) against 4.5:1 for small text. Minor; Builder to adjust in `lib/wheel/palette.dart`.
+- C. "No ad before a spin": the banner shows on the main screen from the second launch, before the first spin, as in the approved picture. Read as "no full-screen or interrupting ad before a spin" it passes. Coordinator to confirm the wording with the Director before the listing text.
+- Not checkable here: ads on a real phone, the Play purchase and ad-free survival, the pre-launch report (after upload), the live privacy page address (this session could not reach it), landscape.
+- The $25 Play account fee is still not recorded as paid.
+
+Next stage needs to know:
+- Coordinator: read `store/check-results.md`. Decide A (Builder fix or accept), send B to the Builder, confirm C with the Director, then assemble the Gate 3 packet. Pass to Gate 3 only after the Coordinator is satisfied with A and B.
+- Store and compliance (later): listing must state the real differences: one small banner on the main screen only (it can show before the first spin, as in the approved picture), no full-screen ads, wheels saved free, dark mode, pay once to remove the banner. Check the privacy page address from a browser.
+
+Files to read:
+- apps/app-001/store/check-results.md, apps/app-001/store/screenshots/
+
+## 2026-12-02 — Check follow-up — Coordinator
+
+Done:
+- Fixed checker items A (test-picture shadow outline) and B (Pasta contrast). Settled C: bottom banner on the main screen meets "no ad before a spin". Screenshots re-made; 51 tests pass.
+
+Next stage needs to know:
+- Store and compliance: listing may promise "no full-screen ads, no ad before a spin, every wheel free, dark mode, wheels saved on the phone". Screenshots in store/screenshots/. App id com.aspstudio.fairspin. Play account fee paid; tester spend about $15–20.

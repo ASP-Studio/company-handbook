@@ -43,6 +43,9 @@ void main() {
       tester.view.physicalSize = const Size(1080, 1920);
       tester.view.devicePixelRatio = 2.625;
       addTearDown(tester.view.reset);
+      // Tests draw shadows as hard black outlines by default; store
+      // pictures must show real soft shadows.
+      debugDisableShadows = false;
 
       await tester.pumpWidget(
         await buildTestApp({'themeMode': mode, 'hasSpun': true}, 11),
@@ -68,6 +71,7 @@ void main() {
         find.byType(MaterialApp),
         matchesGoldenFile('screenshots/3-my-wheels-$mode.png'),
       );
+      debugDisableShadows = true;
     });
   }
 }

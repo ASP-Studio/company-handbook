@@ -9,7 +9,7 @@ class WheelPalette {
     Color(0xFFC2410C),
     Color(0xFFF59E6E),
     Color(0xFFFFD8BF),
-    Color(0xFFE2692C),
+    Color(0xFFB5501E),
     Color(0xFFFBBF93),
     Color(0xFF8B3A1B),
   ];
@@ -18,7 +18,7 @@ class WheelPalette {
     Color(0xFFFB923C),
     Color(0xFF9A4A24),
     Color(0xFFFFC8A2),
-    Color(0xFFC2652C),
+    Color(0xFFA84A1C),
     Color(0xFFFDBA8C),
     Color(0xFF6B3319),
   ];
