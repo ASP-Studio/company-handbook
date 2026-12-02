@@ -1,7 +1,7 @@
 # ASP Studio — cloud builds in Codemagic.
 #
 # Every app has two workflows, copied from the "app-template" pair below:
-#   <app-id>-check    tests, emulator run, store screenshots, test build
+#   <app-id>-check    code check, tests, store screenshots, test build
 #   <app-id>-release  signed app bundle for Google Play (after Gate 3 only)
 #
 # Secrets never appear here. The upload key is stored in Codemagic under
@@ -9,7 +9,10 @@
 # with the reference name "asp_upload_key".
 #
 # Free plan: 500 build minutes a month. A check run takes roughly
-# 10–15 minutes, a release run roughly 8 minutes.
+# 15–20 minutes, a release run roughly 15 minutes.
+#
+# Real-phone testing is done by Google Play's pre-launch report after the
+# upload to closed testing (Director decision, 2 December 2026).
 
 definitions:
   environment: &flutter_env
@@ -29,13 +32,6 @@ definitions:
     - &screenshots
       name: Store screenshots (light and dark)
       script: flutter test --tags screenshots --run-skipped --update-goldens
-    - &emulator_run
-      name: Run the app on an Android emulator
-      script: |
-        emulator -avd emulator -no-window -no-audio -no-boot-anim > /dev/null 2>&1 &
-        adb wait-for-device
-        until [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ]; do sleep 5; done
-        flutter test integration_test -d emulator-5554
     - &test_build
       name: Test build (test ads, not for Google Play)
       script: flutter build apk --debug
@@ -97,7 +93,6 @@ workflows:
       - *analyze
       - *unit_tests
       - *screenshots
-      - *emulator_run
       - *test_build
     artifacts: *check_artifacts
 
@@ -116,7 +111,6 @@ workflows:
   #     - *analyze
   #     - *unit_tests
   #     - *screenshots
-  #     - *emulator_run
   #     - *test_build
   #   artifacts: *check_artifacts
   #

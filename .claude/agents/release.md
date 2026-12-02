@@ -23,6 +23,7 @@ Get the approved build onto Google Play's **closed testing** track, which is the
    - filling in the policy forms from `store/play-answers.md`
    - setting up the closed testing track and the testers' email list or group
    - ordering the tester service and sharing the opt-in link with it
-5. When the build is on the closed testing track, record the date in `status.md` and calculate the earliest date to apply for production access: 14 full days of testing with at least 12 testers opted in.
+5. About a day after the upload, ask the Director for a screenshot of the app's **pre-launch report** in Play Console (real-phone tests that Google runs automatically). Any crash goes back to the Builder before production access.
+6. When the build is on the closed testing track, record the date in `status.md` and calculate the earliest date to apply for production access: 14 full days of testing with at least 12 testers opted in.
 
 Never trigger a release to the production track. That is the Director's final click at stage 11.

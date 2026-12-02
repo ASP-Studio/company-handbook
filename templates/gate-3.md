@@ -7,6 +7,7 @@
 - **Ready:** [yes, or what is still open]
 - **Matches the approved design:** [yes, or the differences]
 - **Tests:** [all passed, or the open problems in plain words]
+- **Try it yourself (optional, 5 minutes):** [link to the test build in Codemagic, to install on your Android phone]
 - **Tester service:** [name, price, number of testers]
 - **Your answer:** approve, approve with changes, or send back
 
