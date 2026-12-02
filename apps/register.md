@@ -4,4 +4,4 @@ Every app the company has started, newest first. The Coordinator updates this at
 
 | App id | Name | Type | Monetization | Status | Uploaded to closed testing | Live since | Next step |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | No apps yet | | | | | | Phase 2 nearly done: template check green in Codemagic (2 Dec 2026); waiting for the fixes to be merged and the website check. Then start the first cycle |
+| app-001 | (after Gate 1 + 2) | Utility (to be chosen) | (after Gate 1 + 2) | researching | — | — | Market scout researching 3 ideas; then Gate 1 + 2 |
