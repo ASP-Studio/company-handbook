@@ -266,3 +266,11 @@ Done:
 
 Next stage needs to know:
 - Waiting for Part 2: the Director pastes the AdMob App ID and banner Ad unit ID; Coordinator fills them into the app, pushes, then the Director runs the release build (Part 7).
+
+## 2026-12-02 — Release Part 2 — Coordinator
+
+Done:
+- Director created the AdMob app and banner (screenshot). Real ids filled in: app id in android/gradle.properties, banner id in lib/app_config.dart. Release config check passes locally; analysis clean; 51 tests pass.
+
+Next stage needs to know:
+- Codemagic "app-001: release" must run on branch ccr-a7c5de6c-gyjxed (main does not have the ids until the next merge).
