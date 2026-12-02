@@ -1,7 +1,7 @@
 # ASP Studio — cloud builds in Codemagic.
 #
 # Every app has two workflows, copied from the "app-template" pair below:
-#   <app-id>-check    tests, emulator run, store screenshots, test build
+#   <app-id>-check    code check, tests, store screenshots, test build
 #   <app-id>-release  signed app bundle for Google Play (after Gate 3 only)
 #
 # Secrets never appear here. The upload key is stored in Codemagic under
@@ -9,7 +9,10 @@
 # with the reference name "asp_upload_key".
 #
 # Free plan: 500 build minutes a month. A check run takes roughly
-# 10–15 minutes, a release run roughly 8 minutes.
+# 15–20 minutes, a release run roughly 15 minutes.
+#
+# Real-phone testing is done by Google Play's pre-launch report after the
+# upload to closed testing (Director decision, 2 December 2026).
 
 definitions:
   environment: &flutter_env
@@ -29,49 +32,6 @@ definitions:
     - &screenshots
       name: Store screenshots (light and dark)
       script: flutter test --tags screenshots --run-skipped --update-goldens
-    - &emulator_run
-      name: Run the app on an Android emulator
-      script: |
-        # Use the build machine's emulator, or make one; stop early with a
-        # clear message instead of waiting until the build times out.
-        AVD="$(emulator -list-avds | head -n 1)"
-        if [ -z "$AVD" ]; then
-          # None preinstalled on this machine type: make one (adds a few minutes).
-          if [ "$(uname -m)" = "arm64" ]; then ABI=arm64-v8a; else ABI=x86_64; fi
-          IMAGE="system-images;android-35;google_apis;$ABI"
-          echo "No emulator preinstalled; downloading $IMAGE"
-          SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
-          [ -n "$SDK" ] || SDK="$(dirname "$(dirname "$(command -v emulator)")")"
-          TOOLS="$(ls -d "$SDK"/cmdline-tools/latest/bin "$SDK"/cmdline-tools/*/bin "$SDK"/tools/bin 2>/dev/null | head -n 1)"
-          if [ -z "$TOOLS" ]; then
-            echo "Android SDK tools not found under '$SDK'."; ls "$SDK" "$SDK/cmdline-tools" 2>&1; exit 1
-          fi
-          echo "Using SDK tools in $TOOLS"
-          yes | "$TOOLS/sdkmanager" --install "$IMAGE" > /dev/null \
-            || { echo "Could not download $IMAGE"; exit 1; }
-          echo no | "$TOOLS/avdmanager" create avd -n asp_test -k "$IMAGE" -d pixel_6 \
-            || { echo "Could not create the emulator"; exit 1; }
-          AVD=asp_test
-        fi
-        echo "Starting emulator: $AVD"
-        emulator -avd "$AVD" -no-window -no-audio -no-boot-anim -no-snapshot \
-          > emulator.log 2>&1 &
-        EMU_PID=$!
-        booted=""
-        for i in $(seq 1 96); do
-          if [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ]; then
-            booted="yes"; break
-          fi
-          if ! kill -0 $EMU_PID 2>/dev/null; then break; fi # emulator quit
-          sleep 5
-        done
-        if [ -z "$booted" ]; then
-          echo "The emulator did not start. Last lines of its log:"
-          tail -n 40 emulator.log; adb devices; exit 1
-        fi
-        DEVICE="$(adb devices | awk 'NR>1 && $2=="device" {print $1; exit}')"
-        echo "Emulator ready: $DEVICE"
-        flutter test integration_test -d "$DEVICE" --timeout 5m
     - &test_build
       name: Test build (test ads, not for Google Play)
       script: flutter build apk --debug
@@ -134,7 +94,6 @@ workflows:
       - *unit_tests
       - *screenshots
       - *test_build
-      - *emulator_run
     artifacts: *check_artifacts
 
   # ---------------------------------------------------------------
@@ -153,7 +112,6 @@ workflows:
   #     - *unit_tests
   #     - *screenshots
   #     - *test_build
-  #     - *emulator_run
   #   artifacts: *check_artifacts
   #
   # app-001-release:

@@ -8,7 +8,8 @@ The Checker marks each line pass or fail before Gate 3.
 - [ ] Automated tests cover the core logic, and all pass
 - [ ] Data the user enters is kept after closing and reopening the app
 - [ ] Works with no internet connection, except for ads
-- [ ] No crashes in the emulator run
+- [ ] The screen tests open every screen of the app without errors
+- [ ] No crashes in Google Play's pre-launch report (checked after the upload to closed testing, before production access)
 
 ## Looks right
 

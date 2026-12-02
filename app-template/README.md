@@ -20,7 +20,6 @@ on the Director's computer.
 | Remove-ads purchase | `lib/core/purchases.dart` | One-time Google Play purchase; restored automatically after reinstalling |
 | Theme | `lib/core/theme.dart` | Material Design 3 from the one accent colour; light and dark |
 | Tests | `test/` | Logic and screen tests; `store_screenshots_test.dart` makes the store pictures |
-| Emulator run | `integration_test/app_test.dart` | Opens every screen on a real Android emulator in Codemagic |
 | Signing | `android/app/build.gradle.kts` | Uses the upload key from Codemagic; no key ever in the repository |
 
 ## Starting a new app
@@ -40,8 +39,10 @@ on the Director's computer.
    approved icon from `apps/<app-id>/design/chosen/`.
 6. Replace the EXAMPLE feature: `lib/example/`, the body of the main
    screen, `test/example_tally_test.dart`, and the steps in
-   `integration_test/app_test.dart` and `test/store_screenshots_test.dart`
-   that use it.
+   `test/app_flow_test.dart` and `test/store_screenshots_test.dart` that
+   use it. The screen tests in `test/app_flow_test.dart` must open every
+   screen of the app: they stand in for a phone run until the pre-launch
+   report.
 7. Copy the two commented app workflows at the bottom of
    `codemagic.yaml` and change `app-001` to the new app id.
 8. Write the privacy policy at `docs/privacy/<app-id>.md` from
