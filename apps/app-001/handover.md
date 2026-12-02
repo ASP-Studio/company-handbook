@@ -229,3 +229,32 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/store/, apps/app-001/gates/gate-3.md, codemagic.yaml, app-template/README.md
+
+## 2026-12-02 — Release preparation — Release
+
+Done:
+- Wrote the Director's guide in 11 parts: `apps/app-001/release/director-steps.md` (merge privacy pull request, AdMob app and banner, Play app, store listing, policy forms, remove_ads product, Codemagic release build, closed testing upload, testers list, tester service order, pre-launch screenshot).
+- Wrote `apps/app-001/release/release-notes.md`: version 1.0.0, release notes "First release".
+- No repository code changed. AdMob ids are still empty in `lib/app_config.dart` and `android/gradle.properties`, as intended. Nothing committed or pushed.
+- Status and register updated.
+
+Decisions made, and why:
+- The guide uses the AdMob app as "not listed on a store" at first, because the Play app does not exist yet; link later if AdMob asks.
+- Remove-ads product step is placed before the upload, with a note that Play may need an uploaded build first, and a fallback to return after Part 8.
+
+Open problems:
+- The privacy page is not live. PR #4 (merged 2 Dec) only held the research and design. Branch ccr-a7c5de6c-gyjxed has 30 commits that are not on main, including `docs/privacy/app-001.md`. A new pull request from this branch to main is needed before Part 1 of the guide can be done. Not opened here.
+- The GitHub Pages address was not checked (the proxy refuses the Pages API), so it is unknown whether the page is served from the path used.
+- AdMob ids: needed from the Director (Part 2). After they arrive, the Coordinator must put them in the two files and push the branch before the Codemagic release run, because Codemagic builds from the branch.
+- Release build check: `release_config_check` will refuse to build until the ids are in. This is expected.
+- Play requirements not confirmed (could not open Google's help pages): payments profile before creating the in-app product, and whether the product needs an uploaded build first. The guide covers both as possible blockers.
+- Testers Community refund wording: the Director reads it before paying (Part 10).
+- Play data safety table: the Director compares it with Google's AdMob disclosure guide before submitting (Part 5).
+
+Next stage needs to know:
+- Coordinator: open the pull request from ccr-a7c5de6c-gyjxed to main (privacy page), send its link to the Director, and tell the Director which part is next.
+- Coordinator: when the Director sends the two AdMob ids, fill `asp.admobAppId` in `android/gradle.properties` and `releaseBannerAdUnitId` in `lib/app_config.dart`, commit, and push the branch. Then ask the Director to run "app-001: release" on that branch.
+- Release (later): after the upload, ask for the pre-launch report screenshot about a day later (Part 11), then record the closed testing date in status.md and calculate the production date (14 days with at least 12 testers opted in).
+
+Files to read:
+- apps/app-001/release/director-steps.md, apps/app-001/release/release-notes.md, apps/app-001/store/play-answers.md, apps/app-001/store/listing.md
