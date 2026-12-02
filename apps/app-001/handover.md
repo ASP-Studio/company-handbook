@@ -89,3 +89,56 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/design/chosen/, apps/app-001/research.md (Idea A), app-template/README.md
+
+## 2026-12-02 — Build — Builder
+
+Done:
+- App built in `apps/app-001/app/` from the shared template, design B (Warm Coral). Working name in the app: "Fair Spin" (store title "Fair Spin: Wheel Picker" is for the listing stage).
+- What it does: tap the wheel (centre "TAP") to spin, with the line "Tap the wheel to spin" always shown; the wheel turns about 4 seconds and stops on a random choice; the result slides up from the bottom with "Spin again" and "Remove it"; choices are coloured tags with "+ Add" (tap a tag to rename or remove it; "+ Add" stays open so several can be typed in a row); "My wheels" (list icon) holds several wheels (create, open, rename, delete; the last one cannot be deleted); all saved on the phone only; light and dark mode (follows the phone, or set in Settings); settings, privacy screen and remove-ads purchase come from the template. First start has one starter wheel, "Lunch ideas" (six food choices, as in the design).
+- Ads: one small banner at the very bottom of the main screen only, none on the first launch, no full-screen ads, nothing before a spin (template behaviour, untouched). The result sheet sits above the banner, as drawn.
+- First-launch hint: the TAP button pulses a few times until the first spin has happened (answers the open problem from the Design Gate).
+- Fairness: the winner is drawn first, evenly, with the phone's secure random generator, and the wheel is then turned to stop inside that slice (never on a slice edge), so what is announced is always the slice under the pointer.
+- Privacy policy written: `docs/privacy/app-001.md` (published address set in the app: .../privacy/app-001.html on GitHub Pages).
+- Codemagic: workflows `app-001: check` and `app-001: release` added to `codemagic.yaml`.
+- App icon: drawn from the approved `icon.svg` (all five launcher sizes).
+- Libraries: no new ones. Same six as the template (material_ui, google_mobile_ads, in_app_purchase, shared_preferences, package_info_plus, url_launcher), all from Google or the Flutter team, all commercial-use licences (BSD-3-Clause or Apache-2.0).
+
+Tested (in this cloud session, Flutter 3.50.1, the version pinned in codemagic.yaml):
+- Code check: no issues.
+- Automated tests: 51 passed, 0 failed. They include: every wheel size from 2 to 24 choices wins evenly (60,000 spins each, every choice within 6 standard deviations of its fair share) and the same with the real secure generator; the slice under the pointer is always the announced winner in every layout; the wheel stops well inside the slice; save and reopen keeps wheels, choices and the open wheel; deleted wheels stay deleted; damaged saved data falls back safely; screen tests open every screen (main, result sheet, add/edit choices, My wheels with create/switch/rename/delete, settings, privacy) and the largest-font small-phone run.
+- Store screenshots: made locally and looked at (light and dark; main, result, My wheels) in `apps/app-001/app/test/screenshots/`. They match design B closely.
+
+Not run:
+- The Android test build (`flutter build apk`) and the real-phone behaviour: no Android toolkit in this container. Codemagic's `app-001: check` will run it. Ads, the purchase and the animation feel have therefore not been seen on a phone; Google Play's pre-launch report covers that later.
+
+Changes from the design, and why:
+- Buttons and backgrounds use the exact coral and cream colours from the pictures (Material's generated colours were browner). Dark mode uses the picture's orange.
+- Tapping a tag opens a small edit box (rename or remove) instead of a delete cross, to keep tags clean as drawn. Not in the pictures: "My wheels" screen, edit box, empty-wheel look (grey wheel with "Add choices below").
+- The back arrow is hidden on the main screen so the result sheet does not add one.
+- Wheel text turns to stay upright on the left half; names longer than the slice are shortened with "...".
+
+Decisions made, and why:
+- Google Play app id chosen: `com.aspstudio.fairspin`. It can never change after the first upload, so the Coordinator should confirm it with the Director before the release stage.
+- Limits: 24 choices per wheel, 24 letters per choice, 30 letters per wheel name, no duplicate choices (any letter case), at least 2 choices to spin. Keeps the wheel readable and the results unambiguous.
+- Result sheet uses a bottom sheet that lives above the banner (not a pop-up over it), so the banner stays visible and untouched.
+
+Known limitations:
+- Equal chance for every choice only; no weights or "spin more than once" mode.
+- No sound, no vibration.
+- The slice text gets small with many choices (24 is the practical limit).
+- The result sheet covers the lower part of the tags while it is open; swipe it down or tap the wheel to continue.
+- The Remove ads entry shows "not available" in screenshots because Google Play is not reachable in tests (template behaviour).
+
+Open problems:
+- Director step: start the Codemagic build "app-001: check" on branch ccr-a7c5de6c-gyjxed (needs the Android build to pass).
+- Real ad ids (`asp.admobAppId`, `releaseBannerAdUnitId`) are still empty on purpose; the release workflow refuses to build until they are filled (stage 8).
+- Whether the $25 Play account fee is paid is still not recorded.
+- Android is the only target; the `material_ui` package from the template was used as is.
+
+Next stage needs to know:
+- Checker: run the quality checklist. Look at the tap-target sizes, the first-launch pulse, and a long choice name on the wheel in the screenshots. Check that "Spin again" and "Remove it" are the only two actions in the sheet.
+- Store and compliance: target age adults and teens (not a children's app); avoid gambling words (no "jackpot", "prize", "bet", "lucky"); no trademarked names in the title; privacy policy is at `docs/privacy/app-001.md`; the listing must state the real differences (no ads before a spin, no full-screen ads, wheels saved free, dark mode, pay once to remove the banner).
+
+Files to read:
+- apps/app-001/app/lib/wheel/ (core logic), apps/app-001/app/test/, apps/app-001/app/test/screenshots/
+
