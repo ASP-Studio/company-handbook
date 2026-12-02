@@ -18,3 +18,20 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/research.md, apps/app-001/gates/gate-1-2.md
+
+## 2026-12-02 — Gate 1 + 2 — Coordinator
+
+Done:
+- Director answered "approved idea A". Status set to designing.
+
+Decisions made, and why:
+- Idea A, free with one banner ad plus one-time remove-ads; tester spend about $15.
+
+Open problems:
+- None.
+
+Next stage needs to know:
+- Designer: 2–3 options (main screen, spin action, store icon). Adults and teens, no gambling look (no coins, jackpots, casino styling), no trademarked names. Key selling point: no full-screen ads before spins, saved wheels free.
+
+Files to read:
+- apps/app-001/research.md (Idea A section), apps/app-001/gates/gate-1-2.md

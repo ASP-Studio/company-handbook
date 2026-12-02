@@ -1,11 +1,11 @@
-# app-001 — (name after Gate 1 + 2)
+# app-001 — Spin wheel picker (working name "Fair Spin: Wheel Picker")
 
 | Field | Value |
 | --- | --- |
-| Status | gate-1-2 |
+| Status | designing |
 | Started | 2026-12-02 |
-| Idea | [chosen idea, after Gate 1 + 2] |
-| Monetization | [after Gate 1 + 2] |
+| Idea | A — Spin wheel decision picker |
+| Monetization | Free with one banner ad, plus a one-time purchase to remove ads (as recommended in the packet) |
 | Design | [chosen option, after the Design Gate] |
 | Uploaded to closed testing | [date — monthly milestone] |
 | Earliest production-access application | [date] |
@@ -18,7 +18,8 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-02 | Gate 1 + 2 | "approved idea A" (taken as approving the packet's recommendation for A: free with banner plus one-time remove-ads, and about $15 tester spend) |
 
 ## Open questions for the Director
 
-- Gate 1 + 2 sent 2026-12-02: choose idea, monetization and approve spend (`gates/gate-1-2.md`)
+- [none]
