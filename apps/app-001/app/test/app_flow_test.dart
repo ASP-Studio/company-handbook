@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:asp_app/app_config.dart';
 
 import 'helpers.dart';
 
@@ -217,7 +218,16 @@ void main() {
     await tester.tap(find.byKey(const Key('open-settings')));
     await tester.pumpAndSettle();
     expect(find.text('Ads removed'), findsOneWidget);
-  });
+  }, skip: !AppConfig.hasRemoveAdsPurchase);
+
+  testWidgets('no purchase offered while the purchase is switched off',
+      (tester) async {
+    await tester.pumpWidget(await buildTestApp());
+    await tester.tap(find.byKey(const Key('open-settings')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Remove ads'), findsNothing);
+    expect(find.textContaining('Restore'), findsNothing);
+  }, skip: AppConfig.hasRemoveAdsPurchase);
 
   testWidgets('largest font size still fits on a small phone', (tester) async {
     tester.view.physicalSize = const Size(720, 1280); // small phone

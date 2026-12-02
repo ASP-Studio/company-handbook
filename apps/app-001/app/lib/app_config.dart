@@ -17,7 +17,7 @@ class AppConfig {
 
   /// Monetization switches, set from the Gate 1 + 2 decision.
   static const hasAds = true;
-  static const hasRemoveAdsPurchase = true;
+  static const hasRemoveAdsPurchase = false; // Director 2026-12-02: ads only for now
 
   /// Google Play product id of the one-time "remove ads" purchase.
   static const removeAdsProductId = 'remove_ads';

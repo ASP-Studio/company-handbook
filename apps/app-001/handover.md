@@ -274,3 +274,16 @@ Done:
 
 Next stage needs to know:
 - Codemagic "app-001: release" must run on branch ccr-a7c5de6c-gyjxed (main does not have the ids until the next merge).
+
+## 2026-12-02 — Monetization change — Coordinator
+
+Done:
+- Play Console required a Google Payments merchant account for one-time products. Director chose "option B": ads only for now.
+- App: hasRemoveAdsPurchase switched off (settings show no purchase); privacy screen line made conditional; test added. Analysis clean; tests pass.
+- Listing full description, privacy policy and content-rating answer (digital purchases: No) updated.
+
+Open problems:
+- Director must re-paste the full description and change "Digital purchases" to No in the content rating. Privacy policy change goes live only after the next merge to main.
+
+Next stage needs to know:
+- To bring the purchase back later: merchant account, switch on hasRemoveAdsPurchase, restore listing and privacy text, create remove_ads.

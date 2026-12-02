@@ -39,7 +39,6 @@ MADE TO STAY OUT OF YOUR WAY
 - No full-screen ads, ever.
 - No ad before or between spins. The only ad is one small banner at the bottom of the main screen.
 - Every wheel is free. Nothing is locked behind a subscription.
-- Prefer no ads at all? A one-time purchase removes the banner. Pay once, no subscription. The price is shown in the app before you buy.
 
 YOUR WHEELS STAY ON YOUR PHONE
 - Save as many wheels as you like in My wheels: one for lunch, one for movie night, one for chores.
@@ -52,7 +51,7 @@ LOOKS GOOD DAY AND NIGHT
 - Large, clear tags and buttons that are easy to tap.
 
 GOOD TO KNOW
-- This app contains ads (one small banner at the bottom of the main screen) and an optional in-app purchase to remove it.
+- This app contains ads (one small banner at the bottom of the main screen). There are no purchases.
 - Ads are provided by Google AdMob. Where the law requires it, the app asks for your consent, and you can change your choice later in Settings.
 - The app is for adults and teens. It is not designed for children.
 - Needs at least two choices to spin. Equal chance for every choice; there are no weights, sounds or vibration.
@@ -62,7 +61,7 @@ Use Fair Spin whenever you need a quick, random decision maker, a name picker or
 Questions? Use the developer contact on this page. Privacy policy: see the link on this page.
 ```
 
-2188 characters.
+2031 characters (purchase lines removed 2 Dec 2026, ads-only launch).
 
 ## Search words worked in naturally
 
@@ -90,7 +89,7 @@ spin the wheel, wheel picker, random picker, decision maker, wheel decides, name
 | Website | optional, leave empty |
 | Privacy policy URL | https://asp-studio.github.io/company-handbook/privacy/app-001.html (Director to open it once in a browser before submitting) |
 | Contains ads | Yes |
-| In-app purchase | One item, product id `remove_ads`. Director sets the price in Play Console (suggestion: $2.99 or the nearest local price; the price is the Director's decision) |
+| In-app purchase | None for now (Director chose "option B", ads only, 2 Dec 2026). The app keeps a switched-off remove-ads option that can be turned on in a later update. |
 
 ## Pictures
 
