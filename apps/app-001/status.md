@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | researching |
+| Status | gate-1-2 |
 | Started | 2026-12-02 |
 | Idea | [chosen idea, after Gate 1 + 2] |
 | Monetization | [after Gate 1 + 2] |
