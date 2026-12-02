@@ -32,7 +32,7 @@ Part 1 and Part 2 need a short Coordinator step in between. Those steps are mark
 
 **Please note:** the pull request you merged earlier (number 4) only held the research and design. The privacy page is in a newer pull request, which the Coordinator opens. Use the link it sends you.
 
-1. Open the pull request link from the Coordinator.
+1. Open the pull request: https://github.com/ASP-Studio/company-handbook/pull/5
 2. Scroll through the list of changed files. You don't need to check each one.
 3. Press **Merge pull request**, then **Confirm merge**. Click through any extra messages GitHub shows.
 4. Wait a minute. Then open this address in your browser: asp-studio.github.io/company-handbook/privacy/app-001.html
