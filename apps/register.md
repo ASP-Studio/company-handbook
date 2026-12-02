@@ -4,4 +4,4 @@ Every app the company has started, newest first. The Coordinator updates this at
 
 | App id | Name | Type | Monetization | Status | Uploaded to closed testing | Live since | Next step |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | No apps yet | | | | | | Phase 2 nearly done: template check green in Codemagic (2 Dec 2026); waiting for the fixes to be merged and the website check. Then start the first cycle |
+| app-001 | Spin wheel picker (working name) | Utility: decision picker | Free with banner + one-time remove-ads | design-gate | — | — | Director chooses a design (see gates/design-gate.md) |
