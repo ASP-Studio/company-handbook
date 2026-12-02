@@ -23,6 +23,8 @@ The result pictures show the wheel stopped on "Sushi", with "Spin again" and "Re
 
 ## Notes
 
+- **Coordinator's read-through, option C:** in C the wheel slices carry no words; you match each slice to the list by its colour dot. The list shows only four of the six choices before it scrolls, and the floating Spin button sits over the "Add a choice" line. These can be fixed if you choose C, but they are part of why A is recommended.
+
 - **Why A:** The Spin button is the easiest to find and to tap for every age, and the teal icon is the most distinct in a store full of orange and purple wheels. B is the most fun but "tap the wheel" is less obvious to first-time users. C has the best list for editing long wheels but the plainest wheel.
 - **Rules kept in all three:** no full-screen ads, no ad before a spin, one small banner at the bottom edge only; every button is at least 48 dp tall; text meets readable contrast; dark mode included; no coins, jackpots or prize wording; no one else's logo, name or artwork; English only.
 - **Not for children:** the look is plain and grown-up, in line with the adults-and-teens approval.
