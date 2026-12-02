@@ -71,3 +71,21 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/gates/design-gate.md
+
+## 2026-12-02 — Design Gate — Coordinator
+
+Done:
+- Director answered "Approve B". Option B pictures copied to design/chosen/. House style lesson recorded.
+
+Decisions made, and why:
+- Option B, Warm Coral, as drawn (no mix). Director chose it over the recommended A.
+
+Open problems:
+- First-time users may not see that the wheel is the button: keep the "Tap the wheel to spin" line and make the centre "TAP" obvious; consider a gentle hint on first launch.
+- Whether the $25 Play account fee is paid is still not recorded.
+
+Next stage needs to know:
+- Builder: build from app-template/ using design/chosen/ and the Idea A notes in research.md. One bottom banner only, no ad before a spin, no full-screen ads, wheels saved on the phone, dark mode, one-time remove-ads purchase.
+
+Files to read:
+- apps/app-001/design/chosen/, apps/app-001/research.md (Idea A), app-template/README.md
