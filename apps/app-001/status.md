@@ -8,7 +8,7 @@
 | Monetization | Free with one banner ad only (remove-ads purchase dropped for now, Director "option B", 2026-12-02) |
 | Design | Option B, Warm Coral (tap the wheel to spin; choices as coloured tags; result slides up from the bottom). Pictures in design/chosen/ |
 | Uploaded to closed testing | 2026-12-03 (Director's local date; reported just after midnight) — monthly milestone reached |
-| Earliest production-access application | 14 days after at least 12 testers have opted in (date set once testers join) |
+| Earliest production-access application | Expected about 2026-12-17 if 12+ testers opt in on 2026-12-03; confirm once the opted-in count is seen |
 | Live since | [date] |
 | Gate 4 due | [date] |
 
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-03 | Tester start | "testers start in 5 hours" |
 | 2026-12-03 | Release Part 10 | "testers ordered on" (no date given; recorded as the day of the message) |
 | 2026-12-03 | Release Part 8 | "uploaded to closed testing" |
 | 2026-12-02 | Codemagic "app-001: release" (second run) | "release build green" |
