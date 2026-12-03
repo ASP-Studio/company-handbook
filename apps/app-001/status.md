@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-03 | Release Part 10 | "testers ordered on" (no date given; recorded as the day of the message) |
 | 2026-12-03 | Release Part 8 | "uploaded to closed testing" |
 | 2026-12-02 | Codemagic "app-001: release" (second run) | "release build green" |
 | 2026-12-02 | Monetization change (merchant account) | "option B" (ads only; no remove-ads purchase for now) |
