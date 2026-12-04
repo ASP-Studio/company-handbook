@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-04 | Gate 1 + 2 (question) | "what will be unique in the dayli puzzle?" (answered: same puzzle for every player on a date, made offline from the date; streak and calendar of solved days; no online leaderboard; waiting for the decision) |
 | 2026-12-04 | Gate 1 + 2 (question) | "question: option a - does each game has time limit?" (answered: no time limit; recommended an optional stopwatch with best times, which can be hidden; waiting for the decision) |
 | 2026-12-04 | Gate 1 + 2 (question) | "question: option a - how many puzzles will it include?" (answered: unlimited, generated on the phone; five sizes; waiting for the decision) |
 | 2026-12-04 | Cycle start (app type) | "Start a new app cycle. I want this time to make logic&puzzle game" |
