@@ -4,6 +4,7 @@ Newest first. Every Director decision is recorded here with the date and the rea
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-03 | Director: "testers ordered on" — testers for app-001's 14-day closed test ordered (Testers Community, about $15, as approved at Gate 3) | Google requires 12+ testers opted in for 14 days before production access |
 | 2026-12-02 | Director: "option B" — app-001 launches with ads only; the $2.99 remove-ads purchase is dropped for now (switched off in the app, removed from the listing and privacy policy). Changes the Gate 1 + 2 and Gate 3 monetization | Selling in-app needs a Google Payments merchant account, which can show the seller's name and address publicly; the purchase can return in a later update |
 | 2026-12-02 | Director: "Approve, $2.99, keep Fair Spin: Wheel Picker" — Gate 3 approved for app-001; remove-ads costs $2.99 once; tester service Testers Community ($15) as recommended | Listing, policy answers and checks ready |
 | 2026-12-02 | Director: "25$ was payed" — the one-time Google Play developer account fee is already paid | No account fee in any cycle budget from now on |

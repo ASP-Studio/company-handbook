@@ -287,3 +287,22 @@ Open problems:
 
 Next stage needs to know:
 - To bring the purchase back later: merchant account, switch on hasRemoveAdsPurchase, restore listing and privacy text, create remove_ads.
+
+## 2026-12-02 — Release build fix — Coordinator
+
+Done:
+- First "app-001: release" run failed: Android's release-only lint pass crashed inside the purchase library (a Java 21 function was missing on Java 17). Fix: Codemagic now uses Java 21, and the release-only lint pass is switched off in app-001 and in the template. Analysis and tests still run in the check workflow.
+
+Next stage needs to know:
+- Director re-runs "app-001: release" on branch ccr-a7c5de6c-gyjxed. If it fails again, read the log before another run.
+
+## 2026-12-03 — Upload to closed testing — Coordinator
+
+Done:
+- Director rolled out the first release to the closed testing track (countries: all; email list with the Director's own account). Monthly milestone reached.
+
+Open problems:
+- Testers not yet ordered (Part 10, Testers Community, about $15; Director checks refund terms first). Pre-launch report expected about a day after upload (Part 11).
+
+Next stage needs to know:
+- The 14-day clock starts when at least 12 testers have opted in. Record that date; the earliest production-access application is 14 days later. Draft answers: store/production-access-answers.md.

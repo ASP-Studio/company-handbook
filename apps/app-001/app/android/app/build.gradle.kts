@@ -49,6 +49,12 @@ android {
         }
     }
 
+    // ASP Studio: the release-only lint pass crashed inside a library
+    // (2 Dec 2026). Code checks and tests run in the check workflow instead.
+    lint {
+        checkReleaseBuilds = false
+    }
+
     buildTypes {
         release {
             manifestPlaceholders["admobAppId"] =
