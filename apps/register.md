@@ -4,4 +4,5 @@ Every app the company has started, newest first. The Coordinator updates this at
 
 | App id | Name | Type | Monetization | Status | Uploaded to closed testing | Live since | Next step |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| app-002 | (to follow) | Game: logic and puzzle | (at Gate 1 + 2) | researching | — | — | Market scout researches 3 puzzle game ideas, then Gate 1 + 2 |
 | app-001 | Fair Spin: Wheel Picker | Utility: decision picker | Free with banner ad only | closed-test | 2026-12-03 | — | Uploaded to closed testing (monthly milestone). Testers ordered 2026-12-03 (Testers Community). Next: 12+ testers opted in, then 14-day test |
