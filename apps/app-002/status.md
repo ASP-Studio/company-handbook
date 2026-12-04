@@ -18,8 +18,9 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-04 | Gate 1 + 2 (question) | "question: option a - how many puzzles will it include?" (answered: unlimited, generated on the phone; five sizes; waiting for the decision) |
 | 2026-12-04 | Cycle start (app type) | "Start a new app cycle. I want this time to make logic&puzzle game" |
 
 ## Open questions for the Director
 
-- [none]
+- Gate 1 + 2: waiting for the decision after the question about the number of puzzles was answered
