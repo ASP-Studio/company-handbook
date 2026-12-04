@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | researching |
+| Status | gate-1-2 (packet sent 2026-12-04; waiting for the Director) |
 | Started | 2026-12-04 |
 | Idea | [chosen idea, after Gate 1 + 2] |
 | Monetization | [after Gate 1 + 2] |
