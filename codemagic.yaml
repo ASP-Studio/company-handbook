@@ -45,6 +45,12 @@ definitions:
           echo "$config" | grep -q "releaseBannerAdUnitId='ca-app-pub-" \
             || { echo "Fill in releaseBannerAdUnitId in lib/app_config.dart"; exit 1; }
         fi
+    - &release_rewarded_check
+      name: Make sure the real rewarded (Check) ad id is filled in
+      script: |
+        config="$(tr -d ' \n' < lib/app_config.dart)"
+        echo "$config" | grep -q "releaseRewardedAdUnitId='ca-app-pub-" \
+          || { echo "Fill in releaseRewardedAdUnitId in lib/app_config.dart"; exit 1; }
     - &release_build
       name: Signed app bundle for Google Play
       script: flutter build appbundle --release --build-number=$BUILD_NUMBER
@@ -160,6 +166,41 @@ workflows:
       - *get_packages
       - *unit_tests
       - *release_config_check
+      - *release_build
+    artifacts:
+      - build/app/outputs/bundle/release/*.aab
+
+  # ---------------------------------------------------------------
+  # app-002: Even Grid (binary logic puzzle). Banner plus rewarded ad for Check,
+  # so the release run also checks the rewarded ad id.
+  app-002-check:
+    name: "app-002: check"
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    working_directory: apps/app-002/app
+    environment: *flutter_env
+    scripts:
+      - *get_packages
+      - *analyze
+      - *unit_tests
+      - *screenshots
+      - *test_build
+    artifacts: *check_artifacts
+
+  app-002-release:
+    name: "app-002: release"
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    working_directory: apps/app-002/app
+    environment:
+      <<: *flutter_env
+      android_signing:
+        - asp_upload_key
+    scripts:
+      - *get_packages
+      - *unit_tests
+      - *release_config_check
+      - *release_rewarded_check
       - *release_build
     artifacts:
       - build/app/outputs/bundle/release/*.aab

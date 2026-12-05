@@ -1,0 +1,3 @@
+tags:
+  screenshots:
+    skip: "Run on purpose with: flutter test --tags screenshots --update-goldens"

@@ -1,0 +1,42 @@
+# app-002 — logic and puzzle game (working name to follow)
+
+| Field | Value |
+| --- | --- |
+| Status | gate-3 (approved with changes 2026-12-05; changes built, re-checked, listing updated; Codemagic check green again; next: Release stage; Director guide written 2026-12-05 in release/director-steps.md; waiting for the AdMob ids and the privacy page merge) |
+| Started | 2026-12-04 |
+| Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
+| Monetization | Free with one banner ad, plus an optional "watch an ad to check" (1 ad = 1 Check). No purchases |
+| Design | Option A, Calm Teal (light; teal circles and sand diamonds; size numbers always visible at the top; five labelled buttons under the grid). Sizes 4, 6, 8, 10, 12 per side. Pictures in design/chosen/ |
+| Uploaded to closed testing | [date — monthly milestone] |
+| Earliest production-access application | [date] |
+| Live since | [date] |
+| Gate 4 due | [date] |
+
+## Gate answers
+
+Recorded word for word, newest first.
+
+| Date | Gate | Director's answer |
+| --- | --- | --- |
+| 2026-12-05 | Release Part 1 | "open the privacy pull request" (pull request #8 opened) |
+| 2026-12-05 | Codemagic "app-002: check" (after Gate 3 changes) | "green" |
+| 2026-12-05 | Gate 3 | "approve with changes: / 1. remove the counter clock, the eye button and the related functionality / 2. remove the hint button and the related functionality / 3. need to add  button to open screen with game rules / 4. make "Check" for ad (1 ad)" (line breaks shown as " / ") |
+| 2026-12-05 | Codemagic "app-002: check" | "green" |
+| 2026-12-05 | Build (app id) | "Id ok" (confirms com.aspstudio.evengrid) |
+| 2026-12-05 | Design Gate | "Approve A. approve 4, 6, 8, 10 and 12 tiles per side" |
+| 2026-12-05 | Check for mistakes | "option 1" (check is free and marks the wrong cells) |
+| 2026-12-05 | Question (after Gate 1 + 2) | "isn't "check for mistakes" and hint the same?" (answered: no — check looks back at filled cells, hint gives the next move; recommended keeping check free; Director may choose otherwise) |
+| 2026-12-05 | Question (after Gate 1 + 2) | "question: are there several options for the grid size?" (answered: yes, five sizes; suggested 6×6, 8×8, 10×10, 12×12, 14×14; final choice shown at the Design Gate) |
+| 2026-12-05 | Gate 1 + 2 | "Approve A. no daily puzzle. include back, forward and reset buttons. when reset pressed the app should verify the action with user. include verification the user don't get the same puzzle again unless the user sold all the puzzles in the same level.  include watch an ad for a hint- 1 ad for 1 hint." ("sold" read as "solved"; spend about $15 for testers as in the packet) |
+| 2026-12-05 | Gate 1 + 2 (question) | "question: do you recommend to do a reset, backward and forward buttons to this kind of puzzle?" (answered: yes to undo and redo, unlimited; reset with a confirmation; waiting for the decision) |
+| 2026-12-05 | Gate 1 + 2 (question) | "question: how could the app verify it doesn't generate the puzzle which was generated in past?" (answered: phone keeps a short fingerprint of each played puzzle and skips repeats; daily puzzles tested in advance for years of dates with no repeat; waiting for the decision) |
+| 2026-12-04 | Gate 1 + 2 (question) | "what will be unique in the dayli puzzle?" (answered: same puzzle for every player on a date, made offline from the date; streak and calendar of solved days; no online leaderboard; waiting for the decision) |
+| 2026-12-04 | Gate 1 + 2 (question) | "question: option a - does each game has time limit?" (answered: no time limit; recommended an optional stopwatch with best times, which can be hidden; waiting for the decision) |
+| 2026-12-04 | Gate 1 + 2 (question) | "question: option a - how many puzzles will it include?" (answered: unlimited, generated on the phone; five sizes; waiting for the decision) |
+| 2026-12-04 | Cycle start (app type) | "Start a new app cycle. I want this time to make logic&puzzle game" |
+
+## Open questions for the Director
+
+- App id: com.aspstudio.evengrid, confirmed by the Director ("Id ok", 2026-12-05).
+- Rewarded ad: the Director will need to create a second ad unit (rewarded) in AdMob, besides the banner. A step-by-step guide comes at the release stage.
+- Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free and marks the wrong cells (Director confirmed "option 1", 2026-12-05); when no ad can load (for example offline) the hint button explains that hints need an internet connection.
