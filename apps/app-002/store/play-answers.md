@@ -2,7 +2,7 @@
 
 Draft for the Director to copy. Prepared 5 December 2026 from the app's source, the privacy policy at `docs/privacy/app-002.md`, the Checker's report and app-001's answers. Google's help pages could not be opened in this session, so read each question as it appears and tell the session if the wording differs.
 
-Facts the answers rest on: no accounts, no sign-in; puzzle in progress, best times, a list of played-puzzle fingerprints and settings stay on the phone; only permission is internet (for ads); one small banner ad and one optional rewarded video ad (watch an ad, get one hint), both Google AdMob, with consent handling; no purchases of any kind (the remove-ads option is switched off, no billing is used); same six libraries as the template, none that collect data apart from the ad library.
+Facts the answers rest on: no accounts, no sign-in; puzzle in progress, a list of played-puzzle fingerprints and settings stay on the phone; only permission is internet (for ads); one small banner ad and one optional rewarded ad (watch one short ad to unlock one Check), both Google AdMob, with consent handling; no purchases of any kind (the remove-ads option is switched off, no billing is used); same six libraries as the template, none that collect data apart from the ad library.
 
 Lessons from app-001 applied: no merchant account is needed because there is no in-app product; "digital purchases" is No; the rewarded ad is declared under Ads.
 
@@ -13,13 +13,13 @@ Live only after the pull request is merged to main. Open it in a browser once be
 
 ## 2. App access
 
-- "All functionality is available without special access" (no login, no restricted areas). The hint ad is optional and needs no account.
+- "All functionality is available without special access" (no login, no restricted areas). The Check ad is optional and needs no account; solving is detected without an ad.
 
 ## 3. Ads declaration
 
 - Does your app contain ads? **Yes.**
-- The listing says so: "This app contains ads" with the banner and the optional rewarded video ad described.
-- Ad types in the app: one banner at the bottom of the main screen, and a rewarded video ad that the player chooses to watch after tapping Hint and confirming. No interstitial or full-screen ads appear on their own.
+- The listing says so: "This app contains ads" with the banner and the optional short ad for each Check described.
+- Ad types in the app: one banner at the bottom of the main screen, and a rewarded ad that the player chooses to watch after tapping Check and confirming (the Check button carries a small "Ad" badge). The tiles are marked only after the whole ad has played. No interstitial or full-screen ads appear on their own. Without an internet connection no ad loads and Check does not run.
 
 ## 4. Target audience and content
 
@@ -57,9 +57,9 @@ Tick only these. Everything else: No.
 | Device or other IDs: **Device or other IDs** | Yes | Yes (with Google AdMob) | No, but ad consent can limit it | Advertising or marketing, Fraud prevention, security and compliance | Advertising ID |
 | App activity: **App interactions** | Yes | Yes (with Google AdMob) | No | Advertising or marketing | Ad views, taps and rewarded-ad completion |
 
-Not collected: name, email, address, phone, user IDs, photos, files, contacts, calendar, messages, audio, health, fitness, financial info, purchase history, web browsing, precise location. The puzzle in progress, best times and played-puzzle list stay on the phone and are never sent off it, so they do not count as collected.
+Not collected: name, email, address, phone, user IDs, photos, files, contacts, calendar, messages, audio, health, fitness, financial info, purchase history, web browsing, precise location. The puzzle in progress, the played-puzzle list and settings stay on the phone and are never sent off it, so they do not count as collected.
 
-Before submitting, compare this table with Google's current AdMob guide for the Data safety form (search "AdMob Play data disclosure"). Over-declaring is safe; under-declaring is not. The rewarded ad uses the same ad library as the banner, so the data types are the same as app-001.
+Before submitting, compare this table with Google's current AdMob guide for the Data safety form (search "AdMob Play data disclosure"). Over-declaring is safe; under-declaring is not. Confirmed after the Gate 3 changes: the app still has the same banner and one rewarded ad from the same ad library (the rewarded ad now unlocks Check instead of a hint), no new permission and no new library, so the Data safety table stays exactly as it is.
 
 ## 7. Content rating questionnaire (IARC)
 

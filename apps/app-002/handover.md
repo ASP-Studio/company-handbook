@@ -206,3 +206,24 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/store/check-report.md
+
+## 2026-12-05 — Store and compliance (after Gate 3 changes) — Store and compliance
+
+Done:
+- listing.md: full description now has no stopwatch, best times or hint; mentions the Rules screen; says Check is unlocked by one short ad (asks first, marks after the whole ad, no check without an ad), solving recognised without ads; ad disclosure is banner plus optional short ad per Check. Short description unchanged (74 of 80). Screenshot upload order for all 8 added.
+- play-answers.md: Ads declaration, app access and facts updated. Data safety confirmed unchanged (same ad library, banner and rewarded ad, no new permission).
+- docs/privacy/app-002.md: checked, already clean (no hint, no best times).
+- gates/gate-3.md: new top section "Changes after the Director's answer"; wrong lines fixed (95 tests, stopwatch, hint). Status.md monetization line reworded; status stays "building".
+
+Decisions made, and why:
+- Kept the short description as is: it is still true.
+
+Open problems:
+- Director: re-run "app-002: check" in Codemagic; real-phone checks of the Check ad; Gate 3 packet is ready to present again.
+- Name search on Play, contact email, and Google help pages not opened (unchanged).
+
+Next stage needs to know:
+- Coordinator: read through the updated gate-3.md, then present it. Nothing else may be ordered before approval.
+
+Files to read:
+- apps/app-002/gates/gate-3.md
