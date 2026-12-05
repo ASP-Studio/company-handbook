@@ -239,3 +239,28 @@ Open problems:
 
 Next stage needs to know:
 - Release: real AdMob app id, banner unit id and rewarded unit id (for Check) come from the Director. No purchases, so no merchant account step.
+
+## 2026-12-05 — Release preparation — Release
+
+Done:
+- Checked the release path: codemagic.yaml already has "app-002: release" with the real-id checks for the banner and the rewarded (Check) unit, the same signing key name as app-001, and the release-only lint switch. Nothing new needed in codemagic.yaml.
+- Wrote the Director's guide in 10 parts: `apps/app-002/release/director-steps.md` (privacy page merge, AdMob app with banner and rewarded units, Play app, store listing, policy forms, Codemagic release build, closed testing upload, testers list, tester service order, pre-launch screenshot). No in-app product, so no merchant account step.
+- Wrote `apps/app-002/release/release-notes.md`: version 1.0.0, notes "First release".
+- No app code changed. AdMob ids are still empty in `android/gradle.properties` and `lib/app_config.dart`, as intended.
+
+Decisions made, and why:
+- Privacy page: no pull request exists yet. The Coordinator opens it on the Director's word; the Director merges it, then opens the page once.
+- Upload key: reuse the existing "asp_upload_key" in Codemagic (from app-001). No new key.
+
+Open problems:
+- AdMob ids (app, banner, rewarded) are needed from the Director (Part 2).
+- Privacy page is not live until the pull request is merged to main.
+- Play Console wording not yet seen; the guide says to tell the session if a question differs.
+
+Next stage needs to know:
+- Coordinator: when the Director says to open the privacy pull request, open it from branch ccr-c37e9647-zahzno to main and send the link.
+- Coordinator: when the Director sends the three ids, fill them in the two files, commit and push to ccr-c37e9647-zahzno, then tell the Director to run "app-002: release" on that branch (Part 6).
+- Coordinator: when the Director reports the upload to closed testing, move status to closed-test, record the date and the earliest production-access date (14 days after at least 12 testers opted in). Ask for the pre-launch screenshot about a day after the upload.
+
+Files to read:
+- apps/app-002/release/director-steps.md, apps/app-002/release/release-notes.md, apps/app-002/store/play-answers.md, apps/app-002/store/listing.md, apps/app-001/handover.md (lessons from the app-001 release)

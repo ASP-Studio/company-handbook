@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | gate-3 (approved with changes 2026-12-05; changes built, re-checked, listing updated; Codemagic check green again; next: Release stage) |
+| Status | gate-3 (approved with changes 2026-12-05; changes built, re-checked, listing updated; Codemagic check green again; next: Release stage; Director guide written 2026-12-05 in release/director-steps.md; waiting for the AdMob ids and the privacy page merge) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad to check" (1 ad = 1 Check). No purchases |
