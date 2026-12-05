@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-05 | Build (app id) | "Id ok" (confirms com.aspstudio.evengrid) |
 | 2026-12-05 | Design Gate | "Approve A. approve 4, 6, 8, 10 and 12 tiles per side" |
 | 2026-12-05 | Check for mistakes | "option 1" (check is free and marks the wrong cells) |
 | 2026-12-05 | Question (after Gate 1 + 2) | "isn't "check for mistakes" and hint the same?" (answered: no — check looks back at filled cells, hint gives the next move; recommended keeping check free; Director may choose otherwise) |
@@ -32,6 +33,6 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- App id: the Builder used `com.aspstudio.evengrid`. It can never change after the first upload, so the Director must confirm it (or pick another) before the release stage.
+- App id: com.aspstudio.evengrid, confirmed by the Director ("Id ok", 2026-12-05).
 - Rewarded ad: the Director will need to create a second ad unit (rewarded) in AdMob, besides the banner. A step-by-step guide comes at the release stage.
 - Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free and marks the wrong cells (Director confirmed "option 1", 2026-12-05); when no ad can load (for example offline) the hint button explains that hints need an internet connection.
