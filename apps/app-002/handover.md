@@ -106,3 +106,26 @@ Done:
 
 Next stage needs to know:
 - Checker runs next (quality checklist, screenshots), then Store and compliance (listing, privacy policy review, policy answers, Gate 3 packet). The privacy policy draft is already at docs/privacy/app-002.md.
+
+## 2026-12-05 — Check — Checker
+
+Done:
+- Re-ran analysis (no issues) and tests here: 95 passed, 0 failed, 1 skipped (screenshot test). Screenshot test re-run: pictures identical to the committed ones.
+- Walked the quality checklist. Report: apps/app-002/store/check-report.md. No serious problem.
+- Store screenshots (phone, light and dark, 6 pictures) copied to apps/app-002/store/screenshots/.
+
+Decisions made, and why:
+- Pass on to Store and compliance. Grid tiles at 10 and 12 per side are below the 48 dp guide, but the Director approved those sizes at the Design Gate, so this is recorded, not sent back.
+
+Open problems:
+- Minor: undo and redo history is lost when the app closes (tiles and time are kept).
+- Minor: reset and check wording differs slightly from the design mock-ups (see report).
+- Privacy policy link is not live until the merge to main; the Store stage must check it.
+- Real-phone checks still open: real rewarded ad with and without internet, banner placement, large phone, touch.
+- Pre-launch report line: after upload to closed testing.
+
+Next stage needs to know:
+- Store and compliance: listing, privacy policy check after merge, policy answers, Gate 3 packet. Include the real-phone checklist for the Director.
+
+Files to read:
+- apps/app-002/store/check-report.md, apps/app-002/store/screenshots/
