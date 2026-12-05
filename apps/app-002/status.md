@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-05 | Release Part 2 | "admob ids in the attached pics" (two AdMob screenshots: app id, banner unit, rewarded unit; filled in) |
 | 2026-12-05 | Release Part 1 (done) | "privacy page is live" (pull request #8 merged) |
 | 2026-12-05 | Release Part 1 | "open the privacy pull request" (pull request #8 opened) |
 | 2026-12-05 | Codemagic "app-002: check" (after Gate 3 changes) | "green" |

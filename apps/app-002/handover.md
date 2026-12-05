@@ -264,3 +264,12 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/release/director-steps.md, apps/app-002/release/release-notes.md, apps/app-002/store/play-answers.md, apps/app-002/store/listing.md, apps/app-001/handover.md (lessons from the app-001 release)
+
+## 2026-12-05 — Release Parts 1 and 2 — Coordinator
+
+Done:
+- Part 1: pull request #8 merged; Director confirmed "privacy page is live".
+- Part 2: Director sent AdMob screenshots. Real ids filled in: app id in android/gradle.properties; banner and rewarded (Check) unit ids in lib/app_config.dart. Both release id checks pass locally; analysis clean; 88 tests pass (1 skipped).
+
+Next stage needs to know:
+- Director runs Codemagic "app-002: release" on branch ccr-c37e9647-zahzno (main does not have the ids until the next merge). Then Parts 3 to 10.
