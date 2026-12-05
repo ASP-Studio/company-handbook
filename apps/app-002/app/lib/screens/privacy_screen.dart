@@ -19,9 +19,9 @@ class PrivacyScreen extends StatelessWidget {
           const SizedBox(height: 12),
           const Text(
             '• There are no accounts and no sign-in.\n'
-            '• Your puzzle progress, best times and settings stay on this phone.\n'
+            '• Your puzzle progress and settings stay on this phone.\n'
             '• ${AppConfig.hasAds ? 'Ads are provided by Google AdMob: one banner, and an '
-                      'optional video ad that you choose to watch to get a hint. '
+                      'optional video ad that you choose to watch to check your tiles. '
                       'AdMob may use your device\'s advertising ID as described in the full policy.' : 'The app shows no ads.'}'
             '${AppConfig.hasRemoveAdsPurchase ? '\n• Purchases are handled by Google Play. We never see your payment details.' : ''}',
           ),

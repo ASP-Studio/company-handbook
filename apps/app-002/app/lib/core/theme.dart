@@ -46,19 +46,26 @@ class TileColors extends ThemeExtension<TileColors> {
   final bool dark;
 
   Color get board => dark ? const Color(0xFF2A3836) : const Color(0xFFC9D0CB);
-  Color get emptyFill => dark ? const Color(0xFF1B2725) : const Color(0xFFFFFFFF);
-  Color get emptyBorder => dark ? const Color(0xFF3A4A47) : const Color(0xFFC9D0CB);
-  Color get circleFill => dark ? const Color(0xFF2E9C94) : const Color(0xFF1F7A74);
-  Color get circleMark => dark ? const Color(0xFF0B1F1E) : const Color(0xFFFFFFFF);
-  Color get diamondFill => dark ? const Color(0xFFD9BC7A) : const Color(0xFFF0D9A6);
-  Color get diamondMark => dark ? const Color(0xFF2B2208) : const Color(0xFF5A4510);
-  Color get givenFrame => dark ? const Color(0xFFE3EDEB) : const Color(0xFF10302E);
+  Color get emptyFill =>
+      dark ? const Color(0xFF1B2725) : const Color(0xFFFFFFFF);
+  Color get emptyBorder =>
+      dark ? const Color(0xFF3A4A47) : const Color(0xFFC9D0CB);
+  Color get circleFill =>
+      dark ? const Color(0xFF2E9C94) : const Color(0xFF1F7A74);
+  Color get circleMark =>
+      dark ? const Color(0xFF0B1F1E) : const Color(0xFFFFFFFF);
+  Color get diamondFill =>
+      dark ? const Color(0xFFD9BC7A) : const Color(0xFFF0D9A6);
+  Color get diamondMark =>
+      dark ? const Color(0xFF2B2208) : const Color(0xFF5A4510);
+  Color get givenFrame =>
+      dark ? const Color(0xFFE3EDEB) : const Color(0xFF10302E);
   Color get wrong => dark ? const Color(0xFFFF8A80) : const Color(0xFFC62828);
-  Color get hintRing => dark ? const Color(0xFFFFD54F) : const Color(0xFFB26A00);
 
   @override
   TileColors copyWith({bool? dark}) => TileColors(dark: dark ?? this.dark);
 
   @override
-  TileColors lerp(TileColors? other, double t) => t < 0.5 ? this : (other ?? this);
+  TileColors lerp(TileColors? other, double t) =>
+      t < 0.5 ? this : (other ?? this);
 }

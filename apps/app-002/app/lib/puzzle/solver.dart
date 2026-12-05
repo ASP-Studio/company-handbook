@@ -30,7 +30,7 @@ class _Budget {
 
 /// Backtracking solver with the usual logical shortcuts (pairs, gaps,
 /// full counts). Used to build puzzles (it proves each one has exactly one
-/// solution), to find hints, and in tests.
+/// solution), and in tests.
 class BinarySolver {
   BinarySolver(this.n) : half = n ~/ 2;
 

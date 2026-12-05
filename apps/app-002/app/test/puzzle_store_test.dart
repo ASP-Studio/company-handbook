@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -13,43 +14,11 @@ Future<PuzzleStore> fresh([Map<String, Object> saved = const {}]) async {
 }
 
 void main() {
-  test('best time: first solve counts, only faster times replace it', () async {
+  test('last size is kept', () async {
     final s = await fresh();
-    expect(s.bestTime(8), isNull);
-    expect(await s.recordSolve(8, 200), isTrue);
-    expect(s.bestTime(8), 200);
-    expect(await s.recordSolve(8, 250), isFalse);
-    expect(await s.recordSolve(8, 200), isFalse);
-    expect(s.bestTime(8), 200);
-    expect(await s.recordSolve(8, 120), isTrue);
-    expect(s.bestTime(8), 120);
-  });
-
-  test('best times are kept per size', () async {
-    final s = await fresh();
-    await s.recordSolve(4, 30);
-    await s.recordSolve(12, 900);
-    expect(s.bestTime(4), 30);
-    expect(s.bestTime(12), 900);
-    expect(s.bestTime(6), isNull);
-  });
-
-  test('best times are still there after closing and reopening the app',
-      () async {
-    final s = await fresh();
-    await s.recordSolve(10, 333);
-    final reopened = PuzzleStore(await SharedPreferences.getInstance());
-    expect(reopened.bestTime(10), 333);
-  });
-
-  test('stopwatch setting and last size are kept', () async {
-    final s = await fresh();
-    expect(s.showTimer, isTrue);
     expect(s.lastSize, 6);
-    await s.setShowTimer(false);
     await s.setLastSize(10);
     final reopened = PuzzleStore(await SharedPreferences.getInstance());
-    expect(reopened.showTimer, isFalse);
     expect(reopened.lastSize, 10);
   });
 
@@ -78,8 +47,10 @@ void main() {
     }
     expect(s.playedCount(4), PuzzleStore.maxPlayedPerSize);
     expect(s.played(4).contains('p0'), isFalse);
-    expect(s.played(4).contains('p${PuzzleStore.maxPlayedPerSize + 49}'),
-        isTrue);
+    expect(
+      s.played(4).contains('p${PuzzleStore.maxPlayedPerSize + 49}'),
+      isTrue,
+    );
   });
 
   test('clearing one size leaves the others', () async {
@@ -94,18 +65,26 @@ void main() {
   test('the game in progress is saved and restored', () async {
     final s = await fresh();
     expect(s.loadGame(), isNull);
-    final g = PuzzleGame(
-      PuzzleGenerator(Random(2)).generate(6),
-      elapsedSeconds: 61,
-    );
+    final g = PuzzleGame(PuzzleGenerator(Random(2)).generate(6));
     final i = List.generate(36, (k) => k).firstWhere((k) => !g.isGiven(k));
     g.tap(i);
     await s.saveGame(g);
     final back = PuzzleStore(await SharedPreferences.getInstance()).loadGame()!;
     expect(back.cells, g.cells);
-    expect(back.elapsedSeconds, 61);
     await s.clearSavedGame();
     expect(s.loadGame(), isNull);
+  });
+
+  test('a saved game from an older version, with times, still loads', () async {
+    final g = PuzzleGame(PuzzleGenerator(Random(3)).generate(6));
+    final json = jsonEncode({...g.toJson(), 'elapsed': 250});
+    final s = await fresh({
+      'eg.saved': json,
+      'eg.best.6': 99,
+      'eg.showTimer': false,
+    });
+    expect(s.loadGame()!.cells, g.cells);
+    expect(s.lastSize, 6);
   });
 
   test('a damaged saved game is ignored, not a crash', () async {
@@ -113,12 +92,5 @@ void main() {
     expect(s.loadGame(), isNull);
     final s2 = await fresh({'eg.saved': '[1,2]'});
     expect(s2.loadGame(), isNull);
-  });
-
-  test('times are shown as minutes and seconds', () {
-    expect(formatTime(0), '00:00');
-    expect(formatTime(161), '02:41');
-    expect(formatTime(3599), '59:59');
-    expect(formatTime(3909), '1:05:09');
   });
 }

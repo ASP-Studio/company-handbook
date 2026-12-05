@@ -77,7 +77,6 @@ class PuzzleGrid extends StatelessWidget {
                 value: value,
                 given: given,
                 wrong: wrong,
-                hint: game.hintTile == i,
               ),
               child: const SizedBox.expand(),
             ),
@@ -94,14 +93,12 @@ class _TilePainter extends CustomPainter {
     required this.value,
     required this.given,
     required this.wrong,
-    required this.hint,
   });
 
   final TileColors colors;
   final int value;
   final bool given;
   final bool wrong;
-  final bool hint;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -152,7 +149,6 @@ class _TilePainter extends CustomPainter {
     }
 
     if (given) frame(colors.givenFrame, max(1.4, s * 0.045), s * 0.02);
-    if (hint) frame(colors.hintRing, max(2.4, s * 0.08), s * 0.04);
     if (wrong) {
       frame(colors.wrong, max(2.2, s * 0.08), s * 0.04);
       final cross = Paint()
@@ -187,7 +183,6 @@ class _TilePainter extends CustomPainter {
       old.value != value ||
       old.given != given ||
       old.wrong != wrong ||
-      old.hint != hint ||
       old.colors.dark != colors.dark;
 }
 

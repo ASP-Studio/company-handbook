@@ -159,3 +159,26 @@ Done:
 
 Next stage needs to know:
 - Waiting for the Director's Gate 3 answer. After approval: open the pull request to main, then the Release stage.
+
+## 2026-12-05 — Build (Gate 3 changes) — Builder
+
+Done:
+- Stopwatch removed completely: timer display, eye button, best times, settings option, saving/loading of times, tests. Saved unfinished game keeps tiles only; old saves with a time or best times still load (extra fields ignored).
+- Hint removed completely: button, logic, ring on the tile, confirmation, tests. The rules-solver stays (the puzzle maker needs it).
+- New Rules screen (circle/diamond shapes, three rules, how to play), opened by a book icon in the app bar, left of settings; the banner is untouched. Light, dark, largest font tested.
+- Check now costs one rewarded ad: confirmation "Watch a short ad to check your tiles?", then one ad; wrong tiles are marked only if the reward is earned. Closed early: no check. No ad (offline): "Check needs an internet connection". Check button carries the small "Ad" badge. A fully correct grid is still detected as solved for free.
+- hint_ads became check_ads (CheckAds, AdMobCheckAds); config field is still releaseRewardedAdUnitId (it was already neutral); test id kept; release workflow still refuses an empty rewarded id (wording updated).
+- Privacy screen and docs/privacy/app-002.md reworded (Check, no best times). Screenshots refreshed, plus new 4-rules pair.
+
+Decisions made, and why:
+- Win dialog no longer shows a time: it says the grid was filled in correctly.
+- Added a fourth store picture (rules) rather than replacing one; Store agent may use or drop it.
+
+Open problems:
+- Real-phone check still needed for the Check ad flow (with and without internet).
+
+Next stage needs to know:
+- Listing/policy must change: no stopwatch, no best times, no hints; rewarded ad is for Check; add Rules screen mention; Data Safety unchanged (same ads); store/screenshots now has 4-rules-light/dark.
+
+Files to read:
+- apps/app-002/app/lib/screens/home_screen.dart, rules_screen.dart, core/check_ads.dart

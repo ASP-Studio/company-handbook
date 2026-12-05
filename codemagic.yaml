@@ -46,7 +46,7 @@ definitions:
             || { echo "Fill in releaseBannerAdUnitId in lib/app_config.dart"; exit 1; }
         fi
     - &release_rewarded_check
-      name: Make sure the real rewarded (hint) ad id is filled in
+      name: Make sure the real rewarded (Check) ad id is filled in
       script: |
         config="$(tr -d ' \n' < lib/app_config.dart)"
         echo "$config" | grep -q "releaseRewardedAdUnitId='ca-app-pub-" \
@@ -171,7 +171,7 @@ workflows:
       - build/app/outputs/bundle/release/*.aab
 
   # ---------------------------------------------------------------
-  # app-002: Even Grid (binary logic puzzle). Banner plus rewarded hint ad,
+  # app-002: Even Grid (binary logic puzzle). Banner plus rewarded ad for Check,
   # so the release run also checks the rewarded ad id.
   app-002-check:
     name: "app-002: check"

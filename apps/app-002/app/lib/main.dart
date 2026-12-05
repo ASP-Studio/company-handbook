@@ -5,7 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
 import 'core/ads.dart';
-import 'core/hint_ads.dart';
+import 'core/check_ads.dart';
 import 'core/purchases.dart';
 import 'core/settings_store.dart';
 import 'puzzle/puzzle_source.dart';
@@ -24,7 +24,7 @@ Future<void> main() async {
       purchases: purchases,
       puzzles: PuzzleStore(prefs),
       source: IsolatePuzzleSource(),
-      hintAds: AdMobHintAds(),
+      checkAds: AdMobCheckAds(),
     ),
   );
 

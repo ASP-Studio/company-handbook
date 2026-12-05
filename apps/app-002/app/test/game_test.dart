@@ -1,5 +1,4 @@
 import 'dart:math';
-import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 
@@ -7,7 +6,6 @@ import 'package:asp_app/puzzle/game.dart';
 import 'package:asp_app/puzzle/generator.dart';
 import 'package:asp_app/puzzle/puzzle.dart';
 import 'package:asp_app/puzzle/rules.dart';
-import 'package:asp_app/puzzle/solver.dart';
 
 Puzzle makePuzzle(int n, [int seed = 1]) =>
     PuzzleGenerator(Random(seed)).generate(n);
@@ -80,21 +78,22 @@ void main() {
     expect(g.cells, before);
   });
 
-  test('reset clears the player\'s tiles, keeps the fixed ones, and can be undone',
-      () {
-    final g = PuzzleGame(makePuzzle(6), elapsedSeconds: 42);
-    for (var i = 0; i < 36; i++) {
-      if (!g.isGiven(i)) g.tap(i);
-    }
-    final filled = List.of(g.cells);
-    expect(g.hasProgress, isTrue);
-    g.reset();
-    expect(g.cells, g.puzzle.givens);
-    expect(g.hasProgress, isFalse);
-    expect(g.elapsedSeconds, 42, reason: 'the stopwatch is not reset');
-    g.undo();
-    expect(g.cells, filled);
-  });
+  test(
+    'reset clears the player\'s tiles, keeps the fixed ones, and can be undone',
+    () {
+      final g = PuzzleGame(makePuzzle(6));
+      for (var i = 0; i < 36; i++) {
+        if (!g.isGiven(i)) g.tap(i);
+      }
+      final filled = List.of(g.cells);
+      expect(g.hasProgress, isTrue);
+      g.reset();
+      expect(g.cells, g.puzzle.givens);
+      expect(g.hasProgress, isFalse);
+      g.undo();
+      expect(g.cells, filled);
+    },
+  );
 
   test('reset on an untouched puzzle does nothing', () {
     final g = PuzzleGame(makePuzzle(6));
@@ -134,7 +133,7 @@ void main() {
   });
 
   test('filling in the solution solves the puzzle and freezes the board', () {
-    final g = PuzzleGame(makePuzzle(4, 3), elapsedSeconds: 10);
+    final g = PuzzleGame(makePuzzle(4, 3));
     for (var i = 0; i < 16; i++) {
       while (g.cells[i] != g.puzzle.solution[i]) {
         g.tap(i);
@@ -143,9 +142,7 @@ void main() {
     expect(g.solved, isTrue);
     final done = List.of(g.cells);
     g.tap(firstFree(g));
-    g.tick();
     expect(g.cells, done);
-    expect(g.elapsedSeconds, 10, reason: 'the clock stops');
     expect(g.canUndo, isFalse);
   });
 
@@ -157,118 +154,33 @@ void main() {
     expect(g.solved, isFalse);
   });
 
-  test('the stopwatch counts seconds', () {
-    final g = PuzzleGame(makePuzzle(4));
-    for (var s = 0; s < 75; s++) {
-      g.tick();
-    }
-    expect(g.elapsedSeconds, 75);
-  });
-
-  group('hints', () {
-    test('a hint always gives the solution value, at every size', () {
-      for (final n in kGridSizes) {
-        final g = PuzzleGame(makePuzzle(n, n));
-        for (var h = 0; h < 5; h++) {
-          final before = List.of(g.cells);
-          final r = g.giveHint()!;
-          expect(before[r.index], kEmpty, reason: 'fills an empty tile');
-          expect(r.value, g.puzzle.solution[r.index]);
-          expect(g.cells[r.index], r.value);
-          expect(g.hintTile, r.index);
-        }
-        expect(g.check(), 0, reason: 'hints never make a mistake');
-      }
-    });
-
-    test('a hint is one move and can be undone', () {
-      final g = PuzzleGame(makePuzzle(6));
-      final before = List.of(g.cells);
-      g.giveHint();
-      g.undo();
-      expect(g.cells, before);
-      expect(g.hintTile, isNull);
-    });
-
-    test('hints on their own finish the puzzle', () {
-      final g = PuzzleGame(makePuzzle(6, 9));
-      var count = 0;
-      while (!g.solved) {
-        expect(g.giveHint(), isNotNull);
-        expect(++count, lessThan(40));
-      }
-      expect(g.cells, g.puzzle.solution);
-      expect(g.giveHint(), isNull);
-    });
-
-    test('with a wrong tile on the board, hints still give the right value', () {
-      final g = PuzzleGame(makePuzzle(6, 4));
-      final i = firstFree(g);
-      while (g.cells[i] == g.puzzle.solution[i] || g.cells[i] == kEmpty) {
-        g.tap(i);
-      }
-      final r = g.giveHint()!;
-      expect(r.value, g.puzzle.solution[r.index]);
-    });
-
-    test('when the board is full, a hint corrects a wrong tile', () {
-      final g = PuzzleGame(makePuzzle(4, 6));
-      final free = [
-        for (var k = 0; k < 16; k++)
-          if (!g.isGiven(k)) k,
-      ];
-      final k = free.last;
-      // Everything right except tile k, which holds the wrong shape.
-      // Tile k goes first: passing through the right shape on the way must
-      // not finish the puzzle early.
-      for (final i in [k, ...free.where((x) => x != k)]) {
-        final want = i == k ? opposite(g.puzzle.solution[i]) : g.puzzle.solution[i];
-        while (g.cells[i] != want) {
-          g.tap(i);
-        }
-      }
-      expect(g.cells.contains(kEmpty), isFalse);
-      expect(g.solved, isFalse);
-      final r = g.giveHint()!;
-      expect(r.index, k);
-      expect(g.cells[k], g.puzzle.solution[k]);
-      expect(g.solved, isTrue);
-    });
-
-    test('the hint prefers a tile the rules force', () {
-      for (var seed = 1; seed <= 10; seed++) {
-        final g = PuzzleGame(makePuzzle(8, seed));
-        final forced = Uint8List.fromList(g.cells);
-        final ok = BinarySolver(8).propagate(forced);
-        final r = g.giveHint()!;
-        expect(ok, isTrue);
-        final anyForced = [
-          for (var i = 0; i < 64; i++)
-            if (g.puzzle.givens[i] == kEmpty && forced[i] != kEmpty) i,
-        ];
-        if (anyForced.isNotEmpty) {
-          expect(anyForced, contains(r.index), reason: 'seed $seed');
-        }
-      }
-    });
-  });
-
   test('a game saves to text and loads back', () {
-    final g = PuzzleGame(makePuzzle(8), elapsedSeconds: 99);
+    final g = PuzzleGame(makePuzzle(8));
     g.tap(firstFree(g));
     final back = PuzzleGame.fromJson(g.toJson())!;
     expect(back.cells, g.cells);
-    expect(back.elapsedSeconds, 99);
     expect(back.puzzle.fingerprint, g.puzzle.fingerprint);
+  });
+
+  test('an old save that still has a time loads fine; the time is ignored', () {
+    final g = PuzzleGame(makePuzzle(4));
+    g.tap(firstFree(g));
+    final old = {...g.toJson(), 'elapsed': 123};
+    final back = PuzzleGame.fromJson(old)!;
+    expect(back.cells, g.cells);
+    final odd = {...g.toJson(), 'elapsed': 'junk'};
+    expect(PuzzleGame.fromJson(odd)!.cells, g.cells);
   });
 
   test('damaged saved games are refused', () {
     final g = PuzzleGame(makePuzzle(4));
     final json = Map<String, Object?>.of(g.toJson());
     expect(PuzzleGame.fromJson({...json, 'cells': 'x'}), isNull);
-    expect(PuzzleGame.fromJson({...json, 'elapsed': 'a'}), isNull);
-    expect(PuzzleGame.fromJson({...json, 'cells': '2' * 16}), isNull,
-        reason: 'a fixed tile was changed');
+    expect(
+      PuzzleGame.fromJson({...json, 'cells': '2' * 16}),
+      isNull,
+      reason: 'a fixed tile was changed',
+    );
     expect(PuzzleGame.fromJson(<String, Object?>{}), isNull);
   });
 }

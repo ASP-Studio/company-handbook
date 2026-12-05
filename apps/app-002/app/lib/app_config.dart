@@ -17,7 +17,7 @@ class AppConfig {
       'https://asp-studio.github.io/company-handbook/privacy/app-002.html';
 
   /// Monetization switches, set from the Gate 1 + 2 decision.
-  /// Free with a banner and a rewarded hint; no purchases.
+  /// Free with a banner and a rewarded ad for Check; no purchases.
   static const hasAds = true;
   static const hasRemoveAdsPurchase = false;
 
@@ -29,7 +29,7 @@ class AppConfig {
   /// Leave empty until the Director has created the ad unit in AdMob.
   static const releaseBannerAdUnitId = '';
 
-  /// Real AdMob rewarded ("watch an ad for a hint") unit id. Used only in
+  /// Real AdMob rewarded ("watch an ad to check") unit id. Used only in
   /// release builds. Leave empty until the Director has created the unit.
   static const releaseRewardedAdUnitId = '';
 

@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'app_config.dart';
-import 'core/hint_ads.dart';
+import 'core/check_ads.dart';
 import 'core/purchases.dart';
 import 'core/settings_store.dart';
 import 'core/theme.dart';
@@ -15,14 +15,14 @@ class AspApp extends StatelessWidget {
     required this.purchases,
     required this.puzzles,
     required this.source,
-    required this.hintAds,
+    required this.checkAds,
   });
 
   final SettingsStore settings;
   final PurchaseService purchases;
   final PuzzleStore puzzles;
   final PuzzleSource source;
-  final HintAds hintAds;
+  final CheckAds checkAds;
 
   @override
   Widget build(BuildContext context) {
@@ -39,7 +39,7 @@ class AspApp extends StatelessWidget {
           purchases: purchases,
           puzzles: puzzles,
           source: source,
-          hintAds: hintAds,
+          checkAds: checkAds,
         ),
       ),
     );

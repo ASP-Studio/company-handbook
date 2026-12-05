@@ -49,11 +49,7 @@ void main() {
       addTearDown(() async => tester.pumpWidget(const SizedBox()));
 
       // An 8 x 8 puzzle, about half filled in, one tile wrong.
-      final t = await buildTestApp({
-        'themeMode': mode,
-        'eg.size': 8,
-        'eg.best.8': 118,
-      });
+      final t = await buildTestApp({'themeMode': mode, 'eg.size': 8});
       await tester.pumpWidget(t.app);
       await tester.pumpAndSettle();
       final p = generateFresh(8, {}, 1).puzzle;
@@ -66,7 +62,6 @@ void main() {
         }
         filled++;
       }
-      await tester.pump(const Duration(seconds: 41));
       await expectLater(
         find.byType(MaterialApp),
         matchesGoldenFile('screenshots/1-main-$mode.png'),
@@ -85,12 +80,20 @@ void main() {
         await tester.tap(find.byKey(Key('tile-$wrong')));
         await tester.pump();
       }
-      await tester.tap(find.byKey(const Key('btn-check')));
-      await tester.pump();
+      await check(tester);
       await expectLater(
         find.byType(MaterialApp),
         matchesGoldenFile('screenshots/2-check-$mode.png'),
       );
+
+      await tester.tap(find.byKey(const Key('open-rules')));
+      await tester.pumpAndSettle();
+      await expectLater(
+        find.byType(MaterialApp),
+        matchesGoldenFile('screenshots/4-rules-$mode.png'),
+      );
+      await tester.pageBack();
+      await tester.pumpAndSettle();
 
       await tester.tap(find.byKey(const Key('open-settings')));
       await tester.pumpAndSettle();
