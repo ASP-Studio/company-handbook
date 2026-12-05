@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | gate-3 (waiting for the Director's Gate 3 answer; store text, privacy policy review and Play answers drafted 2026-12-05) |
+| Status | building (Gate 3 approved with changes, 2026-12-05; Builder applies the four changes, then checks, listing update and a new green "app-002: check") |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad for a hint" (1 ad = 1 hint). No purchases |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-05 | Gate 3 | "approve with changes: / 1. remove the counter clock, the eye button and the related functionality / 2. remove the hint button and the related functionality / 3. need to add  button to open screen with game rules / 4. make "Check" for ad (1 ad)" (line breaks shown as " / ") |
 | 2026-12-05 | Codemagic "app-002: check" | "green" |
 | 2026-12-05 | Build (app id) | "Id ok" (confirms com.aspstudio.evengrid) |
 | 2026-12-05 | Design Gate | "Approve A. approve 4, 6, 8, 10 and 12 tiles per side" |
