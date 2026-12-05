@@ -18,3 +18,23 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/research.md, apps/app-002/gates/gate-1-2.md
+
+## 2026-12-05 — Gate 1 + 2 — Coordinator
+
+Done:
+- Director approved idea A after five questions (all recorded in status.md).
+
+Decisions made, and why:
+- Binary grid puzzle, unlimited generated puzzles at five sizes, exactly one solution each. No daily puzzle.
+- Back (undo, unlimited), forward (redo) and reset; reset asks "Start this puzzle again?" first and keeps the fixed starting cells and the stopwatch.
+- No repeat of a played puzzle at a size until all puzzles of that size are solved (fingerprint list kept on the phone only).
+- Banner ad plus "watch an ad for a hint", 1 ad = 1 hint. No purchases.
+
+Open problems:
+- Second AdMob ad unit (rewarded) needed from the Director at release.
+
+Next stage needs to know:
+- Defaults: optional stopwatch with best time per size (can be hidden); "check for mistakes" free; offline, the hint button says hints need internet. Adult, calm look; no mascots; banner and buttons away from the grid. Never use Binairo, Takuzu, Binero, Tango, Picross in the name.
+
+Files to read:
+- apps/app-002/status.md, apps/app-002/research.md (Idea A section only)

@@ -2,10 +2,10 @@
 
 | Field | Value |
 | --- | --- |
-| Status | gate-1-2 (packet sent 2026-12-04; waiting for the Director) |
+| Status | designing (Gate 1 + 2 approved 2026-12-05; next: design options) |
 | Started | 2026-12-04 |
-| Idea | [chosen idea, after Gate 1 + 2] |
-| Monetization | [after Gate 1 + 2] |
+| Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
+| Monetization | Free with one banner ad, plus an optional "watch an ad for a hint" (1 ad = 1 hint). No purchases |
 | Design | [chosen option, after the Design Gate] |
 | Uploaded to closed testing | [date — monthly milestone] |
 | Earliest production-access application | [date] |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-05 | Gate 1 + 2 | "Approve A. no daily puzzle. include back, forward and reset buttons. when reset pressed the app should verify the action with user. include verification the user don't get the same puzzle again unless the user sold all the puzzles in the same level.  include watch an ad for a hint- 1 ad for 1 hint." ("sold" read as "solved"; spend about $15 for testers as in the packet) |
 | 2026-12-05 | Gate 1 + 2 (question) | "question: do you recommend to do a reset, backward and forward buttons to this kind of puzzle?" (answered: yes to undo and redo, unlimited; reset with a confirmation; waiting for the decision) |
 | 2026-12-05 | Gate 1 + 2 (question) | "question: how could the app verify it doesn't generate the puzzle which was generated in past?" (answered: phone keeps a short fingerprint of each played puzzle and skips repeats; daily puzzles tested in advance for years of dates with no repeat; waiting for the decision) |
 | 2026-12-04 | Gate 1 + 2 (question) | "what will be unique in the dayli puzzle?" (answered: same puzzle for every player on a date, made offline from the date; streak and calendar of solved days; no online leaderboard; waiting for the decision) |
@@ -27,4 +28,5 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- Gate 1 + 2: waiting for the decision after the question about the number of puzzles was answered
+- Rewarded ad: the Director will need to create a second ad unit (rewarded) in AdMob, besides the banner. A step-by-step guide comes at the release stage.
+- Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free; when no ad can load (for example offline) the hint button explains that hints need an internet connection.
