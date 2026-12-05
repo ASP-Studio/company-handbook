@@ -74,3 +74,27 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/status.md, apps/app-002/design/chosen/, apps/app-002/gates/design-gate.md
+
+## 2026-12-05 — Build — Builder
+
+Done:
+- App built in apps/app-002/app/ from the template: five sizes (4, 6, 8, 10, 12), every puzzle proved to have exactly one solution by a complete search, made on a background thread. Unlimited undo and redo, reset with confirmation (one undoable step; keeps fixed tiles and stopwatch), free check (red frame and cross), hint by rewarded ad (offline: "Hints need an internet connection"), hideable stopwatch with best time per size, no-repeat list per size, saved game restored after closing, light and dark. Banner sits below the buttons. No purchases (switch off, as app-001).
+- Workflows "app-002: check" and "app-002: release" added to codemagic.yaml. Release also refuses to build while the rewarded ad id is empty. Privacy policy written (docs/privacy/app-002.md, goes live after merge to main). Icon made from design/chosen/store-icon.svg.
+- Here: analysis clean, 95 tests pass, 1 skipped (store screenshots, made by Codemagic; sample pictures are in test/screenshots). Flutter 3.50.1 was installed inside this cloud container only. No Android build possible here (no Android SDK): the Codemagic check must confirm it.
+
+Decisions made, and why:
+- App id com.aspstudio.evengrid, NEEDS DIRECTOR CONFIRMATION (never changeable after first upload). Display name "Even Grid"; the store name "Even Grid: Binary Logic" is a listing matter.
+- Played puzzles are recorded when they are shown (not only when solved), so an abandoned puzzle is not repeated either. A size counts as used up only if 30 tries in a row hit played puzzles; the list then restarts and the player is told. At most 4000 codes kept per size.
+- Results of "Check", the ad notice and similar notes appear in a line under the grid (not a pop-up), so they never cover the buttons. A confirmation appears before the ad ("Watch an ad for a hint?"), and before a new size replaces an unfinished puzzle.
+- Hint fills in a tile the rules force when one exists, otherwise any empty tile; a full board with a wrong tile gets that tile corrected.
+
+Open problems / limits:
+- Real AdMob ids are empty: banner (appId and unit) and a second, rewarded unit are needed from the Director at release. Test ids only until then.
+- No difficulty levels; about 40 percent of tiles are given. Undo history is lost if the app is closed (tiles and time are kept). 12 x 12 tiles are about 27 dp on narrow phones (as noted at the Design Gate); needs a real-phone look in the pre-launch report and by the Director.
+- Rewarded-ad code (consent, loading, offline) cannot be tested without a phone; screen tests use a stand-in. Check on the Director's Android phone with test ads.
+
+Next stage needs to know:
+- Director starts "app-002: check" on this branch; when green, move status to checking. Checker: walk quality.md; real-phone play of all five sizes, dark mode, hint with and without internet.
+
+Files to read:
+- apps/app-002/app/README.md (notes at the bottom), apps/app-002/status.md

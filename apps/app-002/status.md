@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | building (Design Gate approved 2026-12-05; next: build from the shared template) |
+| Status | building (app built 2026-12-05; waiting for a green "app-002: check" run in Codemagic, then the Coordinator moves it to checking) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad for a hint" (1 ad = 1 hint). No purchases |
@@ -32,5 +32,6 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
+- App id: the Builder used `com.aspstudio.evengrid`. It can never change after the first upload, so the Director must confirm it (or pick another) before the release stage.
 - Rewarded ad: the Director will need to create a second ad unit (rewarded) in AdMob, besides the banner. A step-by-step guide comes at the release stage.
 - Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free and marks the wrong cells (Director confirmed "option 1", 2026-12-05); when no ad can load (for example offline) the hint button explains that hints need an internet connection.
