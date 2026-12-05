@@ -182,3 +182,27 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/app/lib/screens/home_screen.dart, rules_screen.dart, core/check_ads.dart
+
+## 2026-12-05 — Check (re-check after Gate 3 changes) — Checker
+
+Done:
+- Verified the four Gate 3 changes in code, tests and pictures: stopwatch, eye button, best times and hint gone; Rules button (book icon) opens a correct rules screen; Check asks first, needs a completed ad, gives no check when closed early, shows "Check needs an internet connection" when no ad loads; a solved grid is detected without an ad. All pass.
+- Analysis: no issues. Tests: 88 passed, 0 failed, 1 skipped (screenshot file). Screenshot test with flag (also needs --run-skipped): 2 passed; 8 pictures identical to the committed set.
+- Viewed all 8 pictures in apps/app-002/store/screenshots/, including 4-rules-light and 4-rules-dark.
+- Report updated: apps/app-002/store/check-report.md. Codemagic "app-002: check" marked pending (Director re-runs it).
+
+Decisions made, and why:
+- App passes. Status not changed (as asked).
+
+Open problems:
+- Serious (store texts): store/listing.md, store/play-answers.md and gates/gate-3.md still describe the stopwatch, best times and the hint ad, and gate-3.md says 95 tests. Must be corrected before the Gate 3 packet goes to the Director. Store and compliance stage, via the Coordinator.
+- Minor: the internet message also shows when ad consent is refused.
+- Minor: release needs the real rewarded ad id (release stage).
+- Real-phone checks still open (Check ad with and without internet, banner, large phone, touch).
+- Carried over: undo/redo not kept after closing (not re-tested); 10 and 12 tiles below 48 dp.
+
+Next stage needs to know:
+- Coordinator: send the three store/packet files to Store and compliance before Gate 3. Director: run "app-002: check" in Codemagic.
+
+Files to read:
+- apps/app-002/store/check-report.md
