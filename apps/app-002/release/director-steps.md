@@ -10,7 +10,7 @@ Parts marked **Coordinator step** need nothing from you. The Coordinator does th
 
 | Part | What | Who |
 | --- | --- | --- |
-| 1 | Put the privacy page online | You merge, then the Coordinator opens the pull request on your word |
+| 1 | Put the privacy page online | The Coordinator opens the pull request on your word, then you merge |
 | 2 | Create the AdMob app and two ad units, send the ids | You, then Coordinator |
 | 3 | Create the app in Play Console | You |
 | 4 | Fill in the store listing | You |
