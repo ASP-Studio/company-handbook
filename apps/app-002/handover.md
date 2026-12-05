@@ -57,3 +57,20 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/gates/design-gate.md
+
+## 2026-12-05 — Design Gate — Coordinator
+
+Done:
+- Director answered "Approve A. approve 4, 6, 8, 10 and 12 tiles per side". Option A copied to design/chosen/. Lesson added to style/house-style.md. Decision recorded.
+
+Decisions made, and why:
+- Option A, Calm Teal. Grid sizes 4, 6, 8, 10, 12 (14 dropped: tiles too small to tap).
+
+Open problems:
+- Mock-up puzzles are not real grids; the builder's generator must make real ones with exactly one solution.
+
+Next stage needs to know:
+- Build from app-template/. Features fixed at Gate 1 + 2 (see status.md Idea row and the earlier Coordinator entry): undo, redo, reset with confirmation, free check for mistakes, rewarded hint (1 ad = 1 hint; offline message), hideable stopwatch with best time per size, no repeat until a size is exhausted, banner clear of grid and buttons. Light and dark versions. Second AdMob ad unit (rewarded) comes from the Director at release.
+
+Files to read:
+- apps/app-002/status.md, apps/app-002/design/chosen/, apps/app-002/gates/design-gate.md

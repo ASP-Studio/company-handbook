@@ -2,11 +2,11 @@
 
 | Field | Value |
 | --- | --- |
-| Status | design-gate (three design options drafted 2026-12-05; waiting for the Director's choice) |
+| Status | building (Design Gate approved 2026-12-05; next: build from the shared template) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad for a hint" (1 ad = 1 hint). No purchases |
-| Design | [chosen option, after the Design Gate] |
+| Design | Option A, Calm Teal (light; teal circles and sand diamonds; size numbers always visible at the top; five labelled buttons under the grid). Sizes 4, 6, 8, 10, 12 per side. Pictures in design/chosen/ |
 | Uploaded to closed testing | [date — monthly milestone] |
 | Earliest production-access application | [date] |
 | Live since | [date] |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-05 | Design Gate | "Approve A. approve 4, 6, 8, 10 and 12 tiles per side" |
 | 2026-12-05 | Check for mistakes | "option 1" (check is free and marks the wrong cells) |
 | 2026-12-05 | Question (after Gate 1 + 2) | "isn't "check for mistakes" and hint the same?" (answered: no — check looks back at filled cells, hint gives the next move; recommended keeping check free; Director may choose otherwise) |
 | 2026-12-05 | Question (after Gate 1 + 2) | "question: are there several options for the grid size?" (answered: yes, five sizes; suggested 6×6, 8×8, 10×10, 12×12, 14×14; final choice shown at the Design Gate) |

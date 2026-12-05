@@ -26,4 +26,5 @@ Newest first. What the Director chose, liked or rejected.
 
 | Date | App | Lesson |
 | --- | --- | --- |
+| 2026-12-05 | app-002 | Director chose the recommended A (Calm Teal: light, quiet, circle and diamond tiles, size numbers always visible, labelled buttons) for a logic puzzle. A calm look suits puzzles; a warm, playful look suited the utility. Accepted dropping the 14 × 14 size for tappability: practical limits explained plainly are welcome. Every option used shape plus colour for colour-blind players; keep that. |
 | 2026-12-02 | app-001 | Director chose B (Warm Coral, playful, tap-the-wheel) over the recommended calm option A: a warm, friendly look is welcome. Kept from all options: soft colours, no gold or casino cues, result as a sheet with next actions, text-free icons. |
