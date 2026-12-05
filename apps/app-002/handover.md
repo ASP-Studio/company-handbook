@@ -227,3 +227,15 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/gates/gate-3.md
+
+## 2026-12-05 — Gate 3 changes confirmed — Coordinator
+
+Done:
+- Director reported the Codemagic "app-002: check" re-run on the changed app "green". Gate 3 changes (no stopwatch, no hint, Rules screen, Check costs one ad) are built, re-checked and reflected in the listing. Release stage may start.
+
+Open problems:
+- Minor, left for a later update unless the Director asks: the internet message also shows when ad consent is refused.
+- Privacy page goes live only after app-002's work is merged into main.
+
+Next stage needs to know:
+- Release: real AdMob app id, banner unit id and rewarded unit id (for Check) come from the Director. No purchases, so no merchant account step.
