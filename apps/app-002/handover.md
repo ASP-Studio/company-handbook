@@ -39,3 +39,21 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/status.md, apps/app-002/research.md (Idea A section only)
+
+## 2026-12-05 — Design options — Designer
+
+Done:
+- Three options drawn as SVG (main screen, check-for-mistakes result, reset confirmation, store icon) in apps/app-002/design/option-a, option-b, option-c. Gate packet drafted.
+
+Decisions made, and why:
+- A Calm Teal (light, circle and diamond, size chips on top; recommended), B Ink and Paper (dark, dot and ring, size drop-down), C Warm Dusk (light cream, triangle and circle, round buttons in bottom panel). Every tile state has a shape plus colour, for colour-blind players.
+- Proposed sizes 4, 6, 8, 10, 12: 14 x 14 tiles are only about 23 to 27 dp, too small to tap. Keeping 14 would need pinch-to-zoom.
+
+Open problems:
+- Director must confirm the size set and choose an option. Mock-up puzzles are not real solved grids.
+
+Next stage needs to know:
+- After the choice: copy chosen files to design/chosen/, add lessons to style/house-style.md, record the answer word for word in status.md. Rewarded hint needs a second AdMob ad unit.
+
+Files to read:
+- apps/app-002/gates/design-gate.md

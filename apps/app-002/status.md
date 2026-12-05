@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | designing (Gate 1 + 2 approved 2026-12-05; next: design options) |
+| Status | design-gate (three design options drafted 2026-12-05; waiting for the Director's choice) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad for a hint" (1 ad = 1 hint). No purchases |
