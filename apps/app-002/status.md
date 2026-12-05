@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-05 | Release Part 1 | "open the privacy pull request" (pull request #8 opened) |
 | 2026-12-05 | Codemagic "app-002: check" (after Gate 3 changes) | "green" |
 | 2026-12-05 | Gate 3 | "approve with changes: / 1. remove the counter clock, the eye button and the related functionality / 2. remove the hint button and the related functionality / 3. need to add  button to open screen with game rules / 4. make "Check" for ad (1 ad)" (line breaks shown as " / ") |
 | 2026-12-05 | Codemagic "app-002: check" | "green" |
