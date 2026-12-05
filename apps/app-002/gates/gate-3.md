@@ -30,7 +30,7 @@
 
 | Item | Answer | Notes |
 | --- | --- | --- |
-| Privacy policy | https://asp-studio.github.io/company-handbook/privacy/app-002.html | Reviewed: matches the app (banner and hint ads, no purchases, no accounts, data stays on the phone). The page only appears once the open pull request is merged into the main branch. After merging, open the link once in a browser; it could not be reached from here. |
+| Privacy policy | https://asp-studio.github.io/company-handbook/privacy/app-002.html | Reviewed: matches the app (banner and hint ads, no purchases, no accounts, data stays on the phone). The page only appears once app-002's work is merged into the main branch. That merge is not open yet; with your approval of this packet, the Coordinator opens it for you to merge. After merging, open the link once in a browser; it could not be reached from here. |
 | Data safety | Collects and shares through the ad provider only: approximate location, device or advertising ID, ad interactions, crash and performance data. Nothing collected by ASP Studio. Puzzles, times and settings never leave the phone. | Full table in `apps/app-002/store/play-answers.md`. Compare with Google's current ad-provider guide when filling the form. |
 | Contains ads | Yes | Banner and the optional hint video ad (a "rewarded" ad) are both declared under Ads, and in the listing. |
 | Target audience | 13 and over (13-15, 16-17, 18+) | Never children. A puzzle game must not look aimed at children: calm colours, plain shapes, no cartoons, and the wording says teens and adults. Not marked as child-directed anywhere. |

@@ -151,3 +151,11 @@ Open problems:
 
 Next stage needs to know:
 - After approval: Release stage prepares the Director guide (merge, AdMob banner and rewarded units, Play app, forms from play-answers.md, no product, Codemagic release build, closed testing upload, testers). Fill `production-access-answers.md` at stage 10.
+
+## 2026-12-05 — Gate 3 read-through — Coordinator
+
+Done:
+- Read the Gate 3 packet, icon and feature picture. Corrected the privacy line: no pull request to main exists yet; one is opened after the Director approves Gate 3 (as with app-001, the privacy page goes live only after that merge). Confirmed the check run keeps a test install file for the Director's optional phone try.
+
+Next stage needs to know:
+- Waiting for the Director's Gate 3 answer. After approval: open the pull request to main, then the Release stage.
