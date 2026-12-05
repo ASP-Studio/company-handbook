@@ -129,3 +129,25 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/store/check-report.md, apps/app-002/store/screenshots/
+
+## 2026-12-05 — Store and compliance — Store and compliance
+
+Done:
+- Wrote `store/listing.md` (title "Even Grid: Binary Logic", 23 chars; short 74; full about 2,500), `store/play-answers.md` (privacy URL, app access, ads incl. rewarded, target audience 13+, advertising ID, Data safety, content rating as Game, other forms).
+- Reviewed `docs/privacy/app-002.md`: already accurate for banner + rewarded ads, no purchases, no accounts; one change (offline sentence now says everything except ads works offline, and the Hint button says hints need a connection). It stays the single published policy; no separate `store/privacy-policy.md` (same as app-001).
+- Made `store/icon-512.png` and `store/feature-graphic-1024x500.png` from `design/chosen/store-icon.svg` (drawn with a small image script, since no SVG converter is installed; shapes and colours copied from the SVG).
+- Drafted `gates/gate-3.md`. Status set to gate-3, register updated.
+
+Decisions made, and why:
+- Category Games > Puzzle, audience 13-15, 16-17, 18+, content-rating category Game. No new charter decision recorded: games were brought forward by the Director at cycle start.
+- No purchases anywhere: no merchant account, "digital purchases" No.
+- Tester service: Testers Community, $15 for 15 testers (`company/budget.md`, prices of 30 Nov, unchanged).
+
+Open problems:
+- Google's help pages, Play search and tester sites not opened from here: policy checklist done from knowledge; name not searched on Play.
+- Privacy page not live until the merge to main; Director to open it.
+- Director to supply: contact email, approval. Real AdMob ids (banner and rewarded) still empty (release stage).
+- Real-phone items from the Checker: rewarded ad with and without internet, banner placement, large phone and 12 x 12 touch, play a few puzzles at each size.
+
+Next stage needs to know:
+- After approval: Release stage prepares the Director guide (merge, AdMob banner and rewarded units, Play app, forms from play-answers.md, no product, Codemagic release build, closed testing upload, testers). Fill `production-access-answers.md` at stage 10.

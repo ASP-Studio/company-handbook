@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | checking (Codemagic "app-002: check" green, 2026-12-05; next: Checker, then Store and compliance) |
+| Status | gate-3 (waiting for the Director's Gate 3 answer; store text, privacy policy review and Play answers drafted 2026-12-05) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad for a hint" (1 ad = 1 hint). No purchases |
