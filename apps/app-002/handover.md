@@ -34,7 +34,8 @@ Open problems:
 - Second AdMob ad unit (rewarded) needed from the Director at release.
 
 Next stage needs to know:
-- Defaults: optional stopwatch with best time per size (can be hidden); "check for mistakes" free; offline, the hint button says hints need internet. Adult, calm look; no mascots; banner and buttons away from the grid. Never use Binairo, Takuzu, Binero, Tango, Picross in the name.
+- Grid sizes suggested 6, 8, 10, 12, 14 (check 14 × 14 is tappable on a phone).
+- Defaults: optional stopwatch with best time per size (can be hidden); "check for mistakes" free and marks wrong cells (Director "option 1"); offline, the hint button says hints need internet. Adult, calm look; no mascots; banner and buttons away from the grid. Never use Binairo, Takuzu, Binero, Tango, Picross in the name.
 
 Files to read:
 - apps/app-002/status.md, apps/app-002/research.md (Idea A section only)

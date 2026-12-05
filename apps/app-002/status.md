@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-05 | Check for mistakes | "option 1" (check is free and marks the wrong cells) |
 | 2026-12-05 | Question (after Gate 1 + 2) | "isn't "check for mistakes" and hint the same?" (answered: no — check looks back at filled cells, hint gives the next move; recommended keeping check free; Director may choose otherwise) |
 | 2026-12-05 | Question (after Gate 1 + 2) | "question: are there several options for the grid size?" (answered: yes, five sizes; suggested 6×6, 8×8, 10×10, 12×12, 14×14; final choice shown at the Design Gate) |
 | 2026-12-05 | Gate 1 + 2 | "Approve A. no daily puzzle. include back, forward and reset buttons. when reset pressed the app should verify the action with user. include verification the user don't get the same puzzle again unless the user sold all the puzzles in the same level.  include watch an ad for a hint- 1 ad for 1 hint." ("sold" read as "solved"; spend about $15 for testers as in the packet) |
@@ -31,4 +32,4 @@ Recorded word for word, newest first.
 ## Open questions for the Director
 
 - Rewarded ad: the Director will need to create a second ad unit (rewarded) in AdMob, besides the banner. A step-by-step guide comes at the release stage.
-- Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free; when no ad can load (for example offline) the hint button explains that hints need an internet connection.
+- Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free and marks the wrong cells (Director confirmed "option 1", 2026-12-05); when no ad can load (for example offline) the hint button explains that hints need an internet connection.
