@@ -98,3 +98,11 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/app/README.md (notes at the bottom), apps/app-002/status.md
+
+## 2026-12-05 — Build confirmed — Coordinator
+
+Done:
+- Director confirmed the app id ("Id ok": com.aspstudio.evengrid) and reported the Codemagic "app-002: check" run "green". Status moved to checking.
+
+Next stage needs to know:
+- Checker runs next (quality checklist, screenshots), then Store and compliance (listing, privacy policy review, policy answers, Gate 3 packet). The privacy policy draft is already at docs/privacy/app-002.md.

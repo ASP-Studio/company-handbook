@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | building (app built 2026-12-05; waiting for a green "app-002: check" run in Codemagic, then the Coordinator moves it to checking) |
+| Status | checking (Codemagic "app-002: check" green, 2026-12-05; next: Checker, then Store and compliance) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad for a hint" (1 ad = 1 hint). No purchases |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-05 | Codemagic "app-002: check" | "green" |
 | 2026-12-05 | Build (app id) | "Id ok" (confirms com.aspstudio.evengrid) |
 | 2026-12-05 | Design Gate | "Approve A. approve 4, 6, 8, 10 and 12 tiles per side" |
 | 2026-12-05 | Check for mistakes | "option 1" (check is free and marks the wrong cells) |
