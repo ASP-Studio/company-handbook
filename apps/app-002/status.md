@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-06 | Codemagic "app-002: release" (Part 6) | "release build green" |
 | 2026-12-05 | Release Part 2 | "admob ids in the attached pics" (two AdMob screenshots: app id, banner unit, rewarded unit; filled in) |
 | 2026-12-05 | Release Part 1 (done) | "privacy page is live" (pull request #8 merged) |
 | 2026-12-05 | Release Part 1 | "open the privacy pull request" (pull request #8 opened) |
