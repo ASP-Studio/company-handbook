@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-07 | Release Part 4 (redone) | "store listing saved" (the descriptions had been empty; pasted again from the session) |
 | 2026-12-07 | Release Part 7 | "uploaded to closed testing" |
 | 2026-12-06 | Release Parts 3–5 | "Play app created" (covers create app, store listing, store settings and App content forms, as asked in the session) |
 | 2026-12-06 | Codemagic "app-002: release" (Part 6) | "release build green" |
