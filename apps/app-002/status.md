@@ -2,12 +2,12 @@
 
 | Field | Value |
 | --- | --- |
-| Status | gate-3 (approved with changes 2026-12-05; changes built, re-checked, listing updated; Codemagic check green again; next: Release stage; Director guide written 2026-12-05 in release/director-steps.md; waiting for the AdMob ids and the privacy page merge) |
+| Status | closed-test (rolled out to closed testing 2026-12-07; next: testers list and ordering testers) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad to check" (1 ad = 1 Check). No purchases |
 | Design | Option A, Calm Teal (light; teal circles and sand diamonds; size numbers always visible at the top; five labelled buttons under the grid). Sizes 4, 6, 8, 10, 12 per side. Pictures in design/chosen/ |
-| Uploaded to closed testing | [date — monthly milestone] |
+| Uploaded to closed testing | 2026-12-07 — monthly milestone reached |
 | Earliest production-access application | [date] |
 | Live since | [date] |
 | Gate 4 due | [date] |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-07 | Release Part 7 | "uploaded to closed testing" |
 | 2026-12-06 | Release Parts 3–5 | "Play app created" (covers create app, store listing, store settings and App content forms, as asked in the session) |
 | 2026-12-06 | Codemagic "app-002: release" (Part 6) | "release build green" |
 | 2026-12-05 | Release Part 2 | "admob ids in the attached pics" (two AdMob screenshots: app id, banner unit, rewarded unit; filled in) |
