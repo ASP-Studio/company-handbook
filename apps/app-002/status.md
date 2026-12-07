@@ -2,13 +2,13 @@
 
 | Field | Value |
 | --- | --- |
-| Status | gate-3 (approved with changes 2026-12-05; changes built, re-checked, listing updated; Codemagic check green again; next: Release stage; Director guide written 2026-12-05 in release/director-steps.md; waiting for the AdMob ids and the privacy page merge) |
+| Status | closed-test (testers ordered 2026-12-07, Testers Community; waiting for 12+ testers to opt in, then 14 days) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad to check" (1 ad = 1 Check). No purchases |
 | Design | Option A, Calm Teal (light; teal circles and sand diamonds; size numbers always visible at the top; five labelled buttons under the grid). Sizes 4, 6, 8, 10, 12 per side. Pictures in design/chosen/ |
-| Uploaded to closed testing | [date — monthly milestone] |
-| Earliest production-access application | [date] |
+| Uploaded to closed testing | 2026-12-07 — monthly milestone reached |
+| Earliest production-access application | 14 days after 12+ testers have opted in; about 2026-12-21 at the earliest if they opt in on 2026-12-07. Confirm once the opted-in count is seen |
 | Live since | [date] |
 | Gate 4 due | [date] |
 
@@ -18,6 +18,16 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-07 | Records merge | "open the records merge" (pull request #9 opened) |
+| 2026-12-07 | Release Part 9 | "testers ordered on 2026-12-07" |
+| 2026-12-07 | Release Part 8 | "testers list created" |
+| 2026-12-07 | Release Part 4 (pictures) | "pictures uploaded" (icon, feature graphic and 8 screenshots, sent in the session) |
+| 2026-12-07 | Release Part 4 (redone) | "store listing saved" (the descriptions had been empty; pasted again from the session) |
+| 2026-12-07 | Release Part 7 | "uploaded to closed testing" |
+| 2026-12-06 | Release Parts 3–5 | "Play app created" (covers create app, store listing, store settings and App content forms, as asked in the session) |
+| 2026-12-06 | Codemagic "app-002: release" (Part 6) | "release build green" |
+| 2026-12-05 | Release Part 2 | "admob ids in the attached pics" (two AdMob screenshots: app id, banner unit, rewarded unit; filled in) |
+| 2026-12-05 | Release Part 1 (done) | "privacy page is live" (pull request #8 merged) |
 | 2026-12-05 | Release Part 1 | "open the privacy pull request" (pull request #8 opened) |
 | 2026-12-05 | Codemagic "app-002: check" (after Gate 3 changes) | "green" |
 | 2026-12-05 | Gate 3 | "approve with changes: / 1. remove the counter clock, the eye button and the related functionality / 2. remove the hint button and the related functionality / 3. need to add  button to open screen with game rules / 4. make "Check" for ad (1 ad)" (line breaks shown as " / ") |

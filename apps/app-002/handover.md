@@ -264,3 +264,36 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-002/release/director-steps.md, apps/app-002/release/release-notes.md, apps/app-002/store/play-answers.md, apps/app-002/store/listing.md, apps/app-001/handover.md (lessons from the app-001 release)
+
+## 2026-12-05 — Release Parts 1 and 2 — Coordinator
+
+Done:
+- Part 1: pull request #8 merged; Director confirmed "privacy page is live".
+- Part 2: Director sent AdMob screenshots. Real ids filled in: app id in android/gradle.properties; banner and rewarded (Check) unit ids in lib/app_config.dart. Both release id checks pass locally; analysis clean; 88 tests pass (1 skipped).
+
+Next stage needs to know:
+- Director runs Codemagic "app-002: release" on branch ccr-c37e9647-zahzno (main does not have the ids until the next merge). Then Parts 3 to 10.
+
+## 2026-12-07 — Upload to closed testing — Coordinator
+
+Done:
+- Part 6: Director reported "release build green". Parts 3 to 5 done ("Play app created"). Part 7: first upload hit "version code 1 has already been used" (an earlier try had already uploaded it); the Director then rolled out to closed testing. Monthly milestone reached on 2026-12-07.
+
+Open problems:
+- Testers not yet ordered (Parts 8 and 9). Pre-launch report expected about a day after upload (Part 10).
+- A merge of the release work (real AdMob ids, records) into main is still to come, on the Director's word.
+
+Next stage needs to know:
+- The 14-day clock starts when at least 12 testers have opted in. Record that date; the earliest production-access application is 14 days later. app-001 is in the same phase with the same tester service.
+
+## 2026-12-07 — Testers ordered — Coordinator
+
+Done:
+- Store listing re-saved (descriptions had been empty) and pictures uploaded. Testers list created (Part 8). Director: "testers ordered on 2026-12-07" (Testers Community, about $15).
+
+Open problems:
+- The Director did not report the refund wording before paying; ask once in passing, not blocking.
+- Pre-launch report screenshot (Part 10) still to come. Records merge to main (real AdMob ids) waits for the Director's word.
+
+Next stage needs to know:
+- Record the date 12+ testers have opted in; earliest production-access application is 14 days later (about 2026-12-21 at the earliest). Stage 10 needs store/production-access-answers.md from Store and compliance.

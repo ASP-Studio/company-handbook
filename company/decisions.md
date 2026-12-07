@@ -4,6 +4,7 @@ Newest first. Every Director decision is recorded here with the date and the rea
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-07 | Director: "testers ordered on 2026-12-07" — testers for app-002's 14-day closed test ordered (Testers Community, about $15, as approved at Gate 3) | Google requires 12+ testers opted in for 14 days before production access |
 | 2026-12-05 | Director, app-002 Gate 3: "approve with changes" — remove the stopwatch (and its show/hide button), remove the hint, add a game rules screen, and make "Check" cost one rewarded ad | Even Grid ships with a rewarded ad on Check instead of Hint; no timer or best times |
 | 2026-12-05 | Director: "option 1" — app-002's "check for mistakes" is free and marks the wrong cells; only hints cost an ad | Finding an old mistake is the most frustrating moment; charging for it risks bad reviews |
 | 2026-12-05 | Director: "Approve A. no daily puzzle. include back, forward and reset buttons. when reset pressed the app should verify the action with user. include verification the user don't get the same puzzle again unless the user sold all the puzzles in the same level.  include watch an ad for a hint- 1 ad for 1 hint." — Gate 1 + 2 approved for app-002: binary grid logic puzzle, banner ad plus a rewarded "watch an ad for a hint" (1 ad = 1 hint), no daily puzzle, no purchases | Growing demand and no clear Android leader; easiest of the three to build and to prove correct. The rewarded hint was the Director's addition; it needs a second AdMob ad unit |
