@@ -285,3 +285,15 @@ Open problems:
 
 Next stage needs to know:
 - The 14-day clock starts when at least 12 testers have opted in. Record that date; the earliest production-access application is 14 days later. app-001 is in the same phase with the same tester service.
+
+## 2026-12-07 — Testers ordered — Coordinator
+
+Done:
+- Store listing re-saved (descriptions had been empty) and pictures uploaded. Testers list created (Part 8). Director: "testers ordered on 2026-12-07" (Testers Community, about $15).
+
+Open problems:
+- The Director did not report the refund wording before paying; ask once in passing, not blocking.
+- Pre-launch report screenshot (Part 10) still to come. Records merge to main (real AdMob ids) waits for the Director's word.
+
+Next stage needs to know:
+- Record the date 12+ testers have opted in; earliest production-access application is 14 days later (about 2026-12-21 at the earliest). Stage 10 needs store/production-access-answers.md from Store and compliance.

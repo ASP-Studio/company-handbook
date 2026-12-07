@@ -4,5 +4,5 @@ Every app the company has started, newest first. The Coordinator updates this at
 
 | App id | Name | Type | Monetization | Status | Uploaded to closed testing | Live since | Next step |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| app-002 | Even Grid: Binary Logic (working name) | Game: logic puzzle (binary grid) | Free with banner ad plus "watch an ad to check" (1 ad = 1 check) | closed-test | 2026-12-07 | — | Uploaded to closed testing (monthly milestone). Next: testers list, order testers (Testers Community, $15), then 12+ testers opted in and the 14-day test |
+| app-002 | Even Grid: Binary Logic (working name) | Game: logic puzzle (binary grid) | Free with banner ad plus "watch an ad to check" (1 ad = 1 check) | closed-test | 2026-12-07 | — | Uploaded to closed testing (monthly milestone). Testers ordered 2026-12-07 (Testers Community). Next: 12+ testers opted in, then 14-day test; pre-launch report screenshot |
 | app-001 | Fair Spin: Wheel Picker | Utility: decision picker | Free with banner ad only | closed-test | 2026-12-03 | — | Uploaded to closed testing (monthly milestone). Testers ordered 2026-12-03 (Testers Community). Next: 12+ testers opted in, then 14-day test |
