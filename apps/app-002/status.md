@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-07 | Release Part 8 | "testers list created" |
 | 2026-12-07 | Release Part 4 (pictures) | "pictures uploaded" (icon, feature graphic and 8 screenshots, sent in the session) |
 | 2026-12-07 | Release Part 4 (redone) | "store listing saved" (the descriptions had been empty; pasted again from the session) |
 | 2026-12-07 | Release Part 7 | "uploaded to closed testing" |
