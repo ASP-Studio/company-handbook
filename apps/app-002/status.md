@@ -2,13 +2,13 @@
 
 | Field | Value |
 | --- | --- |
-| Status | closed-test (testers ordered 2026-12-07, Testers Community; waiting for 12+ testers to opt in, then 14 days) |
+| Status | closed-test (Testers Community re-check passed 2026-12-08; waiting for 12+ testers opted in, then 14 days) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad to check" (1 ad = 1 Check). No purchases |
 | Design | Option A, Calm Teal (light; teal circles and sand diamonds; size numbers always visible at the top; five labelled buttons under the grid). Sizes 4, 6, 8, 10, 12 per side. Pictures in design/chosen/ |
 | Uploaded to closed testing | 2026-12-07 — monthly milestone reached |
-| Earliest production-access application | 14 days after 12+ testers have opted in; about 2026-12-21 at the earliest if they opt in on 2026-12-07. Confirm once the opted-in count is seen |
+| Earliest production-access application | 14 days after 12+ testers have opted in; about 2026-12-22 at the earliest if they opt in on 2026-12-08. Confirm once the opted-in count is seen |
 | Live since | [date] |
 | Gate 4 due | [date] |
 
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-08 | Testers Community re-check | "\"re-check passed" (testing starts automatically) |
 | 2026-12-08 | Testers fix | "testers group added" |
 | 2026-12-08 | Testers Community notice | Director sent their email: "our testers can't access it" (fix sent: add their Google Group, all countries, send changes for review, publish, then "Re-check my app now") |
 | 2026-12-07 | Records merge (done) | "Confirm merge" (pull request #9 merged 2026-12-07) |
