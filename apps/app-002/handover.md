@@ -297,3 +297,14 @@ Open problems:
 
 Next stage needs to know:
 - Record the date 12+ testers have opted in; earliest production-access application is 14 days later (about 2026-12-21 at the earliest). Stage 10 needs store/production-access-answers.md from Store and compliance.
+
+## 2026-12-08 — Testers could not access the app — Coordinator
+
+Done:
+- Testers Community emailed that their testers cannot reach Even Grid. Cause most likely: the guide had the Director create an email list; Testers Community needs its Google Group (testers-community@googlegroups.com) in the Google Groups section, plus all countries, changes sent for review and published. Fix steps sent to the Director; guide Part 8 corrected.
+
+Open problems:
+- Waiting for "testers group added" and a passing "Re-check my app now" on their site. The 14-day clock has not started.
+
+Next stage needs to know:
+- Lesson for every future release guide (and app-001 if its testers ever report the same): use the tester service's Google Group, not an email list, and make sure the changes are sent for review and published.

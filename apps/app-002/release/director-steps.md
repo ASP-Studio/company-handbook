@@ -185,7 +185,7 @@ There is no in-app purchase in this app, so there is no merchant account step an
 
 1. On the **Testers** tab, press **Create email list**.
 2. Name it **Even Grid testers**.
-3. Add the tester emails or Google group the tester service gives you (Part 9), or leave the list empty for now.
+3. Testers Community does not use an email list. In the separate **Google Groups** section of the Testers tab, add **testers-community@googlegroups.com** and save. (Lesson from 2026-12-08: adding only an email list left the app unreachable for their testers.) After saving, open **Publishing overview** and send the changes for review; once approved, publish them if a Publish button shows.
 4. Save. Then copy the **join link** that Play shows for the closed track. Keep it ready for Part 9.
 
 **If something looks different:** if Play asks for a group rather than emails, tell the session. Do not put any tester emails into the session or any file.

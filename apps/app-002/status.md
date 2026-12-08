@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-08 | Testers Community notice | Director sent their email: "our testers can't access it" (fix sent: add their Google Group, all countries, send changes for review, publish, then "Re-check my app now") |
 | 2026-12-07 | Records merge (done) | "Confirm merge" (pull request #9 merged 2026-12-07) |
 | 2026-12-07 | Records merge | "open the records merge" (pull request #9 opened) |
 | 2026-12-07 | Release Part 9 | "testers ordered on 2026-12-07" |
