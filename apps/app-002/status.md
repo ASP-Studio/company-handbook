@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-07 | Records merge (done) | "Confirm merge" (pull request #9 merged 2026-12-07) |
 | 2026-12-07 | Records merge | "open the records merge" (pull request #9 opened) |
 | 2026-12-07 | Release Part 9 | "testers ordered on 2026-12-07" |
 | 2026-12-07 | Release Part 8 | "testers list created" |
