@@ -329,3 +329,14 @@ Done:
 
 Next stage needs to know:
 - Director runs the release workflow on branch ccr-c37e9647-zahzno, uploads the new bundle to the same closed-testing track (release notes "Fixes a crash on start."), then tells Testers Community. Watch Crashes and ANRs for a day after.
+
+## 2026-12-10 — Version 1.0.1 uploaded — Coordinator
+
+Done:
+- Director uploaded version 1.0.1 (crash fix) of both apps to their closed-testing tracks.
+
+Open problems:
+- Not yet confirmed that the crash is gone: check Crashes and ANRs a day after testers update. Testers Community must be told the fix is out. The 14-day count should be confirmed with the opted-in tester count after the fix.
+
+Next stage needs to know:
+- If a new crash appears, get its stack trace the same way (Android vitals, Crashes and ANRs, "Caused by" lines).
