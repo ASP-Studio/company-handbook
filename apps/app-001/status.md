@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-10 | Crash report (Testers Community) | Director sent their email: Even Grid and Fair Spin "are crashing upon launch" (asked for the Play Console crash details) |
 | 2026-12-03 | Tester start | "testers start in 5 hours" |
 | 2026-12-03 | Release Part 10 | "testers ordered on" (no date given; recorded as the day of the message) |
 | 2026-12-03 | Release Part 8 | "uploaded to closed testing" |

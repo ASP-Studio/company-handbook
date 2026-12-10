@@ -308,3 +308,15 @@ Open problems:
 
 Next stage needs to know:
 - Lesson for every future release guide (and app-001 if its testers ever report the same): use the tester service's Google Group, not an email list, and make sure the changes are sent for review and published.
+
+## 2026-12-10 — Crash on launch reported — Coordinator
+
+Done:
+- Testers Community reports that both Even Grid and Fair Spin crash on launch. Both come from the same template, so the cause is likely shared and release-only (the check workflow only builds a debug app, so a release-only crash would not show up there). The release build could not be reproduced in the cloud session: Android's download host is blocked.
+- Suspect, not confirmed: release shrinking (R8) removing classes that a library looks up by name at startup. shared_preferences_android 2.5.5 (via jni 1.2.1) is one candidate; its own changelog mentions an earlier release-only startup crash of this kind.
+
+Open problems:
+- Need the crash details from Play Console (Android vitals, Crashes and ANRs; or the pre-launch report's stability section) for both apps. The 14-day test cannot count while the app crashes.
+
+Next stage needs to know:
+- After the fix: new release build (next version code) for both apps, upload to the same closed-testing tracks, then the Director tells Testers Community. Consider adding a release-mode build to the check workflow so this is caught before upload.

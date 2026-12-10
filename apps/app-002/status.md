@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-10 | Crash report (Testers Community) | Director sent their email: Even Grid and Fair Spin "are crashing upon launch" (asked for the Play Console crash details) |
 | 2026-12-08 | Testers Community re-check | "\"re-check passed" (testing starts automatically) |
 | 2026-12-08 | Testers fix | "testers group added" |
 | 2026-12-08 | Testers Community notice | Director sent their email: "our testers can't access it" (fix sent: add their Google Group, all countries, send changes for review, publish, then "Re-check my app now") |
