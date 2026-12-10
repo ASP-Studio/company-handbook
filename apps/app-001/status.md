@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-10 | Crash details | Director pasted the stack trace: "Failed to create an instance of androidx.work.impl.WorkDatabase" (fix: code shrinking switched off; version 1.0.1; new release build needed) |
 | 2026-12-10 | Crash report (Testers Community) | Director sent their email: Even Grid and Fair Spin "are crashing upon launch" (asked for the Play Console crash details) |
 | 2026-12-03 | Tester start | "testers start in 5 hours" |
 | 2026-12-03 | Release Part 10 | "testers ordered on" (no date given; recorded as the day of the message) |

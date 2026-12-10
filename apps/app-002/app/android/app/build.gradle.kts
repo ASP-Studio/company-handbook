@@ -57,6 +57,14 @@ android {
 
     buildTypes {
         release {
+            // ASP Studio: no code shrinking (R8). On 10 Dec 2026 shrinking
+            // removed a class that Google's ad library (through WorkManager)
+            // creates by name at startup, so both store apps crashed on
+            // launch while the unshrunk check builds worked. A slightly
+            // larger app is a fair price for store builds that behave like
+            // the tested ones.
+            isMinifyEnabled = false
+            isShrinkResources = false
             manifestPlaceholders["admobAppId"] =
                 releaseAdmobAppId.ifEmpty { testAdmobAppId }
             signingConfig = if (keystorePath != null) {

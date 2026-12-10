@@ -320,3 +320,12 @@ Open problems:
 
 Next stage needs to know:
 - After the fix: new release build (next version code) for both apps, upload to the same closed-testing tracks, then the Director tells Testers Community. Consider adding a release-mode build to the check workflow so this is caught before upload.
+
+## 2026-12-10 — Crash cause found and fixed — Coordinator
+
+Done:
+- Stack trace from Play Console: startup crash "Failed to create an instance of androidx.work.impl.WorkDatabase" (WorkManager, pulled in by Google's ad library). Release code shrinking (R8) removed the database class that is created by name at startup. Check builds are not shrunk, so they worked.
+- Fix in the template and both apps: shrinking switched off for release builds. Version name 1.0.1. Tests still pass. Not verifiable here (no Android tools); confirmed only once testers open the new version.
+
+Next stage needs to know:
+- Director runs the release workflow on branch ccr-c37e9647-zahzno, uploads the new bundle to the same closed-testing track (release notes "Fixes a crash on start."), then tells Testers Community. Watch Crashes and ANRs for a day after.

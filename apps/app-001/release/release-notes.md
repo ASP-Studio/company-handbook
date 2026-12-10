@@ -7,3 +7,7 @@ Track: closed testing (not production).
 Release notes (English, United States), as pasted into Play Console:
 
 First release
+
+## Version 1.0.1 (10 December 2026)
+
+Release notes to paste: Fixes a crash on start.
