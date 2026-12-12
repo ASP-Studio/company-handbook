@@ -15,6 +15,19 @@ class AppConfig {
   static const privacyPolicyUrl =
       'https://asp-studio.github.io/company-handbook/privacy/app-001.html';
 
+  /// Google Play package id, used for the Rate and Share links.
+  static const packageId = 'com.aspstudio.fairspin';
+
+  /// Play Store page: opened in the Play app (market link) when possible,
+  /// otherwise in the browser. Also the link in the share text.
+  static const storeMarketUrl = 'market://details?id=$packageId';
+  static const storeWebUrl =
+      'https://play.google.com/store/apps/details?id=$packageId';
+
+  /// Text offered in the Android share sheet.
+  static const shareText =
+      'Fair Spin: Wheel Picker \u2013 spin a wheel to decide. $storeWebUrl';
+
   /// Monetization switches, set from the Gate 1 + 2 decision.
   static const hasAds = true;
   static const hasRemoveAdsPurchase = false; // Director 2026-12-02: ads only for now

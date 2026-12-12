@@ -319,3 +319,22 @@ Open problems:
 
 Next stage needs to know:
 - Proposed to the Director: small update before applying (Rate and Share in Settings as plain links, no new data collected; new store description). Skip the exit pop-up (Android's own guidance advises against it). Needs a Director yes before the builder starts. If approved: Builder, then Director runs the release build and uploads to closed testing; the 14-day clock does not restart.
+
+## 2026-12-12 — Rate and Share update — Builder
+
+Done:
+- Settings now has a "Support" section with "Rate this app" (opens the Play Store page in the Play app, or in the browser if that fails) and "Share this app" (Android share sheet with a short text and the store link). Version is 1.0.1.
+- New library: share_plus 13.3.1 (BSD-3, maintained by the Flutter Community team). No data collected; the privacy policy and data-safety answers are unchanged.
+- Added a <queries> entry for market:// and https links in the Android manifest. Added tests in test/settings_links_test.dart.
+
+Decisions made, and why:
+- No in-app review prompt and no exit pop-up, as approved.
+
+Open problems:
+- Flutter is not installed in this session, so analyze and tests were NOT run. Run "app-001: check" in Codemagic before the release build. pubspec.lock will be refreshed by that run.
+
+Next stage needs to know:
+- Director runs "app-001: release", then uploads to closed testing; the 14-day clock does not restart.
+
+Files to read:
+- apps/app-001/app/lib/screens/settings_screen.dart
