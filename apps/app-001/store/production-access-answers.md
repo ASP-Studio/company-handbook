@@ -29,7 +29,7 @@ Closed test started [FILL: date the 12th tester opted in]. 14 days completed on 
 Adults and teens (13 and over) who want a quick, random way to make everyday choices (where to eat, what to watch, whose turn it is). It is a simple utility with no accounts, and it is not designed for children.
 
 **7. How does the app provide value to users?**
-Users add choices, tap the wheel and get one result with an equal chance for each choice. Wheels are saved on the phone and are free. The app has no full-screen ads and no ad before a spin; it shows one small banner at the bottom of the main screen, and a one-time purchase removes it.
+Users add choices, tap the wheel and get one result with an equal chance for each choice. Wheels are saved on the phone and are free. The app has no full-screen ads and no ad before a spin; it shows one small banner at the bottom of the main screen. There are no in-app purchases.
 
 **8. What is your expected number of installs in the first year?**
 [Director decides. A modest figure is honest, e.g. a few thousand.]
@@ -43,4 +43,4 @@ Users add choices, tap the wheel and get one result with an equal chance for eac
 - Privacy policy published and linked.
 - Data safety form matches the ad library's data use and the privacy policy.
 - Ads declared. Target audience 13+. Content rating questionnaire completed.
-- Payments use Google Play billing only.
+- No in-app purchases (ads only, Director decision 2026-12-02).

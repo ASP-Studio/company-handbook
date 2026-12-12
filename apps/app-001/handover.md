@@ -306,3 +306,16 @@ Open problems:
 
 Next stage needs to know:
 - The 14-day clock starts when at least 12 testers have opted in. Record that date; the earliest production-access application is 14 days later. Draft answers: store/production-access-answers.md.
+
+## 2026-12-12 — Closed test, tester reports — Coordinator
+
+Done:
+- Director sent the Testers Community feedback report and template production answers. Summary saved in store/tester-feedback.md. No crashes or bugs found; four suggestions (store description keywords, Rate option, Share option, exit confirmation on Back).
+- Production answers draft corrected: it still mentioned the remove-ads purchase (dropped on 2026-12-02).
+
+Open problems:
+- Opted-in tester count and pre-launch report still not seen.
+- Template answers claim changes that were not made; not to be used as they are.
+
+Next stage needs to know:
+- Proposed to the Director: small update before applying (Rate and Share in Settings as plain links, no new data collected; new store description). Skip the exit pop-up (Android's own guidance advises against it). Needs a Director yes before the builder starts. If approved: Builder, then Director runs the release build and uploads to closed testing; the 14-day clock does not restart.
