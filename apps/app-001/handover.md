@@ -367,3 +367,15 @@ Done:
 
 Next stage needs to know:
 - Waiting for: opted-in tester count, pre-launch report, Director's phone test of Rate and Share after Play review. Production application around 2026-12-17.
+
+## 2026-12-14 — Tester count — Coordinator
+
+Done:
+- Dashboard: 12 testers opted in, 10 days continuous. Release 4 (1.0.1) approved and live on closed testing 2026-12-14.
+
+Open problems:
+- Exactly 12 testers: no margin. If one leaves, the requirement may not be met. Director to watch the count.
+- Pre-launch report still not seen; phone test of Rate and Share pending.
+
+Next stage needs to know:
+- Apply when the Dashboard shows 14 of 14 days (expected about 2026-12-18). Fill section 3 of production-access-answers.md from the Dashboard then.
