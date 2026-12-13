@@ -346,3 +346,16 @@ Done:
 
 Next stage needs to know:
 - Still waiting for: "app-001: check" and "app-001: release" on branch ccr-3d573055-hjbujh, upload of 1.0.1 to closed testing, opted-in tester count, pre-launch report.
+
+## 2026-12-13 — Version 1.0.1 uploaded — Coordinator
+
+Done:
+- Codemagic "app-001: check" green on ccr-3d573055-hjbujh; release build uploaded to closed testing; Play review of the release and listing pending.
+- Production answers: 1.0.1 upload date filled in (13 December 2026).
+
+Open problems:
+- Opted-in tester count and pre-launch report still not seen.
+- Branch ccr-3d573055-hjbujh not yet merged to main (pull request needed).
+
+Next stage needs to know:
+- After review passes: Director tries Rate and Share on the phone. Around 2026-12-17: confirm 14 days with 12+ testers, finish the [FILL] items in production-access-answers.md, then guide the Director through the application.

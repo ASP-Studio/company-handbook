@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-13 | Version 1.0.1 | "check is green. release file uploaded. changes are now in review" |
 | 2026-12-13 | Store description update | "description saved" (new short and full description in Play Console) |
 | 2026-12-12 | Pre-production update | "yes, go ahead with rate and share" (Rate and Share options in Settings; no exit pop-up) |
 | 2026-12-03 | Tester start | "testers start in 5 hours" |
