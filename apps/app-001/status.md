@@ -18,6 +18,9 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-13 | Version 1.0.1 | "check is green. release file uploaded. changes are now in review" |
+| 2026-12-13 | Store description update | "description saved" (new short and full description in Play Console) |
+| 2026-12-12 | Pre-production update | "yes, go ahead with rate and share" (Rate and Share options in Settings; no exit pop-up) |
 | 2026-12-03 | Tester start | "testers start in 5 hours" |
 | 2026-12-03 | Release Part 10 | "testers ordered on" (no date given; recorded as the day of the message) |
 | 2026-12-03 | Release Part 8 | "uploaded to closed testing" |
@@ -32,7 +35,7 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- Privacy page: PR #4 was already merged on 2 Dec and holds only the research and design. The privacy page and the rest of app-001 are on the branch ccr-a7c5de6c-gyjxed, not on main. A new pull request to main is needed; the Coordinator opens it (Release did not open one).
+- 2026-12-12: tester reports received (store/tester-feedback.md). Waiting for Director decision on the small pre-production update, plus the opted-in tester count and pre-launch report.
 - AdMob ids: app id and banner ad unit id, from the Director's AdMob account (Part 2 of the guide). Not yet in the app.
 - Remove-ads product price: $2.99 (decided at Gate 3), to be entered in Play Console.
 - Tester service: Testers Community, $15 for 15 testers. Director reads the refund terms before paying.

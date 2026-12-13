@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import 'package:share_plus/share_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../app_config.dart';
 import '../core/ads.dart';
@@ -7,16 +9,48 @@ import '../core/purchases.dart';
 import '../core/settings_store.dart';
 import 'privacy_screen.dart';
 
+/// Opens the Play Store page / the share sheet. Replaceable in tests.
+class StoreLinks {
+  const StoreLinks();
+
+  /// Tries the Play app first, then the web page.
+  Future<void> rate() async {
+    try {
+      if (await launchUrl(
+        Uri.parse(AppConfig.storeMarketUrl),
+        mode: LaunchMode.externalApplication,
+      )) {
+        return;
+      }
+    } catch (_) {
+      // Fall through to the web page.
+    }
+    try {
+      await launchUrl(
+        Uri.parse(AppConfig.storeWebUrl),
+        mode: LaunchMode.externalApplication,
+      );
+    } catch (_) {
+      // Nothing can open it; stay quiet.
+    }
+  }
+
+  Future<void> share() =>
+      SharePlus.instance.share(ShareParams(text: AppConfig.shareText));
+}
+
 /// House style settings: theme, the ad-free purchase, privacy, version.
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({
     super.key,
     required this.settings,
     required this.purchases,
+    this.links = const StoreLinks(),
   });
 
   final SettingsStore settings;
   final PurchaseService purchases;
+  final StoreLinks links;
 
   @override
   Widget build(BuildContext context) {
@@ -50,6 +84,19 @@ class SettingsScreen extends StatelessWidget {
                   onTap: purchases.restore,
                 ),
             ],
+            const _Heading('Support'),
+            ListTile(
+              key: const Key('rate-app'),
+              leading: const Icon(Icons.star_outline),
+              title: const Text('Rate this app'),
+              onTap: links.rate,
+            ),
+            ListTile(
+              key: const Key('share-app'),
+              leading: const Icon(Icons.share_outlined),
+              title: const Text('Share this app'),
+              onTap: links.share,
+            ),
             const _Heading('Privacy'),
             ListTile(
               key: const Key('open-privacy'),

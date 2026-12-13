@@ -306,3 +306,56 @@ Open problems:
 
 Next stage needs to know:
 - The 14-day clock starts when at least 12 testers have opted in. Record that date; the earliest production-access application is 14 days later. Draft answers: store/production-access-answers.md.
+
+## 2026-12-12 — Closed test, tester reports — Coordinator
+
+Done:
+- Director sent the Testers Community feedback report and template production answers. Summary saved in store/tester-feedback.md. No crashes or bugs found; four suggestions (store description keywords, Rate option, Share option, exit confirmation on Back).
+- Production answers draft corrected: it still mentioned the remove-ads purchase (dropped on 2026-12-02).
+
+Open problems:
+- Opted-in tester count and pre-launch report still not seen.
+- Template answers claim changes that were not made; not to be used as they are.
+
+Next stage needs to know:
+- Proposed to the Director: small update before applying (Rate and Share in Settings as plain links, no new data collected; new store description). Skip the exit pop-up (Android's own guidance advises against it). Needs a Director yes before the builder starts. If approved: Builder, then Director runs the release build and uploads to closed testing; the 14-day clock does not restart.
+
+## 2026-12-12 — Rate and Share update — Builder
+
+Done:
+- Settings now has a "Support" section with "Rate this app" (opens the Play Store page in the Play app, or in the browser if that fails) and "Share this app" (Android share sheet with a short text and the store link). Version is 1.0.1.
+- New library: share_plus 13.3.1 (BSD-3, maintained by the Flutter Community team). No data collected; the privacy policy and data-safety answers are unchanged.
+- Added a <queries> entry for market:// and https links in the Android manifest. Added tests in test/settings_links_test.dart.
+
+Decisions made, and why:
+- No in-app review prompt and no exit pop-up, as approved.
+
+Open problems:
+- Flutter is not installed in this session, so analyze and tests were NOT run. Run "app-001: check" in Codemagic before the release build. pubspec.lock will be refreshed by that run.
+
+Next stage needs to know:
+- Director runs "app-001: release", then uploads to closed testing; the 14-day clock does not restart.
+
+Files to read:
+- apps/app-001/app/lib/screens/settings_screen.dart
+
+## 2026-12-13 — Store description saved — Coordinator
+
+Done:
+- Director saved the new short and full description in Play Console (menu is now Grow users › Store presence › Store listings).
+
+Next stage needs to know:
+- Still waiting for: "app-001: check" and "app-001: release" on branch ccr-3d573055-hjbujh, upload of 1.0.1 to closed testing, opted-in tester count, pre-launch report.
+
+## 2026-12-13 — Version 1.0.1 uploaded — Coordinator
+
+Done:
+- Codemagic "app-001: check" green on ccr-3d573055-hjbujh; release build uploaded to closed testing; Play review of the release and listing pending.
+- Production answers: 1.0.1 upload date filled in (13 December 2026).
+
+Open problems:
+- Opted-in tester count and pre-launch report still not seen.
+- Branch ccr-3d573055-hjbujh not yet merged to main (pull request needed).
+
+Next stage needs to know:
+- After review passes: Director tries Rate and Share on the phone. Around 2026-12-17: confirm 14 days with 12+ testers, finish the [FILL] items in production-access-answers.md, then guide the Director through the application.
