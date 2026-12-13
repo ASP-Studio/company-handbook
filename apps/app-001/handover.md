@@ -359,3 +359,11 @@ Open problems:
 
 Next stage needs to know:
 - After review passes: Director tries Rate and Share on the phone. Around 2026-12-17: confirm 14 days with 12+ testers, finish the [FILL] items in production-access-answers.md, then guide the Director through the application.
+
+## 2026-12-13 — Pull request #10 merged — Coordinator
+
+Done:
+- Director merged PR #10 (version 1.0.1, new store description, records) into main.
+
+Next stage needs to know:
+- Waiting for: opted-in tester count, pre-launch report, Director's phone test of Rate and Share after Play review. Production application around 2026-12-17.
