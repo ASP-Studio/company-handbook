@@ -379,3 +379,12 @@ Open problems:
 
 Next stage needs to know:
 - Apply when the Dashboard shows 14 of 14 days (expected about 2026-12-18). Fill section 3 of production-access-answers.md from the Dashboard then.
+
+## 2026-12-14 — Pre-launch report — Coordinator
+
+Done:
+- Play Console shows no pre-launch report for either build ("Upload artifacts to generate pre-launch reports"). Report settings page has no on/off switch visible; defaults are fine (no login needed). Cause unknown; not pursued further, it is not required for the production application.
+- Replacement check: Android vitals crash data from the 12 testers (Director to send a screenshot). Tester service report: no crashes.
+
+Next stage needs to know:
+- In the production answers (section 9) say honestly that no pre-launch report was generated, and cite the tester report and Android vitals instead.
