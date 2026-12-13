@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-13 | Store description update | "description saved" (new short and full description in Play Console) |
 | 2026-12-12 | Pre-production update | "yes, go ahead with rate and share" (Rate and Share options in Settings; no exit pop-up) |
 | 2026-12-03 | Tester start | "testers start in 5 hours" |
 | 2026-12-03 | Release Part 10 | "testers ordered on" (no date given; recorded as the day of the message) |

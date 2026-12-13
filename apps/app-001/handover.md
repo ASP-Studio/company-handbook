@@ -338,3 +338,11 @@ Next stage needs to know:
 
 Files to read:
 - apps/app-001/app/lib/screens/settings_screen.dart
+
+## 2026-12-13 — Store description saved — Coordinator
+
+Done:
+- Director saved the new short and full description in Play Console (menu is now Grow users › Store presence › Store listings).
+
+Next stage needs to know:
+- Still waiting for: "app-001: check" and "app-001: release" on branch ccr-3d573055-hjbujh, upload of 1.0.1 to closed testing, opted-in tester count, pre-launch report.
