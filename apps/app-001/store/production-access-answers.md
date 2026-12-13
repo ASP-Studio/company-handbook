@@ -7,7 +7,7 @@ Google asks these questions on the "Apply for production" form (wording may diff
 ## About your closed test
 
 **1. How did you recruit your testers?**
-I used a paid tester community service ([FILL: service name]) that supplies real people with Android phones who install the app from the closed test link and use it. [FILL: number of testers who stayed opted in the whole 14 days, and any replacements the service made.] I did not use fake or automated accounts.
+I used a paid tester community service (Testers Community) that supplies real people with Android phones who install the app from the closed test link and use it. [FILL: number of testers who stayed opted in the whole 14 days, and any replacements the service made.] I did not use fake or automated accounts.
 
 **2. How easy was it to recruit testers?**
 [FILL: honest answer, e.g. the service delivered the testers within N days of ordering.]
@@ -16,12 +16,10 @@ I used a paid tester community service ([FILL: service name]) that supplies real
 Closed test started [FILL: date the 12th tester opted in]. 14 days completed on [FILL]. Testers opted in continuously: [FILL yes, and any who left].
 
 **4. Describe how testers engaged with your app, and summarise their feedback.**
-[FILL from tester feedback. Include real counts, e.g. number of reports, what they liked, what they found wrong.] Starting points to check against the real feedback:
-- The wheel and the result sheet are the main parts people try.
-- Check feedback on: the first-launch hint on the TAP button, text size on the wheel with many choices, how the ad looks at the bottom, dark mode.
+The tester service sent a written feedback report after the test. Its findings: no crashes or bugs were found on the devices they tested, and all features worked as intended. They made four suggestions: (1) a fuller store description with more search keywords, (2) a "Rate this app" option in Settings, (3) a confirmation pop-up when Back is pressed on the main screen, and (4) a "Share this app" option in Settings. They also made some general remarks (livelier spin visuals, checking dark mode readability, a help section, tips for creative uses). [FILL: add real tester counts and any other engagement details only if the service or Play Console shows them.]
 
 **5. What changes did you make because of the testing?**
-[FILL: list real fixes and the dates, or write "None needed" if that is true.]
+Version 1.0.1 adds a "Rate this app" option and a "Share this app" option in Settings, and the store description was rewritten to be fuller and easier to find in search. These changes answer the tester feedback. I did not add the exit confirmation pop-up: Android design guidance advises against asking for confirmation when the user presses Back, so the app still closes straight away. Version 1.0.1 was uploaded to closed testing on [FILL: date 1.0.1 was uploaded to closed testing].
 
 ## About your app
 

@@ -17,12 +17,71 @@ Fair Spin: Wheel Picker
 ## Short description (max 80 characters)
 
 ```
+Spin the wheel to decide: a fair random picker with saved wheels, no sign-in.
+```
+
+77 characters. (Rewritten 12 Dec 2026 for search visibility. Still no price or promotion words.)
+
+## Full description (max 4,000 characters)
+
+```
+Can't decide? Fair Spin is a simple spin the wheel app and decision maker. Add your choices, tap the wheel, and let it pick one. Use it as a random picker for everyday questions: what to eat tonight, which film to watch, who goes first, whose turn it is, or which chore to do.
+
+HOW IT WORKS
+- Type your choices as coloured tags. Add up to 24 choices to one wheel.
+- Tap the wheel. It turns for a few seconds and stops on one choice.
+- The result slides up with two buttons: Spin again, or Remove it and spin on.
+
+IDEAS FOR YOUR WHEEL
+- Random name picker: add the names of your group, class or team and spin to choose one.
+- Yes or no wheel: add just two choices, Yes and No, and let the wheel answer.
+- What to eat: list the restaurants or meals you are torn between.
+- Game night: choose who starts, who plays which role, or what game comes next.
+- Chores and turns: share out the jobs at home or at the office without an argument.
+
+EVERY CHOICE HAS THE SAME CHANCE
+The winner is picked first, evenly, using your phone's secure random generator. The wheel then turns to stop on that slice, so the choice announced is always the one under the pointer.
+
+SAVE YOUR WHEELS
+- Keep as many wheels as you like in My wheels: one for lunch, one for movie night, one for chores.
+- Rename or delete them whenever you want.
+- No account and no sign-in. Your wheels are stored on your phone only and are never uploaded.
+- Works without an internet connection (only the ad needs one).
+
+LOOKS GOOD DAY AND NIGHT
+- Light and dark mode. It follows your phone, or you can choose in Settings.
+- Large, clear tags and buttons that are easy to tap.
+
+SETTINGS
+- Choose light, dark or system theme.
+- Rate this app: opens the app's page on Google Play.
+- Share this app: send a link to friends with your phone's share menu.
+- Read the privacy policy inside the app.
+
+GOOD TO KNOW
+- This app contains ads: one small banner at the bottom of the main screen. There are no full-screen ads, no ad before or between spins, and no purchases.
+- Ads are provided by Google AdMob. Where the law requires it, the app asks for your consent, and you can change your choice later in Settings.
+- The app is for adults and teens. It is not designed for children.
+- You need at least two choices to spin. Every choice has an equal chance; there are no weights, sounds or vibration.
+
+Questions? Use the developer contact on this page. Privacy policy: see the link on this page.
+```
+
+2438 characters. (Rewritten 12 Dec 2026 after tester feedback: adds natural search phrases, usage ideas, and the new Rate and Share options in Settings, version 1.0.1. Ads-only launch, no purchases.)
+
+## Replaced on 2026-12-12: previous short and full description
+
+Kept so the change can be traced. Do not use this text.
+
+### Previous short description (max 80 characters)
+
+```
 Tap the wheel to decide: fair random picks, saved wheels and dark mode.
 ```
 
 71 characters. (Changed 2 Dec 2026: Play Console warned the first version used price or promotion words, "free". Ad promises stay in the full description.)
 
-## Full description (max 4,000 characters)
+### Previous full description (max 4,000 characters)
 
 ```
 Can't decide? Add your choices, tap the wheel, and let it pick. Fair Spin is a simple wheel picker for everyday decisions: where to eat, what to watch, who goes first, whose turn it is, which chore to do.
@@ -65,7 +124,7 @@ Questions? Use the developer contact on this page. Privacy policy: see the link 
 
 ## Search words worked in naturally
 
-spin the wheel, wheel picker, random picker, decision maker, wheel decides, name picker, random choice. They appear in the title, short description and full description in normal sentences. No repeating, no lists of keywords.
+spin the wheel, wheel picker, random picker, decision maker, random name picker, yes or no wheel, what to eat, random choice (updated 12 Dec 2026). They appear in the title, short description and full description in normal sentences. No repeating, no lists of keywords.
 
 ## Words and claims deliberately left out
 
