@@ -388,3 +388,16 @@ Done:
 
 Next stage needs to know:
 - In the production answers (section 9) say honestly that no pre-launch report was generated, and cite the tester report and Android vitals instead.
+
+## 2026-12-14 — CRASH found in Android vitals — Coordinator
+
+Done:
+- Android vitals (last 28 days): one crash issue, "androidx.startup.StartupException.<init>", type Crash, version 2 (1.0.0), 17 affected users, 401 events, from 4 Dec to 13 Dec. Data last updated Sunday 10:00, so 1.0.1 (live 14 Dec) is not yet covered.
+- StartupException means one of the components Android starts automatically before the first screen failed: a crash at app launch. Stack trace not yet seen. Top frame shown as "ha", which suggests shrunk (obfuscated) release code.
+
+Open problems:
+- Tester service report said "no crashes"; Android vitals contradicts it. Do not cite the tester report as evidence of stability.
+- Production application on hold until the crash is understood and fixed, even if 14 of 14 days is reached.
+
+Next stage needs to know:
+- Need the full stack trace (Director clicks the issue's arrow and screenshots the stack trace, including any "Caused by" lines). Then Builder fixes, Director runs check + release, uploads 1.0.2. The 14-day clock is not reset by new builds.
