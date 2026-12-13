@@ -401,3 +401,14 @@ Open problems:
 
 Next stage needs to know:
 - Need the full stack trace (Director clicks the issue's arrow and screenshots the stack trace, including any "Caused by" lines). Then Builder fixes, Director runs check + release, uploads 1.0.2. The 14-day clock is not reset by new builds.
+
+## 2026-12-14 — Launch crash fix (1.0.2) — Coordinator
+
+Done:
+- Stack trace: WorkManager (brought in by the ads library) starts at launch and Room fails with "Failed to create an instance of androidx.work.impl.WorkDatabase". Cause: the release build's code shrinker (R8) removed the constructor Room creates by reflection. Debug builds and tests do not shrink, so the check workflow could not catch it.
+- Fix: android/app/proguard-rules.pro keeps RoomDatabase subclasses' constructors and WorkDatabase_Impl; build.gradle.kts release block uses it. Version 1.0.2. Same fix put in app-template and app-002 (app-002 uses the same ads library and is likely affected too).
+- Not verified here (no Flutter or Android SDK in this container).
+
+Next stage needs to know:
+- Director runs "app-001: check" and "app-001: release", uploads 1.0.2 to closed testing, then confirms the app opens on their phone. Watch Android vitals for a few days: the crash should stop for 1.0.2.
+- Production answers section 9 must say honestly: a launch crash was found in Android vitals and fixed in 1.0.2.

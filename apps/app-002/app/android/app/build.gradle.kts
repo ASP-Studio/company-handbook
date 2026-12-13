@@ -59,6 +59,12 @@ android {
         release {
             manifestPlaceholders["admobAppId"] =
                 releaseAdmobAppId.ifEmpty { testAdmobAppId }
+            // ASP Studio: keep rules for classes created by reflection
+            // (WorkManager database; app-001 launch crash, 14 Dec 2026).
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
             signingConfig = if (keystorePath != null) {
                 signingConfigs.getByName("upload")
             } else {

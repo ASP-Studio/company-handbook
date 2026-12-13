@@ -297,3 +297,11 @@ Open problems:
 
 Next stage needs to know:
 - Record the date 12+ testers have opted in; earliest production-access application is 14 days later (about 2026-12-21 at the earliest). Stage 10 needs store/production-access-answers.md from Store and compliance.
+
+## 2026-12-14 — Likely launch crash, fix prepared — Coordinator (from the app-001 session)
+
+Done:
+- app-001 crashed at launch on every phone (WorkManager database, removed by the release code shrinker). app-002 has the same ads library and the same build setup, so it is very likely affected. The same keep rules were added to app-002 (android/app/proguard-rules.pro, used by the release block). Version not bumped; build number is set by Codemagic.
+
+Next stage needs to know:
+- Director checks app-002's Android vitals (Crashes and ANRs) for "androidx.startup.StartupException". If present: run app-002 check and release, upload to closed testing, update the production answers honestly.
