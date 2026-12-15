@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-15 | Version 1.0.2 (launch crash fix) | "release uploaded" (Publishing overview: 5 (1.0.2), closed testing, in review) |
 | 2026-12-14 | Tester count | "12 testers have currently been opted in for 10 days continuously" |
 | 2026-12-13 | Version 1.0.1 | "check is green. release file uploaded. changes are now in review" |
 | 2026-12-13 | Store description update | "description saved" (new short and full description in Play Console) |

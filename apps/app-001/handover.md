@@ -412,3 +412,12 @@ Done:
 Next stage needs to know:
 - Director runs "app-001: check" and "app-001: release", uploads 1.0.2 to closed testing, then confirms the app opens on their phone. Watch Android vitals for a few days: the crash should stop for 1.0.2.
 - Production answers section 9 must say honestly: a launch crash was found in Android vitals and fixed in 1.0.2.
+
+## 2026-12-15 — Version 1.0.2 uploaded — Coordinator
+
+Done:
+- Release 5 (1.0.2, launch crash fix) sent for review on the closed testing track. Managed publishing is off, so it goes live as soon as Google approves.
+
+Next stage needs to know:
+- After approval: Director confirms the app opens on their phone and tries Rate and Share. 2-3 days later: Android vitals screenshot; the crash must not appear for 1.0.2. Then finish the production answers (section 3 from the Dashboard, section 9 with the crash and fix) and guide the application.
+- Pending: app-002 Android vitals check for the same crash.
