@@ -2,13 +2,13 @@
 
 | Field | Value |
 | --- | --- |
-| Status | closed-test (testers ordered 2026-12-07, Testers Community; waiting for 12+ testers to opt in, then 14 days) |
+| Status | closed-test (1.0.1 launch-crash fix available to testers since 2026-12-10, on 83% of installs, no crashes recorded for it; waiting for the Play Console Dashboard count and the remaining testers to update) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad to check" (1 ad = 1 Check). No purchases |
 | Design | Option A, Calm Teal (light; teal circles and sand diamonds; size numbers always visible at the top; five labelled buttons under the grid). Sizes 4, 6, 8, 10, 12 per side. Pictures in design/chosen/ |
 | Uploaded to closed testing | 2026-12-07 — monthly milestone reached |
-| Earliest production-access application | 14 days after 12+ testers have opted in; about 2026-12-21 at the earliest if they opt in on 2026-12-07. Confirm once the opted-in count is seen |
+| Earliest production-access application | 14 days after 12+ testers have opted in; Tester service shows day 6 of 16 on 2026-12-15 (counting from about 2026-12-10), so about 2026-12-24 at the earliest; service run ends about 2026-12-25. Confirm with the Play Console Dashboard |
 | Live since | [date] |
 | Gate 4 due | [date] |
 
@@ -18,6 +18,17 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-15 | Records merge | "yes. open a pull request to bring the main copy of the records up to date" (pull request #11 opened) |
+| 2026-12-15 | Releases overview (screenshot) | Release 2 (1.0.1), closed testing "Even Grid Test", "Available to testers on Google Play", full rollout, 178 of 178 countries, last updated 10 Dec 2026 9:09 PM; install base 83.33% on 1.0.1; version code 1 (1.0.0) inactive |
+| 2026-12-15 | Testers Community dashboard (screenshot) | Days 6 of 16, testers 15 of 15, reports 0 of 2 ready, status Active / In Progress, submitted 7 Dec 2026 |
+| 2026-12-15 | Android vitals (screenshot) | Crashes and ANRs, last 28 days: one issue, "androidx.startup.StartupException.<init>", Crash, affected versions "1 (1.0.0)" only, 20 users, 164 events, last occurred 7 hours ago; data updated 15 Dec 10:00. No crash recorded for 1.0.1 |
+| 2026-12-10 | Version 1.0.1 upload | "uploaded app-002 to new releas" (version code 2; Play showed two expected warnings: larger download, no deobfuscation file) |
+| 2026-12-10 | Crash details | Director pasted the stack trace: "Failed to create an instance of androidx.work.impl.WorkDatabase" (fix: code shrinking switched off; version 1.0.1; new release build needed) |
+| 2026-12-10 | Crash report (Testers Community) | Director sent their email: Even Grid and Fair Spin "are crashing upon launch" (asked for the Play Console crash details) |
+| 2026-12-08 | Testers Community re-check | "\"re-check passed" (testing starts automatically) |
+| 2026-12-08 | Testers fix | "testers group added" |
+| 2026-12-08 | Testers Community notice | Director sent their email: "our testers can't access it" (fix sent: add their Google Group, all countries, send changes for review, publish, then "Re-check my app now") |
+| 2026-12-07 | Records merge (done) | "Confirm merge" (pull request #9 merged 2026-12-07) |
 | 2026-12-07 | Records merge | "open the records merge" (pull request #9 opened) |
 | 2026-12-07 | Release Part 9 | "testers ordered on 2026-12-07" |
 | 2026-12-07 | Release Part 8 | "testers list created" |
@@ -47,6 +58,7 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
+- 2026-12-15: need from Play Console for Even Grid: (1) Android vitals, Crashes and ANRs: any crash for version 1.0.1 (code 2)? (2) Dashboard: testers opted in and "N of 14 days". (3) Has release 1.0.1 passed review on the closed track? Records pull request #11 opened; Director merges it.
 - App id: com.aspstudio.evengrid, confirmed by the Director ("Id ok", 2026-12-05).
 - Rewarded ad: the Director will need to create a second ad unit (rewarded) in AdMob, besides the banner. A step-by-step guide comes at the release stage.
 - Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free and marks the wrong cells (Director confirmed "option 1", 2026-12-05); when no ad can load (for example offline) the hint button explains that hints need an internet connection.

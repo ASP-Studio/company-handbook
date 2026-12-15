@@ -8,7 +8,7 @@
 | Monetization | Free with one banner ad only (remove-ads purchase dropped for now, Director "option B", 2026-12-02) |
 | Design | Option B, Warm Coral (tap the wheel to spin; choices as coloured tags; result slides up from the bottom). Pictures in design/chosen/ |
 | Uploaded to closed testing | 2026-12-03 (Director's local date; reported just after midnight) — monthly milestone reached |
-| Earliest production-access application | Expected about 2026-12-17 if 12+ testers opt in on 2026-12-03; confirm once the opted-in count is seen |
+| Earliest production-access application | About 2026-12-18 (Dashboard showed 12 testers opted in for 10 days on 2026-12-14; apply when it shows 14 of 14) |
 | Live since | [date] |
 | Gate 4 due | [date] |
 
@@ -18,9 +18,14 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-15 | Version 1.0.2 (launch crash fix) | "release uploaded" (Publishing overview: 5 (1.0.2), closed testing, in review) |
+| 2026-12-14 | Tester count | "12 testers have currently been opted in for 10 days continuously" |
 | 2026-12-13 | Version 1.0.1 | "check is green. release file uploaded. changes are now in review" |
 | 2026-12-13 | Store description update | "description saved" (new short and full description in Play Console) |
 | 2026-12-12 | Pre-production update | "yes, go ahead with rate and share" (Rate and Share options in Settings; no exit pop-up) |
+| 2026-12-10 | Version 1.0.1 upload | "Fair Spin 1.0.1 uploaded" |
+| 2026-12-10 | Crash details | Director pasted the stack trace: "Failed to create an instance of androidx.work.impl.WorkDatabase" (fix: code shrinking switched off; version 1.0.1; new release build needed) |
+| 2026-12-10 | Crash report (Testers Community) | Director sent their email: Even Grid and Fair Spin "are crashing upon launch" (asked for the Play Console crash details) |
 | 2026-12-03 | Tester start | "testers start in 5 hours" |
 | 2026-12-03 | Release Part 10 | "testers ordered on" (no date given; recorded as the day of the message) |
 | 2026-12-03 | Release Part 8 | "uploaded to closed testing" |

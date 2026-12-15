@@ -297,3 +297,97 @@ Open problems:
 
 Next stage needs to know:
 - Record the date 12+ testers have opted in; earliest production-access application is 14 days later (about 2026-12-21 at the earliest). Stage 10 needs store/production-access-answers.md from Store and compliance.
+
+## 2026-12-08 — Testers could not access the app — Coordinator
+
+Done:
+- Testers Community emailed that their testers cannot reach Even Grid. Cause most likely: the guide had the Director create an email list; Testers Community needs its Google Group (testers-community@googlegroups.com) in the Google Groups section, plus all countries, changes sent for review and published. Fix steps sent to the Director; guide Part 8 corrected.
+
+Open problems:
+- Waiting for "testers group added" and a passing "Re-check my app now" on their site. The 14-day clock has not started.
+
+Next stage needs to know:
+- Lesson for every future release guide (and app-001 if its testers ever report the same): use the tester service's Google Group, not an email list, and make sure the changes are sent for review and published.
+
+## 2026-12-10 — Crash on launch reported — Coordinator
+
+Done:
+- Testers Community reports that both Even Grid and Fair Spin crash on launch. Both come from the same template, so the cause is likely shared and release-only (the check workflow only builds a debug app, so a release-only crash would not show up there). The release build could not be reproduced in the cloud session: Android's download host is blocked.
+- Suspect, not confirmed: release shrinking (R8) removing classes that a library looks up by name at startup. shared_preferences_android 2.5.5 (via jni 1.2.1) is one candidate; its own changelog mentions an earlier release-only startup crash of this kind.
+
+Open problems:
+- Need the crash details from Play Console (Android vitals, Crashes and ANRs; or the pre-launch report's stability section) for both apps. The 14-day test cannot count while the app crashes.
+
+Next stage needs to know:
+- After the fix: new release build (next version code) for both apps, upload to the same closed-testing tracks, then the Director tells Testers Community. Consider adding a release-mode build to the check workflow so this is caught before upload.
+
+## 2026-12-10 — Crash cause found and fixed — Coordinator
+
+Done:
+- Stack trace from Play Console: startup crash "Failed to create an instance of androidx.work.impl.WorkDatabase" (WorkManager, pulled in by Google's ad library). Release code shrinking (R8) removed the database class that is created by name at startup. Check builds are not shrunk, so they worked.
+- Fix in the template and both apps: shrinking switched off for release builds. Version name 1.0.1. Tests still pass. Not verifiable here (no Android tools); confirmed only once testers open the new version.
+
+Next stage needs to know:
+- Director runs the release workflow on branch ccr-c37e9647-zahzno, uploads the new bundle to the same closed-testing track (release notes "Fixes a crash on start."), then tells Testers Community. Watch Crashes and ANRs for a day after.
+
+## 2026-12-10 — Version 1.0.1 uploaded — Coordinator
+
+Done:
+- Director uploaded version 1.0.1 (crash fix) of both apps to their closed-testing tracks.
+
+Open problems:
+- Not yet confirmed that the crash is gone: check Crashes and ANRs a day after testers update. Testers Community must be told the fix is out. The 14-day count should be confirmed with the opted-in tester count after the fix.
+
+Next stage needs to know:
+- If a new crash appears, get its stack trace the same way (Android vitals, Crashes and ANRs, "Caused by" lines).
+
+## 2026-12-14 — Likely launch crash, fix prepared — Coordinator (from the app-001 session)
+
+Done:
+- app-001 crashed at launch on every phone (WorkManager database, removed by the release code shrinker). app-002 has the same ads library and the same build setup, so it is very likely affected. The same keep rules were added to app-002 (android/app/proguard-rules.pro, used by the release block). Version not bumped; build number is set by Codemagic.
+
+Next stage needs to know:
+- Director checks app-002's Android vitals (Crashes and ANRs) for "androidx.startup.StartupException". If present: run app-002 check and release, upload to closed testing, update the production answers honestly.
+
+## 2026-12-15 — Records joined; production answers drafted — Coordinator
+
+Done:
+- Two sessions had fixed the same launch crash in parallel: the 10 Dec session (branch ccr-c37e9647-zahzno, never merged to main) switched off release code shrinking and uploaded app-002 1.0.1 (code 2) on 10 Dec; the app-001 session (branch ccr-3d573055-hjbujh) later added keep rules to app-002 without knowing that. Both branches are now joined on branch app-002-records-1215. app-002 and the template keep both: shrinking off (what 1.0.1 shipped with) and the keep rules (harmless, and a safety net if shrinking is ever turned back on). app-001's code stays exactly as shipped in 1.0.2.
+- So the 2026-12-14 note above is already covered: app-002 1.0.1 with the fix has been on closed testing since 10 Dec. No new build is needed unless Android vitals shows a crash for 1.0.1.
+- Drafted store/production-access-answers.md (early draft with [FILL] lines).
+
+Open problems:
+- Not yet confirmed: no crashes for 1.0.1, the opted-in tester count and day count, and whether 1.0.1 passed review.
+- main still lacks the app-002 1.0.1 records and the template fix; a pull request needs the Director's word.
+
+Next stage needs to know:
+- When the Dashboard shows 14 of 14 days with 12+ testers and vitals is clean for 1.0.1: fill the [FILL] lines and guide the Director through the application (Stage 10).
+
+## 2026-12-15 — Android vitals checked — Coordinator
+
+Done:
+- Vitals (28 days): the only crash is the launch crash, and only on version code 1 (1.0.0): 20 users, 164 events, from 9 Dec, last one about 7 hours before the 15 Dec 10:00 update. Nothing recorded for 1.0.1 (code 2).
+
+Open problems:
+- 1.0.0 still crashed today, five days after 1.0.1 was uploaded. So some testers are still on 1.0.0. Either 1.0.1 is not yet available on the closed track (still in review, or changes not sent for review), or their phones have not updated. With no 1.0.1 data at all, vitals cannot yet prove that 1.0.1 works.
+
+Next stage needs to know:
+- Director checks the closed-testing release status of 1.0.1 (code 2). If it is available: Director asks Testers Community to have testers update from the Play Store and open the app. Check vitals again 2-3 days later: 1.0.1 must show no launch crash before the production application.
+
+## 2026-12-15 — Tester service dashboard — Coordinator
+
+Done:
+- Testers Community dashboard: day 6 of 16, 15 of 15 testers, 0 of 2 reports ready. Day 1 was about 10 Dec, so their run ends about 25 Dec; Google's 14 days would end about 24 Dec, if Play Console counts from the same day.
+
+Open problems:
+- Still needed from Play Console: release status of 1.0.1 (code 2) on the closed track, and the Play Console Dashboard's own opted-in count and day count (Google's count is the one that matters).
+
+## 2026-12-15 — 1.0.1 confirmed available — Coordinator
+
+Done:
+- Releases overview: 1.0.1 (code 2) available to testers since 10 Dec, full rollout, all 178 countries. 83.33% of installs are on 1.0.1, the rest still on 1.0.0 (those make the crashes still seen today). No crash for 1.0.1 in vitals: the fix works so far.
+- Suggested the Director ask Testers Community to have the remaining testers update.
+
+Next stage needs to know:
+- About 18 Dec: vitals again (1.0.1 must stay crash-free). Play Console Dashboard count still to see. Earliest application about 24 Dec.
+

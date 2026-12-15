@@ -307,6 +307,38 @@ Open problems:
 Next stage needs to know:
 - The 14-day clock starts when at least 12 testers have opted in. Record that date; the earliest production-access application is 14 days later. Draft answers: store/production-access-answers.md.
 
+## 2026-12-10 — Crash on launch reported — Coordinator
+
+Done:
+- Testers Community reports that both Even Grid and Fair Spin crash on launch. Both come from the same template, so the cause is likely shared and release-only (the check workflow only builds a debug app, so a release-only crash would not show up there). The release build could not be reproduced in the cloud session: Android's download host is blocked.
+- Suspect, not confirmed: release shrinking (R8) removing classes that a library looks up by name at startup. shared_preferences_android 2.5.5 (via jni 1.2.1) is one candidate; its own changelog mentions an earlier release-only startup crash of this kind.
+
+Open problems:
+- Need the crash details from Play Console (Android vitals, Crashes and ANRs; or the pre-launch report's stability section) for both apps. The 14-day test cannot count while the app crashes.
+
+Next stage needs to know:
+- After the fix: new release build (next version code) for both apps, upload to the same closed-testing tracks, then the Director tells Testers Community. Consider adding a release-mode build to the check workflow so this is caught before upload.
+
+## 2026-12-10 — Crash cause found and fixed — Coordinator
+
+Done:
+- Stack trace from Play Console: startup crash "Failed to create an instance of androidx.work.impl.WorkDatabase" (WorkManager, pulled in by Google's ad library). Release code shrinking (R8) removed the database class that is created by name at startup. Check builds are not shrunk, so they worked.
+- Fix in the template and both apps: shrinking switched off for release builds. Version name 1.0.1. Tests still pass. Not verifiable here (no Android tools); confirmed only once testers open the new version.
+
+Next stage needs to know:
+- Director runs the release workflow on branch ccr-c37e9647-zahzno, uploads the new bundle to the same closed-testing track (release notes "Fixes a crash on start."), then tells Testers Community. Watch Crashes and ANRs for a day after.
+
+## 2026-12-10 — Version 1.0.1 uploaded — Coordinator
+
+Done:
+- Director uploaded version 1.0.1 (crash fix) of both apps to their closed-testing tracks.
+
+Open problems:
+- Not yet confirmed that the crash is gone: check Crashes and ANRs a day after testers update. Testers Community must be told the fix is out. The 14-day count should be confirmed with the opted-in tester count after the fix.
+
+Next stage needs to know:
+- If a new crash appears, get its stack trace the same way (Android vitals, Crashes and ANRs, "Caused by" lines).
+
 ## 2026-12-12 — Closed test, tester reports — Coordinator
 
 Done:
@@ -359,3 +391,65 @@ Open problems:
 
 Next stage needs to know:
 - After review passes: Director tries Rate and Share on the phone. Around 2026-12-17: confirm 14 days with 12+ testers, finish the [FILL] items in production-access-answers.md, then guide the Director through the application.
+
+## 2026-12-13 — Pull request #10 merged — Coordinator
+
+Done:
+- Director merged PR #10 (version 1.0.1, new store description, records) into main.
+
+Next stage needs to know:
+- Waiting for: opted-in tester count, pre-launch report, Director's phone test of Rate and Share after Play review. Production application around 2026-12-17.
+
+## 2026-12-14 — Tester count — Coordinator
+
+Done:
+- Dashboard: 12 testers opted in, 10 days continuous. Release 4 (1.0.1) approved and live on closed testing 2026-12-14.
+
+Open problems:
+- Exactly 12 testers: no margin. If one leaves, the requirement may not be met. Director to watch the count.
+- Pre-launch report still not seen; phone test of Rate and Share pending.
+
+Next stage needs to know:
+- Apply when the Dashboard shows 14 of 14 days (expected about 2026-12-18). Fill section 3 of production-access-answers.md from the Dashboard then.
+
+## 2026-12-14 — Pre-launch report — Coordinator
+
+Done:
+- Play Console shows no pre-launch report for either build ("Upload artifacts to generate pre-launch reports"). Report settings page has no on/off switch visible; defaults are fine (no login needed). Cause unknown; not pursued further, it is not required for the production application.
+- Replacement check: Android vitals crash data from the 12 testers (Director to send a screenshot). Tester service report: no crashes.
+
+Next stage needs to know:
+- In the production answers (section 9) say honestly that no pre-launch report was generated, and cite the tester report and Android vitals instead.
+
+## 2026-12-14 — CRASH found in Android vitals — Coordinator
+
+Done:
+- Android vitals (last 28 days): one crash issue, "androidx.startup.StartupException.<init>", type Crash, version 2 (1.0.0), 17 affected users, 401 events, from 4 Dec to 13 Dec. Data last updated Sunday 10:00, so 1.0.1 (live 14 Dec) is not yet covered.
+- StartupException means one of the components Android starts automatically before the first screen failed: a crash at app launch. Stack trace not yet seen. Top frame shown as "ha", which suggests shrunk (obfuscated) release code.
+
+Open problems:
+- Tester service report said "no crashes"; Android vitals contradicts it. Do not cite the tester report as evidence of stability.
+- Production application on hold until the crash is understood and fixed, even if 14 of 14 days is reached.
+
+Next stage needs to know:
+- Need the full stack trace (Director clicks the issue's arrow and screenshots the stack trace, including any "Caused by" lines). Then Builder fixes, Director runs check + release, uploads 1.0.2. The 14-day clock is not reset by new builds.
+
+## 2026-12-14 — Launch crash fix (1.0.2) — Coordinator
+
+Done:
+- Stack trace: WorkManager (brought in by the ads library) starts at launch and Room fails with "Failed to create an instance of androidx.work.impl.WorkDatabase". Cause: the release build's code shrinker (R8) removed the constructor Room creates by reflection. Debug builds and tests do not shrink, so the check workflow could not catch it.
+- Fix: android/app/proguard-rules.pro keeps RoomDatabase subclasses' constructors and WorkDatabase_Impl; build.gradle.kts release block uses it. Version 1.0.2. Same fix put in app-template and app-002 (app-002 uses the same ads library and is likely affected too).
+- Not verified here (no Flutter or Android SDK in this container).
+
+Next stage needs to know:
+- Director runs "app-001: check" and "app-001: release", uploads 1.0.2 to closed testing, then confirms the app opens on their phone. Watch Android vitals for a few days: the crash should stop for 1.0.2.
+- Production answers section 9 must say honestly: a launch crash was found in Android vitals and fixed in 1.0.2.
+
+## 2026-12-15 — Version 1.0.2 uploaded — Coordinator
+
+Done:
+- Release 5 (1.0.2, launch crash fix) sent for review on the closed testing track. Managed publishing is off, so it goes live as soon as Google approves.
+
+Next stage needs to know:
+- After approval: Director confirms the app opens on their phone and tries Rate and Share. 2-3 days later: Android vitals screenshot; the crash must not appear for 1.0.2. Then finish the production answers (section 3 from the Dashboard, section 9 with the crash and fix) and guide the application.
+- Pending: app-002 Android vitals check for the same crash.
