@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-15 | Records merge (done) | "the merge is done" (pull request #11 merged 2026-12-15) |
 | 2026-12-15 | Records merge | "yes. open a pull request to bring the main copy of the records up to date" (pull request #11 opened) |
 | 2026-12-15 | Releases overview (screenshot) | Release 2 (1.0.1), closed testing "Even Grid Test", "Available to testers on Google Play", full rollout, 178 of 178 countries, last updated 10 Dec 2026 9:09 PM; install base 83.33% on 1.0.1; version code 1 (1.0.0) inactive |
 | 2026-12-15 | Testers Community dashboard (screenshot) | Days 6 of 16, testers 15 of 15, reports 0 of 2 ready, status Active / In Progress, submitted 7 Dec 2026 |
@@ -58,7 +59,7 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- 2026-12-15: need from Play Console for Even Grid: (1) Android vitals, Crashes and ANRs: any crash for version 1.0.1 (code 2)? (2) Dashboard: testers opted in and "N of 14 days". (3) Has release 1.0.1 passed review on the closed track? Records pull request #11 opened; Director merges it.
+- 2026-12-15: need from Play Console for Even Grid: (1) Android vitals, Crashes and ANRs: any crash for version 1.0.1 (code 2)? (2) Dashboard: testers opted in and "N of 14 days". (3) Has release 1.0.1 passed review on the closed track?
 - App id: com.aspstudio.evengrid, confirmed by the Director ("Id ok", 2026-12-05).
 - Rewarded ad: the Director will need to create a second ad unit (rewarded) in AdMob, besides the banner. A step-by-step guide comes at the release stage.
 - Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free and marks the wrong cells (Director confirmed "option 1", 2026-12-05); when no ad can load (for example offline) the hint button explains that hints need an internet connection.

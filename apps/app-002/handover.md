@@ -391,3 +391,11 @@ Done:
 Next stage needs to know:
 - About 18 Dec: vitals again (1.0.1 must stay crash-free). Play Console Dashboard count still to see. Earliest application about 24 Dec.
 
+## 2026-12-15 — Records merged to main — Coordinator
+
+Done:
+- Pull request #11 merged: main now has the app-002 1.0.1 fix and records, app-001 1.0.2, and the template fix.
+
+Next stage needs to know:
+- About 18 Dec: Android vitals screenshot (1.0.1 crash-free) and the Play Console Dashboard (opted-in testers, days of 14). About 24 Dec: fill the [FILL] lines in store/production-access-answers.md and guide the application (Stage 10).
+
