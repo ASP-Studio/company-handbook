@@ -374,3 +374,11 @@ Open problems:
 Next stage needs to know:
 - Director checks the closed-testing release status of 1.0.1 (code 2). If it is available: Director asks Testers Community to have testers update from the Play Store and open the app. Check vitals again 2-3 days later: 1.0.1 must show no launch crash before the production application.
 
+## 2026-12-15 — Tester service dashboard — Coordinator
+
+Done:
+- Testers Community dashboard: day 6 of 16, 15 of 15 testers, 0 of 2 reports ready. Day 1 was about 10 Dec, so their run ends about 25 Dec; Google's 14 days would end about 24 Dec, if Play Console counts from the same day.
+
+Open problems:
+- Still needed from Play Console: release status of 1.0.1 (code 2) on the closed track, and the Play Console Dashboard's own opted-in count and day count (Google's count is the one that matters).
+

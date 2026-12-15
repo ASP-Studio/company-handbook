@@ -8,7 +8,7 @@
 | Monetization | Free with one banner ad, plus an optional "watch an ad to check" (1 ad = 1 Check). No purchases |
 | Design | Option A, Calm Teal (light; teal circles and sand diamonds; size numbers always visible at the top; five labelled buttons under the grid). Sizes 4, 6, 8, 10, 12 per side. Pictures in design/chosen/ |
 | Uploaded to closed testing | 2026-12-07 — monthly milestone reached |
-| Earliest production-access application | 14 days after 12+ testers have opted in; about 2026-12-22 at the earliest if they opt in on 2026-12-08. Confirm once the opted-in count is seen |
+| Earliest production-access application | 14 days after 12+ testers have opted in; Tester service shows day 6 of 16 on 2026-12-15 (counting from about 2026-12-10), so about 2026-12-24 at the earliest; service run ends about 2026-12-25. Confirm with the Play Console Dashboard |
 | Live since | [date] |
 | Gate 4 due | [date] |
 
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-15 | Testers Community dashboard (screenshot) | Days 6 of 16, testers 15 of 15, reports 0 of 2 ready, status Active / In Progress, submitted 7 Dec 2026 |
 | 2026-12-15 | Android vitals (screenshot) | Crashes and ANRs, last 28 days: one issue, "androidx.startup.StartupException.<init>", Crash, affected versions "1 (1.0.0)" only, 20 users, 164 events, last occurred 7 hours ago; data updated 15 Dec 10:00. No crash recorded for 1.0.1 |
 | 2026-12-10 | Version 1.0.1 upload | "uploaded app-002 to new releas" (version code 2; Play showed two expected warnings: larger download, no deobfuscation file) |
 | 2026-12-10 | Crash details | Director pasted the stack trace: "Failed to create an instance of androidx.work.impl.WorkDatabase" (fix: code shrinking switched off; version 1.0.1; new release build needed) |
