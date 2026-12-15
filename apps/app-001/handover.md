@@ -307,6 +307,38 @@ Open problems:
 Next stage needs to know:
 - The 14-day clock starts when at least 12 testers have opted in. Record that date; the earliest production-access application is 14 days later. Draft answers: store/production-access-answers.md.
 
+## 2026-12-10 — Crash on launch reported — Coordinator
+
+Done:
+- Testers Community reports that both Even Grid and Fair Spin crash on launch. Both come from the same template, so the cause is likely shared and release-only (the check workflow only builds a debug app, so a release-only crash would not show up there). The release build could not be reproduced in the cloud session: Android's download host is blocked.
+- Suspect, not confirmed: release shrinking (R8) removing classes that a library looks up by name at startup. shared_preferences_android 2.5.5 (via jni 1.2.1) is one candidate; its own changelog mentions an earlier release-only startup crash of this kind.
+
+Open problems:
+- Need the crash details from Play Console (Android vitals, Crashes and ANRs; or the pre-launch report's stability section) for both apps. The 14-day test cannot count while the app crashes.
+
+Next stage needs to know:
+- After the fix: new release build (next version code) for both apps, upload to the same closed-testing tracks, then the Director tells Testers Community. Consider adding a release-mode build to the check workflow so this is caught before upload.
+
+## 2026-12-10 — Crash cause found and fixed — Coordinator
+
+Done:
+- Stack trace from Play Console: startup crash "Failed to create an instance of androidx.work.impl.WorkDatabase" (WorkManager, pulled in by Google's ad library). Release code shrinking (R8) removed the database class that is created by name at startup. Check builds are not shrunk, so they worked.
+- Fix in the template and both apps: shrinking switched off for release builds. Version name 1.0.1. Tests still pass. Not verifiable here (no Android tools); confirmed only once testers open the new version.
+
+Next stage needs to know:
+- Director runs the release workflow on branch ccr-c37e9647-zahzno, uploads the new bundle to the same closed-testing track (release notes "Fixes a crash on start."), then tells Testers Community. Watch Crashes and ANRs for a day after.
+
+## 2026-12-10 — Version 1.0.1 uploaded — Coordinator
+
+Done:
+- Director uploaded version 1.0.1 (crash fix) of both apps to their closed-testing tracks.
+
+Open problems:
+- Not yet confirmed that the crash is gone: check Crashes and ANRs a day after testers update. Testers Community must be told the fix is out. The 14-day count should be confirmed with the opted-in tester count after the fix.
+
+Next stage needs to know:
+- If a new crash appears, get its stack trace the same way (Android vitals, Crashes and ANRs, "Caused by" lines).
+
 ## 2026-12-12 — Closed test, tester reports — Coordinator
 
 Done:
