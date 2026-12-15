@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-15 | Android vitals (screenshot) | Crashes and ANRs, last 28 days: one issue, "androidx.startup.StartupException.<init>", Crash, affected versions "1 (1.0.0)" only, 20 users, 164 events, last occurred 7 hours ago; data updated 15 Dec 10:00. No crash recorded for 1.0.1 |
 | 2026-12-10 | Version 1.0.1 upload | "uploaded app-002 to new releas" (version code 2; Play showed two expected warnings: larger download, no deobfuscation file) |
 | 2026-12-10 | Crash details | Director pasted the stack trace: "Failed to create an instance of androidx.work.impl.WorkDatabase" (fix: code shrinking switched off; version 1.0.1; new release build needed) |
 | 2026-12-10 | Crash report (Testers Community) | Director sent their email: Even Grid and Fair Spin "are crashing upon launch" (asked for the Play Console crash details) |

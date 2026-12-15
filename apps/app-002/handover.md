@@ -363,3 +363,14 @@ Open problems:
 Next stage needs to know:
 - When the Dashboard shows 14 of 14 days with 12+ testers and vitals is clean for 1.0.1: fill the [FILL] lines and guide the Director through the application (Stage 10).
 
+## 2026-12-15 — Android vitals checked — Coordinator
+
+Done:
+- Vitals (28 days): the only crash is the launch crash, and only on version code 1 (1.0.0): 20 users, 164 events, from 9 Dec, last one about 7 hours before the 15 Dec 10:00 update. Nothing recorded for 1.0.1 (code 2).
+
+Open problems:
+- 1.0.0 still crashed today, five days after 1.0.1 was uploaded. So some testers are still on 1.0.0. Either 1.0.1 is not yet available on the closed track (still in review, or changes not sent for review), or their phones have not updated. With no 1.0.1 data at all, vitals cannot yet prove that 1.0.1 works.
+
+Next stage needs to know:
+- Director checks the closed-testing release status of 1.0.1 (code 2). If it is available: Director asks Testers Community to have testers update from the Play Store and open the app. Check vitals again 2-3 days later: 1.0.1 must show no launch crash before the production application.
+
