@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | closed-test (1.0.1 launch-crash fix uploaded 2026-12-10; waiting for the Director's Play Console check: crashes for 1.0.1, opted-in testers and days on the Dashboard) |
+| Status | closed-test (1.0.1 launch-crash fix available to testers since 2026-12-10, on 83% of installs, no crashes recorded for it; waiting for the Play Console Dashboard count and the remaining testers to update) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad to check" (1 ad = 1 Check). No purchases |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-15 | Releases overview (screenshot) | Release 2 (1.0.1), closed testing "Even Grid Test", "Available to testers on Google Play", full rollout, 178 of 178 countries, last updated 10 Dec 2026 9:09 PM; install base 83.33% on 1.0.1; version code 1 (1.0.0) inactive |
 | 2026-12-15 | Testers Community dashboard (screenshot) | Days 6 of 16, testers 15 of 15, reports 0 of 2 ready, status Active / In Progress, submitted 7 Dec 2026 |
 | 2026-12-15 | Android vitals (screenshot) | Crashes and ANRs, last 28 days: one issue, "androidx.startup.StartupException.<init>", Crash, affected versions "1 (1.0.0)" only, 20 users, 164 events, last occurred 7 hours ago; data updated 15 Dec 10:00. No crash recorded for 1.0.1 |
 | 2026-12-10 | Version 1.0.1 upload | "uploaded app-002 to new releas" (version code 2; Play showed two expected warnings: larger download, no deobfuscation file) |

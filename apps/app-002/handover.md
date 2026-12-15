@@ -382,3 +382,12 @@ Done:
 Open problems:
 - Still needed from Play Console: release status of 1.0.1 (code 2) on the closed track, and the Play Console Dashboard's own opted-in count and day count (Google's count is the one that matters).
 
+## 2026-12-15 — 1.0.1 confirmed available — Coordinator
+
+Done:
+- Releases overview: 1.0.1 (code 2) available to testers since 10 Dec, full rollout, all 178 countries. 83.33% of installs are on 1.0.1, the rest still on 1.0.0 (those make the crashes still seen today). No crash for 1.0.1 in vitals: the fix works so far.
+- Suggested the Director ask Testers Community to have the remaining testers update.
+
+Next stage needs to know:
+- About 18 Dec: vitals again (1.0.1 must stay crash-free). Play Console Dashboard count still to see. Earliest application about 24 Dec.
+
