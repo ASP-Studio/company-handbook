@@ -493,3 +493,18 @@ Open problems:
 
 Next stage needs to know:
 - Production application on hold. Builder fixes from the 1.0.1 trace; app-002 likely affected the same way.
+
+## 2026-12-17 — Real cause of the launch crash; version 1.0.3 — Coordinator
+
+Done:
+- Director pasted the 1.0.1 (version 4) stack trace: same WorkDatabase failure as 1.0.0. The obfuscated class name "ja" proves code shrinking (R8) ran in that build.
+- Root cause found: Flutter's build tool switches shrinking ON for every release build unless the app switches it off. The Dec 10 fix (isMinifyEnabled = false) was on branch ccr-c37e9647-zahzno; version 3 was built from it and has no crashes in vitals. Version 4 (Rate and Share) and version 5 (1.0.2) were built from branch ccr-3d573055-hjbujh, which never had that fix, so shrinking was back on. 1.0.2 adds keep rules, but Room and WorkManager already ship similar rules and still crashed, so 1.0.2 is not trusted.
+- This branch (based on main) has shrinking off. Version 1.0.3 prepared from it. Release notes added.
+- Guard added to codemagic.yaml: every release build now stops with a clear message if the app does not switch shrinking off.
+- Not verified here (no Flutter or Android SDK in this container).
+
+Next stage needs to know:
+- Director runs "app-001: check" then "app-001: release" on branch claude/focused-allen-g3ga9l, uploads 1.0.3 to closed testing (release notes in release/release-notes.md), tells Testers Community.
+- After 2-3 days: vitals filtered to 1.0.3 must show no crash, with a non-zero install base. Then the production application.
+- app-002: check which branch each upload came from and its vitals by version; probably the same problem.
+- Lesson: always build releases from a branch that contains main.

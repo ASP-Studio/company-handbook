@@ -41,7 +41,7 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- 2026-12-17: 1.0.2 approved and opens on Director's phone. Still waiting for: Rate and Share tried on the phone, 14-of-14 days on the Dashboard, and an Android vitals screenshot showing no crash for 1.0.2.
+- 2026-12-17: launch crash still present (shrinking was back on in versions 4 and 5). Version 1.0.3 prepared; Director runs check and release on branch claude/focused-allen-g3ga9l and uploads it. Then Android vitals for 1.0.3, Dashboard 14 of 14, Rate and Share on the phone.
 - AdMob ids: app id and banner ad unit id, from the Director's AdMob account (Part 2 of the guide). Not yet in the app.
 - Remove-ads product price: $2.99 (decided at Gate 3), to be entered in Play Console.
 - Tester service: Testers Community, $15 for 15 testers. Director reads the refund terms before paying.

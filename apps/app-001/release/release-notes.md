@@ -19,3 +19,11 @@ Release name: leave Play Console's automatic name (build number and 1.0.1).
 Release notes (English, United States):
 
 New in Settings: Rate this app and Share this app.
+
+## Version 1.0.3 (closed testing, prepared 2026-12-17)
+
+Release name: leave Play Console's automatic name.
+
+Release notes (English, United States):
+
+Fixes a crash on start on some phones.
