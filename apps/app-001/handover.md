@@ -453,3 +453,11 @@ Done:
 Next stage needs to know:
 - After approval: Director confirms the app opens on their phone and tries Rate and Share. 2-3 days later: Android vitals screenshot; the crash must not appear for 1.0.2. Then finish the production answers (section 3 from the Dashboard, section 9 with the crash and fix) and guide the application.
 - Pending: app-002 Android vitals check for the same crash.
+
+## 2026-12-17 — Waiting on Director checks — Coordinator
+
+Done:
+- Production answers question 9 drafted (crash found in Android vitals, fixed in 1.0.2; tester suggestions taken). One [FILL] left there for the 1.0.2 crash-free evidence.
+
+Next stage needs to know:
+- Waiting for: (1) Google approved release 5 (1.0.2)? (2) app opens on Director's phone, Rate and Share work; (3) Dashboard days count (14 of 14 expected about 2026-12-18); (4) Android vitals screenshot, about 2026-12-18 or later, showing no crash for 1.0.2. Then fill sections 1-3 and 9 and write the application guide.

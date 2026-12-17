@@ -40,7 +40,7 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- 2026-12-12: tester reports received (store/tester-feedback.md). Waiting for Director decision on the small pre-production update, plus the opted-in tester count and pre-launch report.
+- 2026-12-17: waiting for 1.0.2 approval, phone test (opens, Rate, Share), 14-of-14 days on the Dashboard, and an Android vitals screenshot showing no crash for 1.0.2.
 - AdMob ids: app id and banner ad unit id, from the Director's AdMob account (Part 2 of the guide). Not yet in the app.
 - Remove-ads product price: $2.99 (decided at Gate 3), to be entered in Play Console.
 - Tester service: Testers Community, $15 for 15 testers. Director reads the refund terms before paying.

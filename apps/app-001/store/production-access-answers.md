@@ -35,7 +35,7 @@ Users add choices, tap the wheel and get one result with an equal chance for eac
 ## Production readiness
 
 **9. Did you fix all problems found in the pre-launch report and tester feedback?**
-[FILL: from the pre-launch report in Play Console; list any crashes or warnings and what was done.]
+Yes. No pre-launch report was generated for my builds, so I relied on Android vitals and tester feedback. Android vitals showed a crash at app launch on version 1.0.0 (affecting testers from 4 to 13 December). I traced it to a release-build setting that removed code the app needs at startup, fixed it, and released version 1.0.2 to the closed test on 15 December. [FILL: Android vitals shows no crashes for 1.0.2 since (date); confirmed the app opens on my own phone.] From tester feedback I added "Rate this app" and "Share this app" options in Settings and a fuller store description (version 1.0.1). I chose not to add an exit pop-up on Back, because it would interrupt users.
 
 **10. Policy compliance**
 - Privacy policy published and linked.
