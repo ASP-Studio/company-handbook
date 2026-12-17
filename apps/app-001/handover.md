@@ -469,3 +469,15 @@ Done:
 
 Next stage needs to know:
 - Still waiting for: Rate and Share tried on the phone; Dashboard 14 of 14 days with 12 testers still in (about 2026-12-18); Android vitals screenshot showing no crash for 1.0.2 (about 2026-12-19). Then fill sections 1-3 and 9 and write the application guide.
+
+## 2026-12-17 — Android vitals screenshot — Coordinator
+
+Done:
+- Director sent screenshots. Crashes and ANRs chart (last 14 days, 4-18 Dec): heavy crashing 4-12 Dec (up to 16 events in a burst, several users); from 13 Dec only small blips (1-3 events, 1 user), still present on 16 and 17 Dec.
+- Releases page: 5 (1.0.2) available to testers since 15 Dec, full rollout, but install base 0.00%. Testers may still be on 1.0.0 or 1.0.1, so the recent blips cannot be tied to a version yet.
+
+Open problems:
+- Not yet shown that 1.0.2 is crash-free. Need the issue list under the chart, filtered to version 5 (1.0.2), once its install base is above zero.
+
+Next stage needs to know:
+- Production application stays on hold until vitals show no crash for 1.0.2 with testers actually on it.
