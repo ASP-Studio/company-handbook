@@ -453,3 +453,14 @@ Done:
 Next stage needs to know:
 - After approval: Director confirms the app opens on their phone and tries Rate and Share. 2-3 days later: Android vitals screenshot; the crash must not appear for 1.0.2. Then finish the production answers (section 3 from the Dashboard, section 9 with the crash and fix) and guide the application.
 - Pending: app-002 Android vitals check for the same crash.
+
+## 2026-12-17 — Production answers updated — Coordinator
+
+Done:
+- store/production-access-answers.md: answer 9 now describes the launch crash and the 1.0.2 fix in plain words; answers 4 and 5 mention it; answers 1 and 3 carry the known tester figures (12 opted in for 10 days on 2026-12-14). Remaining [FILL] items need the Director's real figures.
+
+Open problems:
+- 1.0.2 not yet confirmed working on a phone or in Android vitals.
+
+Next stage needs to know:
+- Waiting for the Director: (1) after Google approves 1.0.2, confirm the app opens on their phone and Rate and Share work; (2) 2-3 days later, an Android vitals screenshot; (3) the Dashboard tester count once it shows 14 of 14 days; (4) their expected first-year installs figure (answer 8). Then complete every [FILL] and guide the application.
