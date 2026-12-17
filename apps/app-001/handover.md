@@ -461,3 +461,11 @@ Done:
 
 Next stage needs to know:
 - Waiting for: (1) Google approved release 5 (1.0.2)? (2) app opens on Director's phone, Rate and Share work; (3) Dashboard days count (14 of 14 expected about 2026-12-18); (4) Android vitals screenshot, about 2026-12-18 or later, showing no crash for 1.0.2. Then fill sections 1-3 and 9 and write the application guide.
+
+## 2026-12-17 — 1.0.2 approved — Coordinator
+
+Done:
+- Director: "Approved and opens". Release 5 (1.0.2) live on closed testing; app starts on Director's phone.
+
+Next stage needs to know:
+- Still waiting for: Rate and Share tried on the phone; Dashboard 14 of 14 days with 12 testers still in (about 2026-12-18); Android vitals screenshot showing no crash for 1.0.2 (about 2026-12-19). Then fill sections 1-3 and 9 and write the application guide.

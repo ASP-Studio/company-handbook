@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-17 | Version 1.0.2 review and phone test | "Approved and opens" |
 | 2026-12-15 | Version 1.0.2 (launch crash fix) | "release uploaded" (Publishing overview: 5 (1.0.2), closed testing, in review) |
 | 2026-12-14 | Tester count | "12 testers have currently been opted in for 10 days continuously" |
 | 2026-12-13 | Version 1.0.1 | "check is green. release file uploaded. changes are now in review" |
@@ -40,7 +41,7 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- 2026-12-17: waiting for 1.0.2 approval, phone test (opens, Rate, Share), 14-of-14 days on the Dashboard, and an Android vitals screenshot showing no crash for 1.0.2.
+- 2026-12-17: 1.0.2 approved and opens on Director's phone. Still waiting for: Rate and Share tried on the phone, 14-of-14 days on the Dashboard, and an Android vitals screenshot showing no crash for 1.0.2.
 - AdMob ids: app id and banner ad unit id, from the Director's AdMob account (Part 2 of the guide). Not yet in the app.
 - Remove-ads product price: $2.99 (decided at Gate 3), to be entered in Play Console.
 - Tester service: Testers Community, $15 for 15 testers. Director reads the refund terms before paying.
