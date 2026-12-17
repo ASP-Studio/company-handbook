@@ -508,3 +508,11 @@ Next stage needs to know:
 - After 2-3 days: vitals filtered to 1.0.3 must show no crash, with a non-zero install base. Then the production application.
 - app-002: check which branch each upload came from and its vitals by version; probably the same problem.
 - Lesson: always build releases from a branch that contains main.
+
+## 2026-12-17 — 1.0.3 uploaded (version code 6) — Coordinator
+
+Done:
+- Director uploaded version code 6 (1.0.3) to closed testing. Play Console showed 2 warnings, no errors: "significantly increases the size" and "no deobfuscation file". Both are expected and confirm code shrinking is off in this build. Safe to ignore.
+
+Next stage needs to know:
+- Director sends for review, tells Testers Community, then tests open, Rate and Share on the phone. Vitals for 1.0.3 after 2-3 days.
