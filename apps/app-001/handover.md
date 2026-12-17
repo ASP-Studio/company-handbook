@@ -481,3 +481,15 @@ Open problems:
 
 Next stage needs to know:
 - Production application stays on hold until vitals show no crash for 1.0.2 with testers actually on it.
+
+## 2026-12-17 — Crash continues in 1.0.1 — Coordinator
+
+Done:
+- Vitals issue list (data updated Thursday 10:00): StartupException on 2 (1.0.0): 18 users, 412 events, last 26 h ago. NEW: StartupException on 4 (1.0.1): 5 users, 20 events, last 15 h ago, top frame "ja". Nothing listed for 5 (1.0.2), but its install base is 0.00%, so that proves nothing yet.
+- Concern: 1.0.1 was already built with code shrinking off (isMinifyEnabled = false, still so in 1.0.2). So the R8 explanation does not fit the 1.0.1 crash, and the 1.0.2 keep rules have no effect while shrinking is off. 1.0.2 is likely to crash the same way. The obfuscated frames ("ha", "ja") probably come from Google's ads library, which ships pre-obfuscated ("Possibly SDK-related" label).
+
+Open problems:
+- Real cause unknown. Need the full stack trace of the 1.0.1 issue, with all "Caused by" lines.
+
+Next stage needs to know:
+- Production application on hold. Builder fixes from the 1.0.1 trace; app-002 likely affected the same way.
