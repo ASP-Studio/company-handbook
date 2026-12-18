@@ -400,3 +400,13 @@ Done:
 
 Next stage needs to know:
 - If 1.0.1 is crash-free and the Dashboard shows the 14-day count on track: wait until it reads 14 of 14 days (about 24 Dec), then fill the [FILL] lines in store/production-access-answers.md and guide the production application (Stage 10).
+
+## 2026-12-18 — Crash chart and tester service — Coordinator
+
+Done:
+- Tester service: day 9 of 16 on 18 Dec (day 1 = 10 Dec), 15 testers. Their run ends about 25 Dec.
+- Crashes and ANRs chart (14 days): a few users still crash each day up to about 17–18 Dec. The chart does not say which version or confirm which app.
+
+Open problems:
+- Unknown whether the recent crashes are testers still on 1.0.0 (expected) or a crash in 1.0.1 (would block the application). Need the issue list under the chart, which shows "Affected versions".
+- Still missing: Play Console's own Dashboard count (the tester-service screen is not Google's count) and the Releases overview share on 1.0.1.
