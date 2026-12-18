@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | closed-test (1.0.1 launch-crash fix available to testers since 2026-12-10, on 83% of installs, no crashes recorded for it; waiting for the Play Console Dashboard count and the remaining testers to update) |
+| Status | closed-test (1.0.1 launch-crash fix available to testers since 2026-12-10, on 83% of installs, still no crashes recorded for it on 2026-12-18; waiting for the Play Console Dashboard count and the remaining testers to update) |
 | Started | 2026-12-04 |
 | Idea | A — two-colour binary grid logic puzzle (working name "Even Grid: Binary Logic"); unlimited generated puzzles at five sizes, each with exactly one solution; no daily puzzle; back, forward and reset (reset asks for confirmation); no repeat of a played puzzle at a size until all puzzles of that size are solved |
 | Monetization | Free with one banner ad, plus an optional "watch an ad to check" (1 ad = 1 Check). No purchases |
@@ -18,6 +18,7 @@ Recorded word for word, newest first.
 
 | Date | Gate | Director's answer |
 | --- | --- | --- |
+| 2026-12-18 | Crashes and ANRs issue list (screenshot, no words) | One issue only: "androidx.startup.StartupException.<init>", Crash, affected versions "1 (1.0.0)" only, 20 users, 174 events, last occurred 40 hours ago; data last updated Thursday 10:00 AM. Chart (Dec 4–17) shows the last crashes on 16 Dec |
 | 2026-12-18 | Testers Community dashboard (screenshot) | Days 9 of 16, testers 15 of 15, reports 0 of 2 ready, status Active / In Progress |
 | 2026-12-18 | Crashes and ANRs chart (screenshot, no words) | Last 14 days, Dec 4–18, user-perceived crashes and ANRs: affected users peak 21 around 9 Dec, then small peaks (1–5 users) continuing up to the right edge of the chart (about 17–18 Dec). Issue list and app versions not shown; app name not shown |
 | 2026-12-15 | Records merge | "yes. open a pull request to bring the main copy of the records up to date" (pull request #11 opened) |
@@ -60,7 +61,7 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- 2026-12-18: need from Play Console for Even Grid: (1) Android vitals, Crashes and ANRs: any crash for version 1.0.1 (code 2)? (2) Dashboard: testers opted in and "N of 14 days". (3) Releases overview: share of installs now on 1.0.1. (4) The issue list under the Crashes and ANRs chart (the chart sent on 18 Dec still shows a few crashes up to 17–18 Dec, but not which version). Records pull request #11 was merged into main (seen 2026-12-18).
+- 2026-12-18: need from Play Console for Even Grid: (1) Android vitals, Crashes and ANRs: any crash for version 1.0.1 (code 2)? (2) Dashboard: testers opted in and "N of 14 days". (3) Releases overview: share of installs now on 1.0.1. Records pull request #11 was merged into main (seen 2026-12-18).
 - App id: com.aspstudio.evengrid, confirmed by the Director ("Id ok", 2026-12-05).
 - Rewarded ad: the Director will need to create a second ad unit (rewarded) in AdMob, besides the banner. A step-by-step guide comes at the release stage.
 - Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free and marks the wrong cells (Director confirmed "option 1", 2026-12-05); when no ad can load (for example offline) the hint button explains that hints need an internet connection.

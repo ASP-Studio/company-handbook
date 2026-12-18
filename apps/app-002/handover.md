@@ -410,3 +410,11 @@ Done:
 Open problems:
 - Unknown whether the recent crashes are testers still on 1.0.0 (expected) or a crash in 1.0.1 (would block the application). Need the issue list under the chart, which shows "Affected versions".
 - Still missing: Play Console's own Dashboard count (the tester-service screen is not Google's count) and the Releases overview share on 1.0.1.
+
+## 2026-12-18 — 1.0.1 confirmed crash-free so far — Coordinator
+
+Done:
+- Issue list: the only crash is the launch crash, on 1.0.0 only. Same 20 users as on 15 Dec (events 164 → 174), last one on 16 Dec. Nothing for 1.0.1. The small daily crashes were the last testers still on 1.0.0.
+
+Open problems:
+- Still missing: Play Console Dashboard (opted-in testers, "N of 14 days") and the Releases overview share on 1.0.1.
