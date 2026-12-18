@@ -391,3 +391,12 @@ Done:
 Next stage needs to know:
 - About 18 Dec: vitals again (1.0.1 must stay crash-free). Play Console Dashboard count still to see. Earliest application about 24 Dec.
 
+
+## 2026-12-18 — Continue: waiting for Play Console numbers — Coordinator
+
+Done:
+- Records pull request #11 is merged; main is up to date with the app-002 1.0.1 records.
+- Asked the Director for the planned 18 Dec check: Android vitals for 1.0.1, the Play Console Dashboard tester and day count, and the share of installs on 1.0.1.
+
+Next stage needs to know:
+- If 1.0.1 is crash-free and the Dashboard shows the 14-day count on track: wait until it reads 14 of 14 days (about 24 Dec), then fill the [FILL] lines in store/production-access-answers.md and guide the production application (Stage 10).

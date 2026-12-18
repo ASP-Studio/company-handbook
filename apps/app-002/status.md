@@ -58,7 +58,7 @@ Recorded word for word, newest first.
 
 ## Open questions for the Director
 
-- 2026-12-15: need from Play Console for Even Grid: (1) Android vitals, Crashes and ANRs: any crash for version 1.0.1 (code 2)? (2) Dashboard: testers opted in and "N of 14 days". (3) Has release 1.0.1 passed review on the closed track? Records pull request #11 opened; Director merges it.
+- 2026-12-18: need from Play Console for Even Grid: (1) Android vitals, Crashes and ANRs: any crash for version 1.0.1 (code 2)? (2) Dashboard: testers opted in and "N of 14 days". (3) Releases overview: share of installs now on 1.0.1. Records pull request #11 was merged into main (seen 2026-12-18).
 - App id: com.aspstudio.evengrid, confirmed by the Director ("Id ok", 2026-12-05).
 - Rewarded ad: the Director will need to create a second ad unit (rewarded) in AdMob, besides the banner. A step-by-step guide comes at the release stage.
 - Defaults applied unless the Director says otherwise at the Design Gate: optional stopwatch with best time per size (can be hidden); the "check for mistakes" button stays free and marks the wrong cells (Director confirmed "option 1", 2026-12-05); when no ad can load (for example offline) the hint button explains that hints need an internet connection.
